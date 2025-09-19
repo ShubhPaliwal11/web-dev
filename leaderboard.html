@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard | TechOtsav 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .leaderboard-hero {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+        
+        .leaderboard-hero h1 {
+            font-size: 3rem;
+            color: #fff;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+        
+        .announcements {
+            background: #111;
+            padding: 3rem 0;
+        }
+        
+        .announcement-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #667eea;
+        }
+        
+        .announcement-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .announcement-title {
+            color: #fff;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .announcement-time {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .announcement-content {
+            color: #b0b0b0;
+            line-height: 1.6;
+        }
+        
+        .leaderboard-section {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            padding: 5rem 0;
+        }
+        
+        .leaderboard-table {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .table-header {
+            background: rgba(102, 126, 234, 0.2);
+            padding: 1.5rem;
+            display: grid;
+            grid-template-columns: 60px 1fr 150px 120px 100px;
+            gap: 1rem;
+            align-items: center;
+            font-weight: 600;
+            color: #fff;
+        }
+        
+        .team-row {
+            padding: 1.5rem;
+            display: grid;
+            grid-template-columns: 60px 1fr 150px 120px 100px;
+            gap: 1rem;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            transition: background 0.3s ease;
+        }
+        
+        .team-row:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        .rank {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #667eea;
+        }
+        
+        .rank.first { color: #FFD700; }
+        .rank.second { color: #C0C0C0; }
+        .rank.third { color: #CD7F32; }
+        
+        .team-info h3 {
+            color: #fff;
+            margin-bottom: 0.5rem;
+        }
+        
+        .team-members {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .college {
+            color: #b0b0b0;
+        }
+        
+        .score {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #667eea;
+        }
+        
+        .status {
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .status.submitted {
+            background: rgba(16, 185, 129, 0.2);
+            color: #10B981;
+        }
+        
+        .status.in-progress {
+            background: rgba(251, 191, 36, 0.2);
+            color: #FBBF24;
+        }
+        
+        .status.not-started {
+            background: rgba(107, 114, 128, 0.2);
+            color: #6B7280;
+        }
+        
+        @media (max-width: 768px) {
+            .table-header, .team-row {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+                text-align: center;
+            }
+            
+            .leaderboard-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html" style="color: inherit; text-decoration: none;">TechOtsav</a></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="judges.html">Judges & Mentors</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="index.html#register" class="register-btn">Register Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="leaderboard-hero">
+        <div class="container">
+            <h1><span class="gradient-text">Live</span> Leaderboard</h1>
+            <p>Track the progress of teams and stay updated with the latest announcements</p>
+        </div>
+    </section>
+
+    <!-- Announcements -->
+    <section class="announcements">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Announcements</h2>
+                <p>Stay updated with important information</p>
+            </div>
+            
+            <div class="announcements-list">
+                <div class="announcement-card">
+                    <div class="announcement-header">
+                        <h3 class="announcement-title">🎉 Registration Extended!</h3>
+                        <span class="announcement-time">2 hours ago</span>
+                    </div>
+                    <div class="announcement-content">
+                        Due to overwhelming response, we've extended the registration deadline by 3 days. Don't miss this opportunity to be part of India's biggest hackathon!
+                    </div>
+                </div>
+                
+                <div class="announcement-card">
+                    <div class="announcement-header">
+                        <h3 class="announcement-title">📋 Problem Statements Released</h3>
+                        <span class="announcement-time">1 day ago</span>
+                    </div>
+                    <div class="announcement-content">
+                        All problem statements are now live! Check your email for detailed information about the challenges. Focus areas include AI/ML, Sustainability, FinTech, and Healthcare.
+                    </div>
+                </div>
+                
+                <div class="announcement-card">
+                    <div class="announcement-header">
+                        <h3 class="announcement-title">🏆 Prizes Updated</h3>
+                        <span class="announcement-time">3 days ago</span>
+                    </div>
+                    <div class="announcement-content">
+                        We're excited to announce additional prizes! Total prize pool increased to ₹2 Lakhs with special category awards for Best UI/UX, Most Innovative Solution, and Best Social Impact.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard -->
+    <section class="leaderboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Team Rankings</h2>
+                <p>Current standings based on preliminary submissions</p>
+            </div>
+            
+            <div class="leaderboard-table">
+                <div class="table-header">
+                    <div>Rank</div>
+                    <div>Team</div>
+                    <div>College</div>
+                    <div>Score</div>
+                    <div>Status</div>
+                </div>
+                
+                <div class="team-row">
+                    <div class="rank first">1</div>
+                    <div class="team-info">
+                        <h3>Code Crusaders</h3>
+                        <div class="team-members">Arjun, Priya, Vikash, Neha</div>
+                    </div>
+                    <div class="college">IIT Delhi</div>
+                    <div class="score">95.5</div>
+                    <div class="status submitted">Submitted</div>
+                </div>
+                
+                <div class="team-row">
+                    <div class="rank second">2</div>
+                    <div class="team-info">
+                        <h3>Tech Titans</h3>
+                        <div class="team-members">Rahul, Sneha, Karan</div>
+                    </div>
+                    <div class="college">BITS Pilani</div>
+                    <div class="score">92.8</div>
+                    <div class="status submitted">Submitted</div>
+                </div>
+                
+                <div class="team-row">
+                    <div class="rank third">3</div>
+                    <div class="team-info">
+                        <h3>Innovation Squad</h3>
+                        <div class="team-members">Amit, Riya, Sanjay, Pooja</div>
+                    </div>
+                    <div class="college">NIT Trichy</div>
+                    <div class="score">89.2</div>
+                    <div class="status submitted">Submitted</div>
+                </div>
+                
+                <div class="team-row">
+                    <div class="rank">4</div>
+                    <div class="team-info">
+                        <h3>Binary Beasts</h3>
+                        <div class="team-members">Rohan, Kavya, Deepak</div>
+                    </div>
+                    <div class="college">VIT Vellore</div>
+                    <div class="score">87.6</div>
+                    <div class="status in-progress">In Progress</div>
+                </div>
+                
+                <div class="team-row">
+                    <div class="rank">5</div>
+                    <div class="team-info">
+                        <h3>Pixel Pioneers</h3>
+                        <div class="team-members">Ankit, Shreya</div>
+                    </div>
+                    <div class="college">DTU Delhi</div>
+                    <div class="score">85.3</div>
+                    <div class="status submitted">Submitted</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechOtsav 2025</h3>
+                    <p>India's premier national hackathon where innovation meets opportunity.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="judges.html">Judges & Mentors</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechOtsav. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

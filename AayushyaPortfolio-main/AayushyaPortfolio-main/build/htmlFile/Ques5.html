@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question-5: Web Page Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 48px;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header,
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: black;
+            font-weight: bold;
+        }
+
+        .header {
+            background-color: #f8c4a4;
+        }
+
+        .footer {
+            background-color: #a3d977;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+        }
+
+        .left,
+        .right {
+            width: 20%;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: black;
+        }
+
+        .left {
+            background-color: #ffed4a;
+        }
+
+        .right {
+            background-color: #ff4b4b;
+        }
+
+        .body {
+            width: 60%;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            background-color: #ffffff;
+            color: black;
+            border-width: 5px;
+            border-style: solid;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">HEADER</div>
+    <div class="container">
+        <div class="left">LEFT</div>
+        <div class="body">BODY</div>
+        <div class="right">RIGHT</div>
+    </div>
+    <div class="footer">FOOTER</div>
+</body>
+
+</html>

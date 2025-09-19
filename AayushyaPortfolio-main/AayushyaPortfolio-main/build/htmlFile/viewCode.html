@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View HTML Code</title>
+    <link rel="stylesheet" href="styles_min.css">
+
+</head>
+
+<body>
+    <button class="btn" onclick="window.history.back()">Back to Index</button>
+
+    <h1 id="file-name">View HTML Code</h1>
+
+    <div id="code-content"></div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const file = urlParams.get('file');
+
+        if (file) {
+            const fileName = file.split('/').pop();
+            document.getElementById('file-name').textContent = `Viewing Code for: ${fileName}`;
+
+            fetch(file)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('File not found or failed to load');
+                    }
+                    return response.text();
+                })
+                .then(data => {
+                    // Remove the unwanted injected code (live-server script part)
+                    const cleanedData = data.replace(/<!--[\s\S]*?Code injected by live-server[\s\S]*?<\/script>/g, '');
+
+                    // Display the cleaned data
+                    document.getElementById('code-content').textContent = cleanedData;
+                })
+                .catch(error => {
+                    console.error("Error loading file:", error);
+                    document.getElementById('code-content').innerHTML = "Error loading file: " + error.message;
+                });
+        } else {
+            document.getElementById('code-content').innerHTML = "No file specified!";
+        }
+    </script>
+
+</body>
+
+</html>

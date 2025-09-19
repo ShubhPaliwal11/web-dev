@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Sample Webpage for HTML Basics">
+  <meta name="keywords" content="HTML, Web Development, Basics">
+  <meta name="author" content="Your Name">
+  <title>HTML Basics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Question 1: Explain the basics of HTML including its structure and common elements.</h1>
+  <h2>Basics of HTML: Structure and Common Elements</h2>
+
+  <p><strong>HTML (HyperText Markup Language)</strong> is the standard language used to create and design webpages. It provides the basic structure of a webpage by using a system of tags to define content and its meaning. HTML is the foundation of web development and serves as the skeleton of every webpage. It helps in displaying text, images, links, and various multimedia elements in a structured manner. Web browsers interpret HTML code to render the webpage content for users.</p>
+
+  <p>HTML is often used in combination with <strong>CSS (Cascading Style Sheets)</strong> to manage the visual appearance of a webpage and <strong>JavaScript</strong> to add dynamic behavior. Understanding HTML is essential for any web developer, as it is the most fundamental aspect of building websites.</p>
+
+  <h2>1. Structure of an HTML Document</h2>
+
+  <p>An HTML document follows a well-defined structure, which includes several core elements that work together to present the content properly in a web browser. Below is an example of the basic structure of an HTML document:</p>
+
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="description" content="Sample Webpage for HTML Basics"&gt;
+    &lt;meta name="keywords" content="HTML, Web Development, Basics"&gt;
+    &lt;meta name="author" content="Your Name"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Welcome to HTML Basics&lt;/h1&gt;
+    &lt;p&gt;This is a sample webpage demonstrating the structure of an HTML document. HTML is the core language used to create web pages, and its structure is crucial for ensuring content is presented correctly.&lt;/p&gt;
+    &lt;p&gt;In this document, you will learn the basic building blocks of HTML, including how to structure a webpage, use tags, and create common elements such as headings, paragraphs, and lists.&lt;/p&gt;
+    &lt;h2&gt;Why Learn HTML?&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;HTML is the foundational language for web development.&lt;/li&gt;
+      &lt;li&gt;It allows you to structure and organize content on the web.&lt;/li&gt;
+      &lt;li&gt;HTML is simple to learn and is compatible with CSS and JavaScript for enhanced functionality.&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;To better understand HTML, let's take a look at some important HTML tags that you will frequently encounter.&lt;/p&gt;
+    &lt;a href="https://www.example.com"&gt;Click here to visit a sample website&lt;/a&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+  <h2>Explanation of the Structure:</h2>
+  <ul>
+    <li><strong>&lt;!DOCTYPE html&gt;</strong>: Declares the document type, indicating to the browser that the page is written in HTML5, which is the most up-to-date version of HTML.</li>
+    <li><strong>&lt;html&gt;</strong>: The root element of the document, which wraps all other HTML elements. Every HTML document starts with this tag.</li>
+    <li><strong>&lt;head&gt;</strong>: Contains metadata about the document. It typically includes elements like:
+      <ul>
+        <li><strong>&lt;meta charset="UTF-8"&gt;</strong>: Specifies the character encoding for the document to handle various languages and symbols correctly.</li>
+        <li><strong>&lt;title&gt;</strong>: Specifies the title of the webpage, which is displayed in the browser tab.</li>
+        <li><strong>&lt;meta&gt;</strong> tags: Provide additional metadata like keywords, descriptions, and author information.</li>
+      </ul>
+    </li>
+    <li><strong>&lt;body&gt;</strong>: Contains the content that is visible to users on the webpage. Inside the body, we use a variety of tags to define and structure the page content.</li>
+  </ul>
+
+  <h2>2. Common HTML Elements</h2>
+
+  <p>HTML consists of many tags that help structure content. Below are some of the most commonly used HTML elements:</p>
+
+  <h3>Text Elements:</h3>
+  <ul>
+    <li>&lt;h1&gt; to &lt;h6&gt;: Headings, with &lt;h1&gt; being the largest and &lt;h6&gt; being the smallest. These tags are used to define titles or subheadings on a webpage.</li>
+    <li>&lt;p&gt;: Paragraphs for text. It is one of the most commonly used tags for general text content.</li>
+    <li>&lt;b&gt;: Bold text. Often used to highlight important words or phrases.</li>
+    <li>&lt;i&gt;: Italic text. Typically used for emphasis or to represent certain types of content, such as quotes or technical terms.</li>
+    <li>&lt;u&gt;: Underlined text. Can be used for emphasis, but it's typically used less often due to its association with hyperlinks.</li>
+    <li>&lt;br&gt;: Line break. This tag is used to break a line without creating a new paragraph.</li>
+  </ul>
+
+  <h3>List Elements:</h3>
+  <ul>
+    <li>&lt;ul&gt;: Unordered list. Typically used for bulleted lists.</li>
+    <li>&lt;ol&gt;: Ordered list. Used for numbered lists.</li>
+    <li>&lt;li&gt;: List item. Each item within a list (either ordered or unordered) is defined by the &lt;li&gt; tag.</li>
+  </ul>
+
+  <pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML stands for Hypertext Markup Language.&lt;/li&gt;
+  &lt;li&gt;It is used for creating webpages and web applications.&lt;/li&gt;
+  &lt;li&gt;HTML elements are represented by tags such as &lt;code&gt;&lt;h1&gt;&lt;/code&gt;, &lt;code&gt;&lt;p&gt;&lt;/code&gt;, and &lt;code&gt;&lt;a&gt;&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+
+  <h3>Link and Media Elements:</h3>
+  <ul>
+    <li>&lt;a href="url"&gt;: Hyperlink tag. It is used to create clickable links on a webpage. The <strong>href</strong> attribute defines the target URL.</li>
+    <li>&lt;img src="url" alt="description"&gt;: Image tag. The <strong>src</strong> attribute specifies the source of the image, and <strong>alt</strong> provides an alternate text description for accessibility.</li>
+  </ul>
+
+  <pre><code>&lt;img src="logo.png" alt="Website Logo"&gt;</code></pre>
+
+  <h3>Table Elements:</h3>
+  <ul>
+    <li>HTML also allows us to organize content in tables for better presentation, especially for structured data:</li>
+    <li>&lt;table&gt;: Defines the table.</li>
+    <li>&lt;tr&gt;: Table row. Each row in a table is created with this tag.</li>
+    <li>&lt;td&gt;: Table data. Defines a cell within a row.</li>
+    <li>&lt;th&gt;: Table header. Used to define header cells.</li>
+  </ul>
+
+  <pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+    &lt;th&gt;Country&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+    &lt;td&gt;USA&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Anna&lt;/td&gt;
+    &lt;td&gt;22&lt;/td&gt;
+    &lt;td&gt;Canada&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+  <h2>3. Additional HTML Features</h2>
+
+  <p>HTML also provides a wide range of tags and attributes for specific purposes. Here are a few additional features:</p>
+
+  <ul>
+    <li><strong>Forms</strong>: HTML supports the creation of interactive forms using tags like &lt;form&gt;, &lt;input&gt;, &lt;textarea&gt;, and &lt;button&gt;. Forms allow users to submit data to a server.</li>
+    <li><strong>Comments</strong>: HTML allows you to include comments in the code, which are ignored by the browser but can help developers add notes or explanations for themselves or others.</li>
+  </ul>
+
+  <pre><code>&lt;form action="/submit" method="POST"&gt;
+  &lt;label for="username"&gt;Username:&lt;/label&gt;
+  &lt;input type="text" id="username" name="username"&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+  <h2>Conclusion</h2>
+  <p>HTML serves as the backbone of every webpage, providing structure and meaning to content. By understanding its basic structure and common elements, you can create functional and well-organized webpages. As a web developer, mastering HTML is the first step in building web applications and websites, and it forms the foundation for learning CSS and JavaScript for styling and interactivity.</p>
+
+</body>
+</html>

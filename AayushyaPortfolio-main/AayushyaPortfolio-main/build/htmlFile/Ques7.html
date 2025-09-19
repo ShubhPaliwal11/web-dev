@@ -1,0 +1,166 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question-7: Registration Form</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .form-container {
+            width: 80%;
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th {
+            text-align: center;
+            padding: 10px;
+            border: 3px double black;
+        }
+
+        table td {
+            padding: 10px;
+            border: 3px double black;
+        }
+
+        .submit-btn {
+            text-align: center;
+            border: 3px double black;
+            border-top: 0;
+            padding: 10px;
+        }
+
+        .submit-btn input {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+
+        <form>
+            <table>
+                <th colspan="4">
+                    <h1>Registration Form</h1>
+                </th>
+                <tr>
+                    <td>Student Name</td>
+                    <td>
+                        <input type="text" placeholder="First Name" name="first_name">
+                    </td>
+                    <td>
+                        <input type="text" placeholder="Middle Name" name="middle_name">
+                    </td>
+                    <td>
+                        <input type="text" placeholder="Last Name" name="last_name">
+                    </td>
+                </tr>
+                <tr>
+
+                    <td>Father's Name</td>
+                    <td>
+                        <input type="text" placeholder="Enter your father's name" name="father_name">
+                    </td>
+
+                    <td>Mother's Name</td>
+                    <td>
+                        <input type="text" placeholder="Enter your mother's name" name="mother_name">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Date of Birth</td>
+                    <td>
+                        <input type="date" name="dob">
+                    </td>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>Category</td>
+                    <td>
+                        <input type="radio" name="category" value="gen"> Gen
+                        <input type="radio" name="category" value="obc"> OBC
+                        <input type="radio" name="category" value="sc_st"> SC/ST
+                    </td>
+                    <td>Handicapped</td>
+                    <td>
+                        <input type="radio" name="handicapped" value="yes"> Yes
+                        <input type="radio" name="handicapped" value="no"> No
+                    </td>
+                </tr>
+                <tr>
+                    <td>Ex-Serviceman</td>
+                    <td>
+                        <input type="radio" name="ex_serviceman" value="yes"> Yes
+                        <input type="radio" name="ex_serviceman" value="no"> No
+                    </td>
+                    <td>EWS</td>
+                    <td>
+                        <input type="radio" name="ews" value="yes"> Yes
+                        <input type="radio" name="ews" value="no"> No
+                    </td>
+                </tr>
+                <tr>
+                    <td>Email ID</td>
+                    <td>
+                        <input type="email" name="email">
+                    </td>
+                    <td>Mobile No.</td>
+                    <td>
+                        <input type="text" name="mobile">
+                    </td>
+                </tr>
+                <tr>
+                    <td>State</td>
+                    <td>
+                        <select name="state">
+                            <option value="">Select any One</option>
+                            <option value="state1">State 1</option>
+                            <option value="state2">State 2</option>
+                            <option value="state3">State 3</option>
+                        </select>
+                    </td>
+                    <td>City</td>
+                    <td>
+                        <select name="city">
+                            <option value="">Select any One</option>
+                            <option value="city1">City 1</option>
+                            <option value="city2">City 2</option>
+                            <option value="city3">City 3</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Upload Photo</td>
+                    <td>
+                        <input type="file" name="photo">
+                    </td>
+                    <td>Upload Signature</td>
+                    <td>
+                        <input type="file" name="signature">
+                    </td>
+                </tr>
+            </table>
+            <div class="submit-btn">
+                <input type="submit" value="Submit">
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

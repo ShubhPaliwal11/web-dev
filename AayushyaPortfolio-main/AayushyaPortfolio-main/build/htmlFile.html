@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Index</title>
+    <link rel="stylesheet" href="./htmlFile/styles_min.css">
+</head>
+
+<body>
+    <h1>Index of Files</h1>
+    <table id="buttons-table">
+        <thead>
+            <tr>
+                <th>File Name</th>
+                <th>View Code</th>
+                <th>View Image</th>
+            </tr>
+        </thead>
+        <tbody id="buttons-container"></tbody>
+    </table>
+
+    <script>
+        const files = [
+            { htmlName: 'Ques1.html', imgName: '' },
+            { htmlName: 'Ques2.html', imgName: '' },
+            { htmlName: 'Ques3.html', imgName: 'imag3.png' },
+            { htmlName: 'Ques4.html', imgName: 'imag4.png' },
+            { htmlName: 'Ques5.html', imgName: 'imag5.png' },
+            { htmlName: 'Ques6.html', imgName: 'imag6.png' },
+            { htmlName: 'Ques7.html', imgName: 'imag7.png' },
+            { htmlName: 'Ques8.html', imgName: 'imag8.png' },
+            { htmlName: 'Ques9.html', imgName: '' },
+            { htmlName: 'Ques10.html', imgName: 'imag10.png' },
+        ];
+
+        const container = document.getElementById('buttons-container');
+
+        function createTableRows() {
+            files.forEach(file => {
+                const row = document.createElement('tr');
+
+                const fileCell = document.createElement('td');
+                const fileButton = document.createElement('button');
+                fileButton.classList.add('btn');
+                fileButton.textContent = file.htmlName;
+                fileButton.onclick = () => window.location.href = `htmlFile/${file.htmlName}`;
+                fileCell.appendChild(fileButton);
+                row.appendChild(fileCell);
+
+                const codeButtonCell = document.createElement('td');
+                if (file.htmlName === 'Ques1.html' || file.htmlName === 'Ques2.html' || file.htmlName === 'Ques9.html') {
+                    codeButtonCell.textContent = 'No Code';
+                } else {
+                    const codeButton = document.createElement('button');
+                    codeButton.classList.add('btn');
+                    codeButton.textContent = `View Code of ${file.htmlName}`;
+                    codeButton.onclick = () => window.location.href = `htmlFile/viewCode.html?file=${file.htmlName}`;
+                    codeButtonCell.appendChild(codeButton);
+                }
+                row.appendChild(codeButtonCell);
+
+                const imageButtonCell = document.createElement('td');
+                if (file.imgName) {
+                    const imageButton = document.createElement('button');
+                    imageButton.classList.add('btn');
+                    imageButton.textContent = `View ${file.imgName}`;
+                    imageButton.onclick = () => window.location.href = `htmlFile/${file.imgName}`;
+                    imageButtonCell.appendChild(imageButton);
+                } else {
+                    imageButtonCell.textContent = 'No Image';
+                }
+                row.appendChild(imageButtonCell);
+
+                container.appendChild(row);
+            });
+        }
+
+        createTableRows();
+    </script>
+</body>
+
+</html>

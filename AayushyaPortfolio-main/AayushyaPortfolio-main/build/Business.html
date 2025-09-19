@@ -1,0 +1,1165 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>di.md</title><style>@charset "UTF-8";@import 'https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0-alpha2/katex.min.css';code{color:#c7254e;background-color:#f9f2f4;border-radius:4px}code,kbd{padding:2px 4px}kbd{color:#fff;background-color:#333;border-radius:3px;box-shadow:inset 0 -1px 0 rgba(0,0,0,.25)}kbd kbd{padding:0;font-size:100%;box-shadow:none}pre{display:block;margin:0 0 10px;word-break:break-all;word-wrap:break-word;color:#333;background-color:#f5f5f5;border:1px solid #ccc;border-radius:4px}pre code{padding:0;font-size:inherit;color:inherit;white-space:pre-wrap;background-color:transparent;border-radius:0}.pre-scrollable{max-height:340px;overflow-y:scroll}table{background-color:transparent}th{text-align:left}.table{width:100%;max-width:100%;margin-bottom:20px}.table>thead>tr>th{padding:8px;line-height:1.4285714;border-top:1px solid #ddd}.table>thead>tr>td,.table>tbody>tr>th,.table>tbody>tr>td,.table>tfoot>tr>th,.table>tfoot>tr>td{padding:8px;line-height:1.4285714;vertical-align:top;border-top:1px solid #ddd}.table>thead>tr>th{vertical-align:bottom;border-bottom:2px solid #ddd}.table>caption+thead>tr:first-child>th,.table>caption+thead>tr:first-child>td,.table>colgroup+thead>tr:first-child>th,.table>colgroup+thead>tr:first-child>td,.table>thead:first-child>tr:first-child>th,.table>thead:first-child>tr:first-child>td{border-top:0}.table>tbody+tbody{border-top:2px solid #ddd}.table .table{background-color:#fff}.table-condensed>thead>tr>th,.table-condensed>thead>tr>td,.table-condensed>tbody>tr>th,.table-condensed>tbody>tr>td,.table-condensed>tfoot>tr>th,.table-condensed>tfoot>tr>td{padding:5px}.table-bordered,.table-bordered>thead>tr>th,.table-bordered>thead>tr>td,.table-bordered>tbody>tr>th,.table-bordered>tbody>tr>td,.table-bordered>tfoot>tr>th,.table-bordered>tfoot>tr>td{border:1px solid #ddd}.table-bordered>thead>tr>th,.table-bordered>thead>tr>td{border-bottom-width:2px}.table-striped>tbody>tr:nth-child(odd)>td,.table-striped>tbody>tr:nth-child(odd)>th{background-color:#f9f9f9}.table-hover>tbody>tr:hover>td,.table-hover>tbody>tr:hover>th{background-color:#f5f5f5}table col[class*="col-"]{position:static;float:none;display:table-column}table td[class*="col-"],table th[class*="col-"]{position:static;float:none;display:table-cell}.table>thead>tr>td.active,.table>thead>tr>th.active,.table>thead>tr.active>td,.table>thead>tr.active>th,.table>tbody>tr>td.active,.table>tbody>tr>th.active,.table>tbody>tr.active>td,.table>tbody>tr.active>th,.table>tfoot>tr>td.active,.table>tfoot>tr>th.active,.table>tfoot>tr.active>td,.table>tfoot>tr.active>th{background-color:#f5f5f5}.table-hover>tbody>tr>td.active:hover,.table-hover>tbody>tr>th.active:hover,.table-hover>tbody>tr.active:hover>td,.table-hover>tbody>tr:hover>.active,.table-hover>tbody>tr.active:hover>th{background-color:#e8e8e8}.table>thead>tr>td.success,.table>thead>tr>th.success,.table>thead>tr.success>td,.table>thead>tr.success>th,.table>tbody>tr>td.success,.table>tbody>tr>th.success,.table>tbody>tr.success>td,.table>tbody>tr.success>th,.table>tfoot>tr>td.success,.table>tfoot>tr>th.success,.table>tfoot>tr.success>td,.table>tfoot>tr.success>th{background-color:#dff0d8}.table-hover>tbody>tr>td.success:hover,.table-hover>tbody>tr>th.success:hover,.table-hover>tbody>tr.success:hover>td,.table-hover>tbody>tr:hover>.success,.table-hover>tbody>tr.success:hover>th{background-color:#d0e9c6}.table>thead>tr>td.info,.table>thead>tr>th.info,.table>thead>tr.info>td,.table>thead>tr.info>th,.table>tbody>tr>td.info,.table>tbody>tr>th.info,.table>tbody>tr.info>td,.table>tbody>tr.info>th,.table>tfoot>tr>td.info,.table>tfoot>tr>th.info,.table>tfoot>tr.info>td,.table>tfoot>tr.info>th{background-color:#d9edf7}.table-hover>tbody>tr>td.info:hover,.table-hover>tbody>tr>th.info:hover,.table-hover>tbody>tr.info:hover>td,.table-hover>tbody>tr:hover>.info,.table-hover>tbody>tr.info:hover>th{background-color:#c4e3f3}.table>thead>tr>td.warning,.table>thead>tr>th.warning,.table>thead>tr.warning>td,.table>thead>tr.warning>th,.table>tbody>tr>td.warning,.table>tbody>tr>th.warning,.table>tbody>tr.warning>td,.table>tbody>tr.warning>th,.table>tfoot>tr>td.warning,.table>tfoot>tr>th.warning,.table>tfoot>tr.warning>td,.table>tfoot>tr.warning>th{background-color:#fcf8e3}.table-hover>tbody>tr>td.warning:hover,.table-hover>tbody>tr>th.warning:hover,.table-hover>tbody>tr.warning:hover>td,.table-hover>tbody>tr:hover>.warning,.table-hover>tbody>tr.warning:hover>th{background-color:#faf2cc}.table>thead>tr>td.danger,.table>thead>tr>th.danger,.table>thead>tr.danger>td,.table>thead>tr.danger>th,.table>tbody>tr>td.danger,.table>tbody>tr>th.danger,.table>tbody>tr.danger>td,.table>tbody>tr.danger>th,.table>tfoot>tr>td.danger,.table>tfoot>tr>th.danger,.table>tfoot>tr.danger>td,.table>tfoot>tr.danger>th{background-color:#f2dede}.table-hover>tbody>tr>td.danger:hover,.table-hover>tbody>tr>th.danger:hover,.table-hover>tbody>tr.danger:hover>td,.table-hover>tbody>tr:hover>.danger,.table-hover>tbody>tr.danger:hover>th{background-color:#ebcccc}fieldset{border:0;min-width:0}legend{display:block;width:100%;margin-bottom:20px;font-size:21px;line-height:inherit;color:#333;border-bottom:1px solid #e5e5e5}label{display:inline-block;max-width:100%;margin-bottom:5px;font-weight:700}input[type="radio"],input[type="checkbox"]{margin:4px 0 0;margin-top:1px \9;line-height:normal}input[type="file"]{display:block}input[type="range"]{display:block;width:100%}select[multiple],select[size]{height:auto}input[type="file"]:focus,input[type="radio"]:focus,input[type="checkbox"]:focus{outline:thin dotted;outline:5px auto -webkit-focus-ring-color;outline-offset:-2px}output{padding-top:7px}output,.form-control{display:block;font-size:14px;line-height:1.4285714;color:#555}.form-control{width:100%;height:34px;padding:6px 12px;background-color:#fff;background-image:none;border:1px solid #ccc;border-radius:4px;box-shadow:inset 0 1px 1px rgba(0,0,0,.075);transition:border-color ease-in-out .15s,box-shadow ease-in-out .15s}.form-control:focus{border-color:#66afe9;outline:0;box-shadow:inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6)}.form-control::-moz-placeholder{color:#777;opacity:1}.form-control:-ms-input-placeholder{color:#777}.form-control::-webkit-input-placeholder{color:#777}.form-control[disabled],.form-control[readonly],fieldset[disabled] .form-control{cursor:not-allowed;background-color:#eee;opacity:1}textarea.form-control{height:auto}input[type="date"],input[type="time"],input[type="datetime-local"],input[type="month"]{line-height:34px;line-height:1.4285714 \0}input[type="date"].input-sm,.form-horizontal .form-group-sm input.form-control[type="date"],.input-group-sm>input.form-control[type="date"],.input-group-sm>input.input-group-addon[type="date"],.input-group-sm>.input-group-btn>input.btn[type="date"],input[type="time"].input-sm,.form-horizontal .form-group-sm input.form-control[type="time"],.input-group-sm>input.form-control[type="time"],.input-group-sm>input.input-group-addon[type="time"],.input-group-sm>.input-group-btn>input.btn[type="time"],input[type="datetime-local"].input-sm,.form-horizontal .form-group-sm input.form-control[type="datetime-local"],.input-group-sm>input.form-control[type="datetime-local"],.input-group-sm>input.input-group-addon[type="datetime-local"],.input-group-sm>.input-group-btn>input.btn[type="datetime-local"],input[type="month"].input-sm,.form-horizontal .form-group-sm input.form-control[type="month"],.input-group-sm>input.form-control[type="month"],.input-group-sm>input.input-group-addon[type="month"],.input-group-sm>.input-group-btn>input.btn[type="month"]{line-height:30px}input[type="date"].input-lg,.form-horizontal .form-group-lg input.form-control[type="date"],.input-group-lg>input.form-control[type="date"],.input-group-lg>input.input-group-addon[type="date"],.input-group-lg>.input-group-btn>input.btn[type="date"],input[type="time"].input-lg,.form-horizontal .form-group-lg input.form-control[type="time"],.input-group-lg>input.form-control[type="time"],.input-group-lg>input.input-group-addon[type="time"],.input-group-lg>.input-group-btn>input.btn[type="time"],input[type="datetime-local"].input-lg,.form-horizontal .form-group-lg input.form-control[type="datetime-local"],.input-group-lg>input.form-control[type="datetime-local"],.input-group-lg>input.input-group-addon[type="datetime-local"],.input-group-lg>.input-group-btn>input.btn[type="datetime-local"],input[type="month"].input-lg,.form-horizontal .form-group-lg input.form-control[type="month"],.input-group-lg>input.form-control[type="month"],.input-group-lg>input.input-group-addon[type="month"],.input-group-lg>.input-group-btn>input.btn[type="month"]{line-height:46px}.form-group{margin-bottom:15px}.radio,.checkbox{position:relative;display:block;min-height:20px;margin-top:10px;margin-bottom:10px}.radio label,.checkbox label{padding-left:20px;margin-bottom:0;font-weight:400;cursor:pointer}.radio input[type="radio"],.radio-inline input[type="radio"],.checkbox input[type="checkbox"],.checkbox-inline input[type="checkbox"]{position:absolute;margin-left:-20px;margin-top:4px \9}.radio+.radio,.checkbox+.checkbox{margin-top:-5px}.radio-inline,.checkbox-inline{display:inline-block;padding-left:20px;margin-bottom:0;vertical-align:middle;font-weight:400;cursor:pointer}.radio-inline+.radio-inline,.checkbox-inline+.checkbox-inline{margin-top:0;margin-left:10px}input[type="radio"][disabled],input[type="radio"].disabled,fieldset[disabled] input[type="radio"],input[type="checkbox"][disabled],input[type="checkbox"].disabled,fieldset[disabled] input[type="checkbox"],.radio-inline.disabled,fieldset[disabled] .radio-inline,.checkbox-inline.disabled,fieldset[disabled] .checkbox-inline,.radio.disabled label,fieldset[disabled] .radio label,.checkbox.disabled label,fieldset[disabled] .checkbox label{cursor:not-allowed}.form-control-static{padding-top:7px;padding-bottom:7px;margin-bottom:0}.form-control-static.input-lg,.form-horizontal .form-group-lg .form-control-static.form-control,.input-group-lg>.form-control-static.form-control,.input-group-lg>.form-control-static.input-group-addon,.input-group-lg>.input-group-btn>.form-control-static.btn,.form-control-static.input-sm,.form-horizontal .form-group-sm .form-control-static.form-control,.input-group-sm>.form-control-static.form-control,.input-group-sm>.form-control-static.input-group-addon,.input-group-sm>.input-group-btn>.form-control-static.btn{padding-left:0;padding-right:0}.input-sm,.form-horizontal .form-group-sm .form-control,.input-group-sm>.form-control{height:30px;padding:5px 10px;font-size:12px;line-height:1.5;border-radius:3px}.input-group-sm>.input-group-addon{height:30px;line-height:1.5}.input-group-sm>.input-group-btn>.btn{height:30px;padding:5px 10px;font-size:12px;line-height:1.5;border-radius:3px}select.input-sm,.form-horizontal .form-group-sm select.form-control,.input-group-sm>select.form-control,.input-group-sm>select.input-group-addon,.input-group-sm>.input-group-btn>select.btn{height:30px;line-height:30px}textarea.input-sm,.form-horizontal .form-group-sm textarea.form-control,.input-group-sm>textarea.form-control,.input-group-sm>textarea.input-group-addon,.input-group-sm>.input-group-btn>textarea.btn,select[multiple].input-sm,.form-horizontal .form-group-sm select.form-control[multiple],.input-group-sm>select.form-control[multiple],.input-group-sm>select.input-group-addon[multiple],.input-group-sm>.input-group-btn>select.btn[multiple]{height:auto}.input-lg,.form-horizontal .form-group-lg .form-control,.input-group-lg>.form-control{height:46px;padding:10px 16px;font-size:18px;line-height:1.33;border-radius:6px}.input-group-lg>.input-group-addon{height:46px;line-height:1.33}.input-group-lg>.input-group-btn>.btn{height:46px;padding:10px 16px;font-size:18px;line-height:1.33;border-radius:6px}select.input-lg,.form-horizontal .form-group-lg select.form-control,.input-group-lg>select.form-control,.input-group-lg>select.input-group-addon,.input-group-lg>.input-group-btn>select.btn{height:46px;line-height:46px}textarea.input-lg,.form-horizontal .form-group-lg textarea.form-control,.input-group-lg>textarea.form-control,.input-group-lg>textarea.input-group-addon,.input-group-lg>.input-group-btn>textarea.btn,select[multiple].input-lg,.form-horizontal .form-group-lg select.form-control[multiple],.input-group-lg>select.form-control[multiple],.input-group-lg>select.input-group-addon[multiple],.input-group-lg>.input-group-btn>select.btn[multiple]{height:auto}.has-feedback{position:relative}.has-feedback .form-control{padding-right:42.5px}.form-control-feedback{position:absolute;top:25px;right:0;z-index:2;display:block;width:34px;height:34px;line-height:34px;text-align:center}.input-lg+.form-control-feedback,.form-horizontal .form-group-lg .form-control+.form-control-feedback,.input-group-lg>.form-control+.form-control-feedback,.input-group-lg>.input-group-addon+.form-control-feedback,.input-group-lg>.input-group-btn>.btn+.form-control-feedback{width:46px;height:46px;line-height:46px}.input-sm+.form-control-feedback,.form-horizontal .form-group-sm .form-control+.form-control-feedback,.input-group-sm>.form-control+.form-control-feedback,.input-group-sm>.input-group-addon+.form-control-feedback,.input-group-sm>.input-group-btn>.btn+.form-control-feedback{width:30px;height:30px;line-height:30px}.has-success .help-block,.has-success .control-label,.has-success .radio,.has-success .checkbox,.has-success .radio-inline,.has-success .checkbox-inline{color:#3c763d}.has-success .form-control{border-color:#3c763d;box-shadow:inset 0 1px 1px rgba(0,0,0,.075)}.has-success .form-control:focus{border-color:#2b542c;box-shadow:inset 0 1px 1px rgba(0,0,0,.075),0 0 6px #67b168}.has-success .input-group-addon{color:#3c763d;border-color:#3c763d;background-color:#dff0d8}.has-success .form-control-feedback{color:#3c763d}.has-warning .help-block,.has-warning .control-label,.has-warning .radio,.has-warning .checkbox,.has-warning .radio-inline,.has-warning .checkbox-inline{color:#8a6d3b}.has-warning .form-control{border-color:#8a6d3b;box-shadow:inset 0 1px 1px rgba(0,0,0,.075)}.has-warning .form-control:focus{border-color:#66512c;box-shadow:inset 0 1px 1px rgba(0,0,0,.075),0 0 6px #c0a16b}.has-warning .input-group-addon{color:#8a6d3b;border-color:#8a6d3b;background-color:#fcf8e3}.has-warning .form-control-feedback{color:#8a6d3b}.has-error .help-block,.has-error .control-label,.has-error .radio,.has-error .checkbox,.has-error .radio-inline,.has-error .checkbox-inline{color:#a94442}.has-error .form-control{border-color:#a94442;box-shadow:inset 0 1px 1px rgba(0,0,0,.075)}.has-error .form-control:focus{border-color:#843534;box-shadow:inset 0 1px 1px rgba(0,0,0,.075),0 0 6px #ce8483}.has-error .input-group-addon{color:#a94442;border-color:#a94442;background-color:#f2dede}.has-error .form-control-feedback{color:#a94442}.has-feedback label.sr-only~.form-control-feedback{top:0}.help-block{display:block;margin-top:5px;margin-bottom:10px;color:#737373}.form-horizontal .radio,.form-horizontal .checkbox,.form-horizontal .radio-inline,.form-horizontal .checkbox-inline{margin-top:0;margin-bottom:0;padding-top:7px}.form-horizontal .radio,.form-horizontal .checkbox{min-height:27px}.form-horizontal .form-group{margin-left:-15px;margin-right:-15px}.form-horizontal .form-group:before{content:" ";display:table}.form-horizontal .form-group:after{content:" ";display:table;clear:both}.form-horizontal .has-feedback .form-control-feedback{top:0;right:15px}.btn{display:inline-block;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.btn:focus,.btn:active:focus,.btn.active:focus{outline:thin dotted;outline:5px auto -webkit-focus-ring-color;outline-offset:-2px}.btn:hover,.btn:focus{color:#333;text-decoration:none}.btn:active,.btn.active{outline:0;background-image:none;box-shadow:inset 0 3px 5px rgba(0,0,0,.125)}.btn.disabled,.btn[disabled],fieldset[disabled] .btn{cursor:not-allowed;pointer-events:none;opacity:.65;filter:alpha(opacity=65);box-shadow:none}.btn-default{color:#333;background-color:#fff;border-color:#ccc}.btn-default:hover,.btn-default:focus,.btn-default:active,.btn-default.active,.open>.btn-default.dropdown-toggle{color:#333;background-color:#e6e6e6;border-color:#adadad}.btn-default:active,.btn-default.active,.open>.btn-default.dropdown-toggle{background-image:none}.btn-default.disabled,.btn-default.disabled:hover,.btn-default.disabled:focus,.btn-default.disabled:active,.btn-default.disabled.active,.btn-default[disabled],.btn-default[disabled]:hover,.btn-default[disabled]:focus,.btn-default[disabled]:active,.btn-default[disabled].active,fieldset[disabled] .btn-default,fieldset[disabled] .btn-default:hover,fieldset[disabled] .btn-default:focus,fieldset[disabled] .btn-default:active,fieldset[disabled] .btn-default.active{background-color:#fff;border-color:#ccc}.btn-default .badge{color:#fff;background-color:#333}.btn-primary{color:#fff;background-color:#428bca;border-color:#357ebd}.btn-primary:hover,.btn-primary:focus,.btn-primary:active,.btn-primary.active,.open>.btn-primary.dropdown-toggle{color:#fff;background-color:#3071a9;border-color:#285e8e}.btn-primary:active,.btn-primary.active,.open>.btn-primary.dropdown-toggle{background-image:none}.btn-primary.disabled,.btn-primary.disabled:hover,.btn-primary.disabled:focus,.btn-primary.disabled:active,.btn-primary.disabled.active,.btn-primary[disabled],.btn-primary[disabled]:hover,.btn-primary[disabled]:focus,.btn-primary[disabled]:active,.btn-primary[disabled].active,fieldset[disabled] .btn-primary,fieldset[disabled] .btn-primary:hover,fieldset[disabled] .btn-primary:focus,fieldset[disabled] .btn-primary:active,fieldset[disabled] .btn-primary.active{background-color:#428bca;border-color:#357ebd}.btn-primary .badge{color:#428bca;background-color:#fff}.btn-success{color:#fff;background-color:#5cb85c;border-color:#4cae4c}.btn-success:hover,.btn-success:focus,.btn-success:active,.btn-success.active,.open>.btn-success.dropdown-toggle{color:#fff;background-color:#449d44;border-color:#398439}.btn-success:active,.btn-success.active,.open>.btn-success.dropdown-toggle{background-image:none}.btn-success.disabled,.btn-success.disabled:hover,.btn-success.disabled:focus,.btn-success.disabled:active,.btn-success.disabled.active,.btn-success[disabled],.btn-success[disabled]:hover,.btn-success[disabled]:focus,.btn-success[disabled]:active,.btn-success[disabled].active,fieldset[disabled] .btn-success,fieldset[disabled] .btn-success:hover,fieldset[disabled] .btn-success:focus,fieldset[disabled] .btn-success:active,fieldset[disabled] .btn-success.active{background-color:#5cb85c;border-color:#4cae4c}.btn-success .badge{color:#5cb85c;background-color:#fff}.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}.btn-info:hover,.btn-info:focus,.btn-info:active,.btn-info.active,.open>.btn-info.dropdown-toggle{color:#fff;background-color:#31b0d5;border-color:#269abc}.btn-info:active,.btn-info.active,.open>.btn-info.dropdown-toggle{background-image:none}.btn-info.disabled,.btn-info.disabled:hover,.btn-info.disabled:focus,.btn-info.disabled:active,.btn-info.disabled.active,.btn-info[disabled],.btn-info[disabled]:hover,.btn-info[disabled]:focus,.btn-info[disabled]:active,.btn-info[disabled].active,fieldset[disabled] .btn-info,fieldset[disabled] .btn-info:hover,fieldset[disabled] .btn-info:focus,fieldset[disabled] .btn-info:active,fieldset[disabled] .btn-info.active{background-color:#5bc0de;border-color:#46b8da}.btn-info .badge{color:#5bc0de;background-color:#fff}.btn-warning{color:#fff;background-color:#f0ad4e;border-color:#eea236}.btn-warning:hover,.btn-warning:focus,.btn-warning:active,.btn-warning.active,.open>.btn-warning.dropdown-toggle{color:#fff;background-color:#ec971f;border-color:#d58512}.btn-warning:active,.btn-warning.active,.open>.btn-warning.dropdown-toggle{background-image:none}.btn-warning.disabled,.btn-warning.disabled:hover,.btn-warning.disabled:focus,.btn-warning.disabled:active,.btn-warning.disabled.active,.btn-warning[disabled],.btn-warning[disabled]:hover,.btn-warning[disabled]:focus,.btn-warning[disabled]:active,.btn-warning[disabled].active,fieldset[disabled] .btn-warning,fieldset[disabled] .btn-warning:hover,fieldset[disabled] .btn-warning:focus,fieldset[disabled] .btn-warning:active,fieldset[disabled] .btn-warning.active{background-color:#f0ad4e;border-color:#eea236}.btn-warning .badge{color:#f0ad4e;background-color:#fff}.btn-danger{color:#fff;background-color:#d9534f;border-color:#d43f3a}.btn-danger:hover,.btn-danger:focus,.btn-danger:active,.btn-danger.active,.open>.btn-danger.dropdown-toggle{color:#fff;background-color:#c9302c;border-color:#ac2925}.btn-danger:active,.btn-danger.active,.open>.btn-danger.dropdown-toggle{background-image:none}.btn-danger.disabled,.btn-danger.disabled:hover,.btn-danger.disabled:focus,.btn-danger.disabled:active,.btn-danger.disabled.active,.btn-danger[disabled],.btn-danger[disabled]:hover,.btn-danger[disabled]:focus,.btn-danger[disabled]:active,.btn-danger[disabled].active,fieldset[disabled] .btn-danger,fieldset[disabled] .btn-danger:hover,fieldset[disabled] .btn-danger:focus,fieldset[disabled] .btn-danger:active,fieldset[disabled] .btn-danger.active{background-color:#d9534f;border-color:#d43f3a}.btn-danger .badge{color:#d9534f;background-color:#fff}.btn-link{color:#428bca;font-weight:400;cursor:pointer;border-radius:0}.btn-link,.btn-link:active,.btn-link[disabled],fieldset[disabled] .btn-link{background-color:transparent;box-shadow:none}.btn-link,.btn-link:hover,.btn-link:focus,.btn-link:active{border-color:transparent}.btn-link:hover,.btn-link:focus{color:#2a6496;text-decoration:underline;background-color:transparent}.btn-link[disabled]:hover,.btn-link[disabled]:focus,fieldset[disabled] .btn-link:hover,fieldset[disabled] .btn-link:focus{color:#777;text-decoration:none}.btn-lg{padding:10px 16px;font-size:18px;line-height:1.33;border-radius:6px}.btn-sm{padding:5px 10px}.btn-sm,.btn-xs{font-size:12px;line-height:1.5;border-radius:3px}.btn-xs{padding:1px 5px}.btn-block{display:block;width:100%}.btn-block+.btn-block{margin-top:5px}input[type="submit"].btn-block,input[type="reset"].btn-block,input[type="button"].btn-block{width:100%}.fade{opacity:0;transition:opacity .15s linear}.fade.in{opacity:1}.collapse{display:none}.collapse.in{display:block}tr.collapse.in{display:table-row}tbody.collapse.in{display:table-row-group}.collapsing{position:relative;height:0;overflow:hidden;transition:height .35s ease}.input-group{position:relative;display:table;border-collapse:separate}.input-group[class*="col-"]{float:none;padding-left:0;padding-right:0}.input-group .form-control{position:relative;z-index:2;float:left;width:100%;margin-bottom:0}.input-group-addon,.input-group-btn,.input-group .form-control{display:table-cell}.input-group-addon:not(:first-child):not(:last-child),.input-group-btn:not(:first-child):not(:last-child),.input-group .form-control:not(:first-child):not(:last-child){border-radius:0}.input-group-addon{white-space:nowrap}.input-group-addon,.input-group-btn{width:1%;vertical-align:middle}.input-group-addon{padding:6px 12px;font-size:14px;font-weight:400;line-height:1;color:#555;text-align:center;background-color:#eee;border:1px solid #ccc;border-radius:4px}.input-group-addon.input-sm,.form-horizontal .form-group-sm .input-group-addon.form-control,.input-group-sm>.input-group-addon,.input-group-sm>.input-group-btn>.input-group-addon.btn{padding:5px 10px;font-size:12px;border-radius:3px}.input-group-addon.input-lg,.form-horizontal .form-group-lg .input-group-addon.form-control,.input-group-lg>.input-group-addon,.input-group-lg>.input-group-btn>.input-group-addon.btn{padding:10px 16px;font-size:18px;border-radius:6px}.input-group-addon input[type="radio"],.input-group-addon input[type="checkbox"]{margin-top:0}.input-group .form-control:first-child,.input-group-addon:first-child,.input-group-btn:first-child>.btn,.input-group-btn:first-child>.btn-group>.btn,.input-group-btn:first-child>.dropdown-toggle,.input-group-btn:last-child>.btn:not(:last-child):not(.dropdown-toggle),.input-group-btn:last-child>.btn-group:not(:last-child)>.btn{border-bottom-right-radius:0;border-top-right-radius:0}.input-group-addon:first-child{border-right:0}.input-group .form-control:last-child,.input-group-addon:last-child,.input-group-btn:last-child>.btn,.input-group-btn:last-child>.btn-group>.btn,.input-group-btn:last-child>.dropdown-toggle,.input-group-btn:first-child>.btn:not(:first-child),.input-group-btn:first-child>.btn-group:not(:first-child)>.btn{border-bottom-left-radius:0;border-top-left-radius:0}.input-group-addon:last-child{border-left:0}.input-group-btn{font-size:0;white-space:nowrap}.input-group-btn,.input-group-btn>.btn{position:relative}.input-group-btn>.btn+.btn{margin-left:-1px}.input-group-btn>.btn:hover,.input-group-btn>.btn:focus,.input-group-btn>.btn:active{z-index:2}.input-group-btn:first-child>.btn,.input-group-btn:first-child>.btn-group{margin-right:-1px}.input-group-btn:last-child>.btn,.input-group-btn:last-child>.btn-group{margin-left:-1px}.pagination{display:inline-block;padding-left:0;margin:20px 0;border-radius:4px}.pagination>li{display:inline}.pagination>li>a,.pagination>li>span{position:relative;float:left;padding:6px 12px;line-height:1.4285714;text-decoration:none;color:#428bca;background-color:#fff;border:1px solid #ddd;margin-left:-1px}.pagination>li:first-child>a,.pagination>li:first-child>span{margin-left:0;border-bottom-left-radius:4px;border-top-left-radius:4px}.pagination>li:last-child>a,.pagination>li:last-child>span{border-bottom-right-radius:4px;border-top-right-radius:4px}.pagination>li>a:hover,.pagination>li>a:focus,.pagination>li>span:hover,.pagination>li>span:focus{color:#2a6496;background-color:#eee;border-color:#ddd}.pagination>.active>a,.pagination>.active>a:hover,.pagination>.active>a:focus,.pagination>.active>span,.pagination>.active>span:hover,.pagination>.active>span:focus{z-index:2;color:#fff;background-color:#428bca;border-color:#428bca;cursor:default}.pagination>.disabled>span,.pagination>.disabled>span:hover,.pagination>.disabled>span:focus,.pagination>.disabled>a,.pagination>.disabled>a:hover,.pagination>.disabled>a:focus{color:#777;background-color:#fff;border-color:#ddd;cursor:not-allowed}.pagination-lg>li>a,.pagination-lg>li>span{padding:10px 16px;font-size:18px}.pagination-lg>li:first-child>a,.pagination-lg>li:first-child>span{border-bottom-left-radius:6px;border-top-left-radius:6px}.pagination-lg>li:last-child>a,.pagination-lg>li:last-child>span{border-bottom-right-radius:6px;border-top-right-radius:6px}.pagination-sm>li>a,.pagination-sm>li>span{padding:5px 10px;font-size:12px}.pagination-sm>li:first-child>a,.pagination-sm>li:first-child>span{border-bottom-left-radius:3px;border-top-left-radius:3px}.pagination-sm>li:last-child>a,.pagination-sm>li:last-child>span{border-bottom-right-radius:3px;border-top-right-radius:3px}.close{float:right;font-size:21px;font-weight:700;line-height:1;color:#000;text-shadow:0 1px 0 #fff;opacity:.2;filter:alpha(opacity=20)}.close:hover,.close:focus{color:#000;text-decoration:none;cursor:pointer;opacity:.5;filter:alpha(opacity=50)}button.close{padding:0;cursor:pointer;background:0 0;border:0;-webkit-appearance:none}.modal-open,.modal{overflow:hidden}.modal{display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:1050;-webkit-overflow-scrolling:touch;outline:0}.modal.fade .modal-dialog{transform:translate3d(0,-25%,0);transition:transform .3s ease-out}.modal.in .modal-dialog{transform:translate3d(0,0,0)}.modal-open .modal{overflow-x:hidden;overflow-y:auto}.modal-dialog{position:relative;width:auto;margin:10px}.modal-content{position:relative;background-color:#fff;border:1px solid #999;border:1px solid rgba(0,0,0,.2);border-radius:6px;box-shadow:0 3px 9px rgba(0,0,0,.5);background-clip:padding-box;outline:0}.modal-backdrop{position:fixed;top:0;right:0;bottom:0;left:0;z-index:1040;background-color:#000}.modal-backdrop.fade{opacity:0;filter:alpha(opacity=0)}.modal-backdrop.in{opacity:.5;filter:alpha(opacity=50)}.modal-header{padding:15px;border-bottom:1px solid #e5e5e5;min-height:16.4285714px}.modal-header .close{margin-top:-2px}.modal-title{margin:0;line-height:1.4285714}.modal-body{position:relative;padding:15px}.modal-footer{padding:15px;text-align:right;border-top:1px solid #e5e5e5}.modal-footer:before,.modal-footer:after{content:" ";display:table}.modal-footer:after{clear:both}.modal-footer .btn+.btn{margin-left:5px;margin-bottom:0}.modal-footer .btn-group .btn+.btn{margin-left:-1px}.modal-footer .btn-block+.btn-block{margin-left:0}.modal-scrollbar-measure{position:absolute;top:-9999px;width:50px;height:50px;overflow:scroll}.clearfix:before,.clearfix:after{content:" ";display:table}.clearfix:after{clear:both}.center-block{display:block;margin-left:auto;margin-right:auto}.pull-right{float:right!important}.pull-left{float:left!important}.hide{display:none!important}.show{display:block!important}.invisible{visibility:hidden}.text-hide{font:0/0 a;color:transparent;text-shadow:none;background-color:transparent;border:0}.hidden{display:none!important;visibility:hidden!important}.affix{position:fixed;transform:translate3d(0,0,0)}.hljs{display:block;overflow-x:auto;padding:.5em;background:#002b36;color:#839496;-webkit-text-size-adjust:none}.hljs-comment,.hljs-template_comment,.diff .hljs-header,.hljs-doctype,.hljs-pi,.lisp .hljs-string,.hljs-javadoc{color:#586e75}.hljs-keyword,.hljs-winutils,.method,.hljs-addition,.css .hljs-tag,.hljs-request,.hljs-status,.nginx .hljs-title{color:#859900}.hljs-number,.hljs-command,.hljs-string,.hljs-tag .hljs-value,.hljs-rules .hljs-value,.hljs-phpdoc,.hljs-dartdoc,.tex .hljs-formula,.hljs-regexp,.hljs-hexcolor,.hljs-link_url{color:#2aa198}.hljs-title,.hljs-localvars,.hljs-chunk,.hljs-decorator,.hljs-built_in,.hljs-identifier,.vhdl .hljs-literal,.hljs-id,.css .hljs-function{color:#268bd2}.hljs-attribute,.hljs-variable,.lisp .hljs-body,.smalltalk .hljs-number,.hljs-constant,.hljs-class .hljs-title,.hljs-parent,.hljs-type,.hljs-link_reference{color:#b58900}.hljs-preprocessor,.hljs-preprocessor .hljs-keyword,.hljs-pragma,.hljs-shebang,.hljs-symbol,.hljs-symbol .hljs-string,.diff .hljs-change,.hljs-special,.hljs-attr_selector,.hljs-subst,.hljs-cdata,.css .hljs-pseudo,.hljs-header{color:#cb4b16}.hljs-deletion,.hljs-important{color:#dc322f}.hljs-link_label{color:#6c71c4}.tex .hljs-formula{background:#073642}*,*:before,*:after{box-sizing:border-box}html{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}article,aside,details,figcaption,figure,footer,header,hgroup,main,nav,section,summary{display:block}audio,canvas,progress,video{display:inline-block;vertical-align:baseline}audio:not([controls]){display:none;height:0}[hidden],template{display:none}a{background:0 0}a:active,a:hover{outline:0}abbr[title]{border-bottom:1px dotted}b,strong{font-weight:700}dfn{font-style:italic}h1{margin:.67em 0}mark{background:#ff0;color:#000}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sup{top:-.5em}sub{bottom:-.25em}images{border:0}svg:not(:root){overflow:hidden}figure{margin:1em 40px}hr{box-sizing:content-box;height:0}pre{overflow:auto}code,kbd{font-size:1em}code,kbd,pre,samp{font-family:monospace,monospace}samp{font-size:1em}button,input,optgroup,select,textarea{color:inherit;font:inherit;margin:0}button{overflow:visible}button,select{text-transform:none}button,html input[type="button"],input[type="reset"],input[type="submit"]{-webkit-appearance:button;cursor:pointer}button[disabled],html input[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{line-height:normal}input[type="checkbox"],input[type="radio"]{box-sizing:border-box;padding:0;margin-right:5px}input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-outer-spin-button{height:auto}input[type="search"]{-webkit-appearance:textfield;box-sizing:content-box}input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit-search-decoration{-webkit-appearance:none}fieldset{border:1px solid silver;margin:0 2px;padding:.35em .625em .75em}legend{border:0;padding:0}textarea{overflow:auto}optgroup{font-weight:700}table{border-collapse:collapse;border-spacing:0}.debug{background-color:#ffc0cb!important}.ellipsis{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ir{background-color:transparent;border:0;overflow:hidden}.ir::before{content:'';display:block;height:150%;width:0}html{font-size:.875em;background:#fff;color:#373D49}html,body{font-family:Georgia,Cambria,serif;height:100%}body{font-size:1rem;font-weight:400;line-height:2rem}ul,ol{margin-bottom:.83999rem;padding-top:.16001rem}li{font-feature-settings:'kern' 1,'onum' 1,'liga' 1;margin-left:1rem}li>ul,li>ol{margin-bottom:0}p{padding-top:.66001rem;font-feature-settings:'kern' 1,'onum' 1,'liga' 1;margin-top:0}p,pre{margin-bottom:1.33999rem}pre{font-size:1rem;padding:.66001rem 9.5px 9.5px;line-height:2rem;background:linear-gradient(to bottom,#fff 0,#fff .75rem,#f5f7fa .75rem,#f5f7fa 2.75rem,#fff 2.75rem,#fff 4rem);background-size:100% 4rem;border-color:#D3DAEA}blockquote{margin:0}blockquote p{font-size:1rem;margin-bottom:.33999rem;font-style:italic;padding:.66001rem 1rem 1rem;border-left:3px solid #A0AABF}th,td{padding:12px}h1,h2,h3,h4,h5,h6{font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;font-feature-settings:'dlig' 1,'liga' 1,'lnum' 1,'kern' 1;font-style:normal;font-weight:600;margin-top:0}h1{line-height:3rem;font-size:2.0571429rem;margin-bottom:.21999rem;padding-top:.78001rem}h2{font-size:1.953125rem;margin-bottom:.1835837rem;padding-top:.8164163rem}h2,h3{line-height:3rem}h3{font-size:1.6457143rem;margin-bottom:.07599rem;padding-top:.92401rem}h4{font-size:1.5625rem;margin-bottom:.546865rem;padding-top:.453135rem}h5{font-size:1.25rem;margin-bottom:-.56251rem;padding-top:.56251rem}h6{font-size:1rem;margin-bottom:-.65001rem;padding-top:.65001rem}a{cursor:pointer;color:#35D7BB;text-decoration:none}a:hover,a:focus{border-bottom-color:#35D7BB;color:#dff9f4}img{height:auto;max-width:100%}dt{font-style:italic;font-weight:600}.g{display:block}.g:after{clear:both;content:'';display:table}.g-b{float:left;margin:0;width:100%}.g{margin-left:-16px;margin-right:-16px}.g-b{padding-left:16px;padding-right:16px}.g-b--center{display:block;float:none;margin:0 auto}.g-b--right{float:right}.g-b--1of1{width:100%}.g-b--1of2,.g-b--2of4,.g-b--3of6,.g-b--4of8,.g-b--5of10,.g-b--6of12{width:50%}.g-b--1of3,.g-b--2of6,.g-b--4of12{width:33.333%}.g-b--2of3,.g-b--4of6,.g-b--8of12{width:66.666%}.g-b--1of4,.g-b--2of8,.g-b--3of12{width:25%}.g-b--3of4,.g-b--6of8,.g-b--9of12{width:75%}.g-b--1of5,.g-b--2of10{width:20%}.g-b--2of5,.g-b--4of10{width:40%}.g-b--3of5,.g-b--6of10{width:60%}.g-b--4of5,.g-b--8of10{width:80%}.g-b--1of6,.g-b--2of12{width:16.666%}.g-b--5of6,.g-b--10of12{width:83.333%}.g-b--1of8{width:12.5%}.g-b--3of8{width:37.5%}.g-b--5of8{width:62.5%}.g-b--7of8{width:87.5%}.g-b--1of10{width:10%}.g-b--3of10{width:30%}.g-b--7of10{width:70%}.g-b--9of10{width:90%}.g-b--1of12{width:8.333%}.g-b--5of12{width:41.666%}.g-b--7of12{width:58.333%}.g-b--11of12{width:91.666%}.g-b--push--1of1{margin-left:100%}.g-b--push--1of2,.g-b--push--2of4,.g-b--push--3of6,.g-b--push--4of8,.g-b--push--5of10,.g-b--push--6of12{margin-left:50%}.g-b--push--1of3,.g-b--push--2of6,.g-b--push--4of12{margin-left:33.333%}.g-b--push--2of3,.g-b--push--4of6,.g-b--push--8of12{margin-left:66.666%}.g-b--push--1of4,.g-b--push--2of8,.g-b--push--3of12{margin-left:25%}.g-b--push--3of4,.g-b--push--6of8,.g-b--push--9of12{margin-left:75%}.g-b--push--1of5,.g-b--push--2of10{margin-left:20%}.g-b--push--2of5,.g-b--push--4of10{margin-left:40%}.g-b--push--3of5,.g-b--push--6of10{margin-left:60%}.g-b--push--4of5,.g-b--push--8of10{margin-left:80%}.g-b--push--1of6,.g-b--push--2of12{margin-left:16.666%}.g-b--push--5of6,.g-b--push--10of12{margin-left:83.333%}.g-b--push--1of8{margin-left:12.5%}.g-b--push--3of8{margin-left:37.5%}.g-b--push--5of8{margin-left:62.5%}.g-b--push--7of8{margin-left:87.5%}.g-b--push--1of10{margin-left:10%}.g-b--push--3of10{margin-left:30%}.g-b--push--7of10{margin-left:70%}.g-b--push--9of10{margin-left:90%}.g-b--push--1of12{margin-left:8.333%}.g-b--push--5of12{margin-left:41.666%}.g-b--push--7of12{margin-left:58.333%}.g-b--push--11of12{margin-left:91.666%}.g-b--pull--1of1{margin-right:100%}.g-b--pull--1of2,.g-b--pull--2of4,.g-b--pull--3of6,.g-b--pull--4of8,.g-b--pull--5of10,.g-b--pull--6of12{margin-right:50%}.g-b--pull--1of3,.g-b--pull--2of6,.g-b--pull--4of12{margin-right:33.333%}.g-b--pull--2of3,.g-b--pull--4of6,.g-b--pull--8of12{margin-right:66.666%}.g-b--pull--1of4,.g-b--pull--2of8,.g-b--pull--3of12{margin-right:25%}.g-b--pull--3of4,.g-b--pull--6of8,.g-b--pull--9of12{margin-right:75%}.g-b--pull--1of5,.g-b--pull--2of10{margin-right:20%}.g-b--pull--2of5,.g-b--pull--4of10{margin-right:40%}.g-b--pull--3of5,.g-b--pull--6of10{margin-right:60%}.g-b--pull--4of5,.g-b--pull--8of10{margin-right:80%}.g-b--pull--1of6,.g-b--pull--2of12{margin-right:16.666%}.g-b--pull--5of6,.g-b--pull--10of12{margin-right:83.333%}.g-b--pull--1of8{margin-right:12.5%}.g-b--pull--3of8{margin-right:37.5%}.g-b--pull--5of8{margin-right:62.5%}.g-b--pull--7of8{margin-right:87.5%}.g-b--pull--1of10{margin-right:10%}.g-b--pull--3of10{margin-right:30%}.g-b--pull--7of10{margin-right:70%}.g-b--pull--9of10{margin-right:90%}.g-b--pull--1of12{margin-right:8.333%}.g-b--pull--5of12{margin-right:41.666%}.g-b--pull--7of12{margin-right:58.333%}.g-b--pull--11of12{margin-right:91.666%}.splashscreen{position:fixed;top:0;left:0;width:100%;height:100%;background-color:#373D49;z-index:22}.splashscreen-dillinger{width:260px;height:auto;display:block;margin:0 auto;padding-bottom:3rem}.splashscreen p{font-size:1.25rem;padding-top:.56251rem;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;text-align:center;max-width:500px;margin:0 auto;color:#FFF}.sp-center{position:relative;transform:translateY(-50%);top:50%}.open-menu>.wrapper{overflow-x:hidden}.page{margin:0 auto;position:relative;top:0;left:0;width:100%;height:100%;z-index:2;transition:all .25s ease-in-out;background-color:#fff;padding-top:51px;will-change:left}.open-menu .page{left:270px}.title{line-height:1rem;font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem;font-weight:500;color:#A0AABF;letter-spacing:1px;text-transform:uppercase;padding-left:16px;padding-right:16px;margin-top:1rem}.split-preview .title{padding-left:0}.title-document{line-height:1rem;font-size:1.25rem;margin-bottom:.89999rem;padding-top:.10001rem;font-weight:400;font-family:"Ubuntu Mono",Monaco;color:#373D49;padding-left:16px;padding-right:16px;width:80%;min-width:300px;outline:0;border:none}.icon{display:block;margin:0 auto;width:36px;height:36px;border-radius:3px;text-align:center}.icon svg{display:inline-block;margin-left:auto;margin-right:auto}.icon-preview{background-color:#373D49;line-height:40px}.icon-preview svg{width:19px;height:12px}.icon-settings{background-color:#373D49;line-height:44px}.icon-settings svg{width:18px;height:18px}.icon-link{width:16px;height:16px;line-height:1;margin-right:24px;text-align:right}.navbar{background-color:#373D49;height:51px;width:100%;position:fixed;top:0;left:0;z-index:6;transition:all .25s ease-in-out;will-change:left}.navbar:after{content:"";display:table;clear:both}.open-menu .navbar{left:270px}.navbar-brand{float:left;margin:0 0 0 24px;padding:0;line-height:42px}.navbar-brand svg{width:85px;height:11px}.nav-left{float:left}.nav-right{float:right}.nav-sidebar{width:100%}.menu{list-style:none;margin:0;padding:0}.menu a{border:0;color:#A0AABF;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;outline:none;text-transform:uppercase}.menu a:hover{color:#35D7BB}.menu .menu-item{border:0;display:none;float:left;margin:0;position:relative}.menu .menu-item>a{display:block;font-size:12px;height:51px;letter-spacing:1px;line-height:51px;padding:0 24px}.menu .menu-item--settings,.menu .menu-item--preview,.menu .menu-item--save-to.in-sidebar,.menu .menu-item--import-from.in-sidebar,.menu .menu-item--link-unlink.in-sidebar,.menu .menu-item--documents.in-sidebar{display:block}.menu .menu-item--documents{padding-bottom:1rem}.menu .menu-item.open>a{background-color:#1D212A}.menu .menu-item-icon>a{height:auto;padding:0}.menu .menu-item-icon:hover>a{background-color:transparent}.menu .menu-link.open i{background-color:#1D212A}.menu .menu-link.open g{fill:#35D7BB}.menu .menu-link-preview,.menu .menu-link-settings{margin-top:8px;width:51px}.menu-sidebar{width:100%}.menu-sidebar .menu-item{float:none;margin-bottom:1px;width:100%}.menu-sidebar .menu-item.open>a{background-color:#373D49}.menu-sidebar .open .caret{transform:rotate(180deg)}.menu-sidebar>.menu-item:hover .dropdown a,.menu-sidebar>.menu-item:hover .settings a{background-color:transparent}.menu-sidebar .menu-link{background-color:#373D49;font-weight:600}.menu-sidebar .menu-link:after{content:"";display:table;clear:both}.menu-sidebar .menu-link>span{float:left}.menu-sidebar .menu-link>.caret{float:right;text-align:right;top:22px}.menu-sidebar .dropdown,.menu-sidebar .settings{background-color:transparent;position:static;width:100%}.dropdown{position:absolute;right:0;top:51px;width:188px}.dropdown,.settings{display:none;background-color:#1D212A}.dropdown{padding:0}.dropdown,.settings,.sidebar-list{list-style:none;margin:0}.sidebar-list{padding:0}.dropdown li{margin:32px 0;padding:0 0 0 32px}.dropdown li,.settings li{line-height:1}.sidebar-list li{line-height:1;margin:32px 0;padding:0 0 0 32px}.dropdown a{color:#D0D6E2}.dropdown a,.settings a,.sidebar-list a{display:block;text-transform:none}.sidebar-list a{color:#D0D6E2}.dropdown a:after,.settings a:after,.sidebar-list a:after{content:"";display:table;clear:both}.dropdown .icon,.settings .icon,.sidebar-list .icon{float:right}.open .dropdown,.open .settings,.open .sidebar-list{display:block}.open .dropdown.collapse,.open .collapse.settings,.open .sidebar-list.collapse{display:none}.open .dropdown.collapse.in,.open .collapse.in.settings,.open .sidebar-list.collapse.in{display:block}.dropdown .unlinked .icon,.settings .unlinked .icon,.sidebar-list .unlinked .icon{opacity:.3}.dropdown.documents li,.documents.settings li,.sidebar-list.documents li{background-image:url("../img/icons/file.svg");background-position:240px center;background-repeat:no-repeat;background-size:14px 16px;padding:3px 32px}.dropdown.documents li.octocat,.documents.settings li.octocat,.sidebar-list.documents li.octocat{background-image:url("../img/icons/octocat.svg");background-position:234px center;background-size:24px 24px}.dropdown.documents li:last-child,.documents.settings li:last-child,.sidebar-list.documents li:last-child{margin-bottom:1rem}.dropdown.documents li.active a,.documents.settings li.active a,.sidebar-list.documents li.active a{color:#35D7BB}.settings{position:fixed;top:67px;right:16px;border-radius:3px;width:288px;background-color:#373D49;padding:16px;z-index:7}.show-settings .settings{display:block}.settings .has-checkbox{float:left}.settings form{display:-ms-flexbox;display:flex;-ms-flex-direction:row;flex-direction:row;-ms-flex-pack:justify;justify-content:space-between}.settings input{width:20%}.settings a{font-size:1.25rem;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:28px;color:#D0D6E2}.settings a:after{content:"";display:table;clear:both}.settings a:hover{color:#35D7BB}.settings li{border-bottom:1px solid #4F535B;margin:0;padding:16px 0}.settings li:last-child{border-bottom:none}.brand{border:none;display:block}.brand:hover g{fill:#35D7BB}.toggle{display:block;float:left;height:16px;padding:25px 16px 26px;width:40px}.toggle span:after,.toggle span:before{content:'';left:0;position:absolute;top:-6px}.toggle span:after{top:6px}.toggle span{display:block;position:relative}.toggle span,.toggle span:after,.toggle span:before{-webkit-backface-visibility:hidden;backface-visibility:hidden;background-color:#D3DAEA;height:2px;transition:all .3s;width:20px}.open-menu .toggle span{background-color:transparent}.open-menu .toggle span:before{transform:rotate(45deg) translate(3px,3px)}.open-menu .toggle span:after{transform:rotate(-45deg) translate(5px,-6px)}.caret{display:inline-block;width:0;height:0;margin-left:6px;vertical-align:middle;position:relative;top:-1px;border-top:4px solid;border-right:4px solid transparent;border-left:4px solid transparent}.sidebar{overflow:auto;height:100%;padding-right:15px;padding-bottom:15px;width:285px}.sidebar-wrapper{-webkit-overflow-scrolling:touch;background-color:#2B2F36;left:0;height:100%;overflow-y:hidden;position:fixed;top:0;width:285px;z-index:1}.sidebar-branding{width:160px;padding:0;margin:16px auto}.header{border-bottom:1px solid #E8E8E8;position:relative}.words,.characters{line-height:1rem;font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem;font-weight:500;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;z-index:5;position:absolute;right:16px;top:0}.words span,.characters span{color:#A0AABF}.words .counter,.characters .counter{color:#000}.words+.characters{top:22px}.mr10{margin-right:10px}.btn{text-align:center;display:inline-block;width:100%;text-transform:uppercase;font-weight:600;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:14px;text-shadow:0 1px 0 #1b8b77;padding:16px 24px;background-color:#35D7BB;border-radius:3px;margin:0 auto 16px;line-height:1;color:#fff;transition:all .15s linear;-webkit-font-smoothing:antialiased}.btn--new,.btn--save{display:block;width:238px}.btn--new:hover,.btn--new:focus,.btn--save:hover,.btn--save:focus{color:#fff;border-bottom-color:transparent;box-shadow:0 1px 3px #24b59c;text-shadow:0 1px 0 #24b59c}.btn--save{background-color:#4A5261;text-shadow:0 1px 1px #1e2127}.btn--save:hover,.btn--save:focus{color:#fff;border-bottom-color:transparent;box-shadow:0 1px 5px #08090a;text-shadow:none}.btn--delete{display:block;width:238px;background-color:transparent;font-size:12px;text-shadow:none}.btn--delete:hover,.btn--delete:focus{color:#fff;border-bottom-color:transparent;text-shadow:0 1px 0 #08090a;opacity:.8}.btn--delete-modal,.btn--ok,.btn--close{border-top:0;background-color:#4A5261;text-shadow:0 1px 0 #08090a;margin:0}.btn--delete-modal:hover,.btn--delete-modal:focus,.btn--ok:hover,.btn--ok:focus,.btn--close:hover,.btn--close:focus{color:#fff;background-color:#292d36;text-shadow:none}.btn--delete-modal{display:inline;width:auto}.overlay{position:absolute;top:0;left:0;width:100%;height:100%;background-color:rgba(55,61,73,.8);transition:all .25s ease-in-out;transition-timing-function:ease-out;will-change:left,opacity,visibility;z-index:5;opacity:0;visibility:hidden}.show-settings .overlay{visibility:visible;opacity:1}.switch{float:right;line-height:1}.switch input{display:none}.switch small{display:inline-block;cursor:pointer;padding:0 24px 0 0;transition:all ease .2s;background-color:#2B2F36;border-color:#2B2F36}.switch small,.switch small:before{border-radius:30px;box-shadow:inset 0 0 2px 0 #14171F}.switch small:before{display:block;content:'';width:28px;height:28px;background:#fff}.switch.checked small{padding-right:0;padding-left:24px;background-color:#35D7BB;box-shadow:none}.modal--dillinger.about .modal-dialog{font-size:1.25rem;max-width:500px}.modal--dillinger.scope .modal-dialog{max-width:300px;margin:5rem auto}.modal--dillinger .modal-dialog{max-width:600px;width:auto;margin:5rem auto}.modal--dillinger .modal-content{background:#373D49;border-radius:3px;box-shadow:0 2px 5px 0 #2C3B59;color:#fff;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;padding:2rem}.modal--dillinger ul{list-style-type:disc;margin:1rem 0;padding:0 0 0 1rem}.modal--dillinger li{padding:0;margin:0}.modal--dillinger .modal-header{border:0;padding:0}.modal--dillinger .modal-body{padding:0}.modal--dillinger .modal-footer{border:0;padding:0}.modal--dillinger .close{color:#fff;opacity:1}.modal-backdrop{background-color:#373D49}.pagination--dillinger{padding:0!important;margin:1.5rem 0!important;display:-ms-flexbox;display:flex;-ms-flex-pack:justify;justify-content:space-between;-ms-flex-direction:row;flex-direction:row;-ms-flex-align:center;align-items:center;-ms-flex-line-pack:stretch;align-content:stretch}.pagination--dillinger li{display:-ms-flexbox;display:flex;-ms-flex-positive:1;flex-grow:1;text-align:center}.pagination--dillinger li:first-child>a,.pagination--dillinger li.disabled>a,.pagination--dillinger li.disabled>a:hover,.pagination--dillinger li.disabled>a:focus,.pagination--dillinger li>a{background-color:transparent;border-color:#4F535B;border-right-color:transparent}.pagination--dillinger li.active>a,.pagination--dillinger li.active>a:hover,.pagination--dillinger li.active>a:focus{border-color:#4A5261;background-color:#4A5261;color:#fff}.pagination--dillinger li>a{float:none;color:#fff;width:100%;display:block;text-align:center;margin:0;border-right-color:transparent;padding:6px}.pagination--dillinger li>a:hover,.pagination--dillinger li>a:focus{border-color:#35D7BB;background-color:#35D7BB;color:#fff}.pagination--dillinger li:last-child a{border-color:#4F535B}.pagination--dillinger li:first-child a{border-right-color:transparent}.diNotify{position:absolute;z-index:9999;left:0;right:0;top:0;margin:0 auto;max-width:400px;text-align:center;transition:top .5s ease-in-out,opacity .5s ease-in-out;visibility:hidden}.diNotify-body{-webkit-font-smoothing:antialiased;background-color:#35D7BB;background:#666E7F;border-radius:3px;color:#fff;font-family:"Source Sans Pro","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;overflow:hidden;padding:1rem 2rem .5rem;display:-ms-flexbox;display:flex;-ms-flex-align:baseline;align-items:baseline;-ms-flex-pack:center;justify-content:center}.diNotify-icon{display:block;width:16px;height:16px;line-height:16px;position:relative;top:3px}.diNotify-message{padding-left:1rem}.zen-wrapper{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:10;background-color:#FFF;opacity:0;transition:opacity .25s ease-in-out}.zen-wrapper.on{opacity:1}.enter-zen-mode{background-image:url("../img/icons/enter-zen.svg");right:.5rem;top:.313rem;display:none}.enter-zen-mode,.close-zen-mode{font:0/0 a;color:transparent;text-shadow:none;background-color:transparent;border:0;background-repeat:no-repeat;width:32px;height:32px;display:block;position:absolute}.close-zen-mode{background-image:url("../img/icons/exit-zen.svg");right:1rem;top:1rem}.zen-page{position:relative;top:0;bottom:0;z-index:11;height:100%;width:100%}#zen{font-size:1.25rem;width:300px;height:80%;margin:0 auto;position:relative;top:10%}#zen:before,#zen:after{content:"";position:absolute;height:10%;width:100%;z-index:12;pointer-events:none}#preview .table{width:auto}.ui-resizable{position:relative}.ui-resizable-handle{position:absolute;font-size:.1px;z-index:99999;display:block}.ui-resizable-e{background-color:#666;border-right:8px solid #e8e8e8;border-left:1px solid #222;width:10px;z-index:88!important;position:relative}.ui-resizable-e:after{content:"-";display:block;position:absolute;top:calc(50% - 16px);left:0;height:25px;width:2px;background-color:rgba(0,0,0,.4);margin:3px}#editor{cursor:ew-resize;position:relative;z-index:auto}.profile-pic{float:left;width:250px}#_default_ a::before{color:#A0AABF}#_default_ img{display:none}#_default_ #_default_{display:block;float:left;max-width:38%;word-wrap:break-word}#_default_ .default-ad{display:none}#_default_ ._default_{display:block}#_default_ a{color:#35d7bb;text-decoration:none}#_default_ a:hover{color:#8ae8d8}#_default_ .default-image{display:none}#_default_ .default-title:after{content:" — "}#_default_ .default-title,#_default_ .default-text,#_default_ .default-description{display:inline}#_default_ .default-title{position:relative;font-weight:600;display:none}#_default_ a:before{position:relative;top:0;padding:5px;color:#a0aabf;content:"Ad";text-transform:uppercase;font-size:8px;font-family:Verdana,sans-serif}#_default_{display:block;float:left;max-width:38%;word-wrap:break-word}#_default_ ._default_{display:block;font-size:.75rem;height:51px;letter-spacing:1px;line-height:1rem;padding:18px 24px}body{max-width:1024px;margin:0 auto;overflow:auto;padding:2%}.split{overflow:scroll;padding:0!important;-webkit-overflow-scrolling:touch}.split-editor{padding-left:0;padding-right:0;position:relative;z-index:3}.show-preview .split-editor{display:none}.split-preview{background-color:#fff;display:none;top:0;position:relative;z-index:4}.show-preview .split-preview{display:block}#editor{font-size:1rem;font-family:"Ubuntu Mono",Monaco;font-weight:400;line-height:2rem;width:100%;height:100%}#editor .ace_gutter{-webkit-font-smoothing:antialiased}.editor-header{width:50%;float:left;border-bottom:1px solid #E8E8E8;position:relative}.editor-header--first{border-right:1px solid #E8E8E8}.editor-header .title{display:inline-block}.preview-html{padding:15px}.preview-html a{color:#A0AABF;text-decoration:underline}.preview-src{white-space:normal}.preview-mode-toggle-src{background-image:url("../img/icons/code.svg")}.preview-mode-toggle-src,.preview-mode-toggle-html{font:0/0 a;color:transparent;text-shadow:none;background-color:transparent;border:0;background-repeat:no-repeat;width:32px;height:32px;display:block;position:absolute;right:.5rem;top:.5rem;display:none}.preview-mode-toggle-html{background-image:url("../img/icons/eye.svg")}.sr-only{visibility:hidden;text-overflow:110%;overflow:hidden;top:-100px;position:absolute}.mnone{margin:0!important}@media screen and (min-width:27.5em){html{font-size:.875em}body{font-size:1rem}ul,ol{margin-bottom:.83999rem;padding-top:.16001rem}p{padding-top:.66001rem}p,pre{margin-bottom:1.33999rem}pre,blockquote p{font-size:1rem;padding-top:.66001rem}blockquote p{margin-bottom:.33999rem}h1{font-size:2.0571429rem;margin-bottom:.21999rem;padding-top:.78001rem}h2{font-size:1.953125rem;margin-bottom:.1835837rem;padding-top:.8164163rem}h3{font-size:1.6457143rem;margin-bottom:.07599rem;padding-top:.92401rem}h4{font-size:1.5625rem;margin-bottom:.546865rem;padding-top:.453135rem}h5{font-size:1.25rem;margin-bottom:-.56251rem;padding-top:.56251rem}h6{font-size:1rem;margin-bottom:-.65001rem;padding-top:.65001rem}.g{margin-left:-16px;margin-right:-16px}.g-b{padding-left:16px;padding-right:16px}.g-b--m1of1{width:100%}.g-b--m1of2,.g-b--m2of4,.g-b--m3of6,.g-b--m4of8,.g-b--m5of10,.g-b--m6of12{width:50%}.g-b--m1of3,.g-b--m2of6,.g-b--m4of12{width:33.333%}.g-b--m2of3,.g-b--m4of6,.g-b--m8of12{width:66.666%}.g-b--m1of4,.g-b--m2of8,.g-b--m3of12{width:25%}.g-b--m3of4,.g-b--m6of8,.g-b--m9of12{width:75%}.g-b--m1of5,.g-b--m2of10{width:20%}.g-b--m2of5,.g-b--m4of10{width:40%}.g-b--m3of5,.g-b--m6of10{width:60%}.g-b--m4of5,.g-b--m8of10{width:80%}.g-b--m1of6,.g-b--m2of12{width:16.666%}.g-b--m5of6,.g-b--m10of12{width:83.333%}.g-b--m1of8{width:12.5%}.g-b--m3of8{width:37.5%}.g-b--m5of8{width:62.5%}.g-b--m7of8{width:87.5%}.g-b--m1of10{width:10%}.g-b--m3of10{width:30%}.g-b--m7of10{width:70%}.g-b--m9of10{width:90%}.g-b--m1of12{width:8.333%}.g-b--m5of12{width:41.666%}.g-b--m7of12{width:58.333%}.g-b--m11of12{width:91.666%}.g-b--push--m1of1{margin-left:100%}.g-b--push--m1of2,.g-b--push--m2of4,.g-b--push--m3of6,.g-b--push--m4of8,.g-b--push--m5of10,.g-b--push--m6of12{margin-left:50%}.g-b--push--m1of3,.g-b--push--m2of6,.g-b--push--m4of12{margin-left:33.333%}.g-b--push--m2of3,.g-b--push--m4of6,.g-b--push--m8of12{margin-left:66.666%}.g-b--push--m1of4,.g-b--push--m2of8,.g-b--push--m3of12{margin-left:25%}.g-b--push--m3of4,.g-b--push--m6of8,.g-b--push--m9of12{margin-left:75%}.g-b--push--m1of5,.g-b--push--m2of10{margin-left:20%}.g-b--push--m2of5,.g-b--push--m4of10{margin-left:40%}.g-b--push--m3of5,.g-b--push--m6of10{margin-left:60%}.g-b--push--m4of5,.g-b--push--m8of10{margin-left:80%}.g-b--push--m1of6,.g-b--push--m2of12{margin-left:16.666%}.g-b--push--m5of6,.g-b--push--m10of12{margin-left:83.333%}.g-b--push--m1of8{margin-left:12.5%}.g-b--push--m3of8{margin-left:37.5%}.g-b--push--m5of8{margin-left:62.5%}.g-b--push--m7of8{margin-left:87.5%}.g-b--push--m1of10{margin-left:10%}.g-b--push--m3of10{margin-left:30%}.g-b--push--m7of10{margin-left:70%}.g-b--push--m9of10{margin-left:90%}.g-b--push--m1of12{margin-left:8.333%}.g-b--push--m5of12{margin-left:41.666%}.g-b--push--m7of12{margin-left:58.333%}.g-b--push--m11of12{margin-left:91.666%}.g-b--pull--m1of1{margin-right:100%}.g-b--pull--m1of2,.g-b--pull--m2of4,.g-b--pull--m3of6,.g-b--pull--m4of8,.g-b--pull--m5of10,.g-b--pull--m6of12{margin-right:50%}.g-b--pull--m1of3,.g-b--pull--m2of6,.g-b--pull--m4of12{margin-right:33.333%}.g-b--pull--m2of3,.g-b--pull--m4of6,.g-b--pull--m8of12{margin-right:66.666%}.g-b--pull--m1of4,.g-b--pull--m2of8,.g-b--pull--m3of12{margin-right:25%}.g-b--pull--m3of4,.g-b--pull--m6of8,.g-b--pull--m9of12{margin-right:75%}.g-b--pull--m1of5,.g-b--pull--m2of10{margin-right:20%}.g-b--pull--m2of5,.g-b--pull--m4of10{margin-right:40%}.g-b--pull--m3of5,.g-b--pull--m6of10{margin-right:60%}.g-b--pull--m4of5,.g-b--pull--m8of10{margin-right:80%}.g-b--pull--m1of6,.g-b--pull--m2of12{margin-right:16.666%}.g-b--pull--m5of6,.g-b--pull--m10of12{margin-right:83.333%}.g-b--pull--m1of8{margin-right:12.5%}.g-b--pull--m3of8{margin-right:37.5%}.g-b--pull--m5of8{margin-right:62.5%}.g-b--pull--m7of8{margin-right:87.5%}.g-b--pull--m1of10{margin-right:10%}.g-b--pull--m3of10{margin-right:30%}.g-b--pull--m7of10{margin-right:70%}.g-b--pull--m9of10{margin-right:90%}.g-b--pull--m1of12{margin-right:8.333%}.g-b--pull--m5of12{margin-right:41.666%}.g-b--pull--m7of12{margin-right:58.333%}.g-b--pull--m11of12{margin-right:91.666%}.splashscreen p{font-size:1.25rem;margin-bottom:1.43749rem;padding-top:.56251rem}.title{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.title-document{margin-bottom:.89999rem;padding-top:.10001rem}.title-document,.settings a{font-size:1.25rem}.words,.characters{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.modal--dillinger.about .modal-dialog,#zen{font-size:1.25rem}#zen{width:400px}#editor{font-size:1rem}}@media screen and (min-width:46.25em){html{font-size:.875em}body{font-size:1rem}ul,ol{margin-bottom:.83999rem;padding-top:.16001rem}p{padding-top:.66001rem}p,pre{margin-bottom:1.33999rem}pre,blockquote p{font-size:1rem;padding-top:.66001rem}blockquote p{margin-bottom:.33999rem}h1{font-size:2.0571429rem;margin-bottom:.21999rem;padding-top:.78001rem}h2{font-size:1.953125rem;margin-bottom:.1835837rem;padding-top:.8164163rem}h3{font-size:1.6457143rem;margin-bottom:.07599rem;padding-top:.92401rem}h4{font-size:1.5625rem;margin-bottom:.546865rem;padding-top:.453135rem}h5{font-size:1.25rem;margin-bottom:-.56251rem;padding-top:.56251rem}h6{font-size:1rem;margin-bottom:-.65001rem;padding-top:.65001rem}.g{margin-left:-16px;margin-right:-16px}.g-b{padding-left:16px;padding-right:16px}.g-b--t1of1{width:100%}.g-b--t1of2,.g-b--t2of4,.g-b--t3of6,.g-b--t4of8,.g-b--t5of10,.g-b--t6of12{width:50%}.g-b--t1of3,.g-b--t2of6,.g-b--t4of12{width:33.333%}.g-b--t2of3,.g-b--t4of6,.g-b--t8of12{width:66.666%}.g-b--t1of4,.g-b--t2of8,.g-b--t3of12{width:25%}.g-b--t3of4,.g-b--t6of8,.g-b--t9of12{width:75%}.g-b--t1of5,.g-b--t2of10{width:20%}.g-b--t2of5,.g-b--t4of10{width:40%}.g-b--t3of5,.g-b--t6of10{width:60%}.g-b--t4of5,.g-b--t8of10{width:80%}.g-b--t1of6,.g-b--t2of12{width:16.666%}.g-b--t5of6,.g-b--t10of12{width:83.333%}.g-b--t1of8{width:12.5%}.g-b--t3of8{width:37.5%}.g-b--t5of8{width:62.5%}.g-b--t7of8{width:87.5%}.g-b--t1of10{width:10%}.g-b--t3of10{width:30%}.g-b--t7of10{width:70%}.g-b--t9of10{width:90%}.g-b--t1of12{width:8.333%}.g-b--t5of12{width:41.666%}.g-b--t7of12{width:58.333%}.g-b--t11of12{width:91.666%}.g-b--push--t1of1{margin-left:100%}.g-b--push--t1of2,.g-b--push--t2of4,.g-b--push--t3of6,.g-b--push--t4of8,.g-b--push--t5of10,.g-b--push--t6of12{margin-left:50%}.g-b--push--t1of3,.g-b--push--t2of6,.g-b--push--t4of12{margin-left:33.333%}.g-b--push--t2of3,.g-b--push--t4of6,.g-b--push--t8of12{margin-left:66.666%}.g-b--push--t1of4,.g-b--push--t2of8,.g-b--push--t3of12{margin-left:25%}.g-b--push--t3of4,.g-b--push--t6of8,.g-b--push--t9of12{margin-left:75%}.g-b--push--t1of5,.g-b--push--t2of10{margin-left:20%}.g-b--push--t2of5,.g-b--push--t4of10{margin-left:40%}.g-b--push--t3of5,.g-b--push--t6of10{margin-left:60%}.g-b--push--t4of5,.g-b--push--t8of10{margin-left:80%}.g-b--push--t1of6,.g-b--push--t2of12{margin-left:16.666%}.g-b--push--t5of6,.g-b--push--t10of12{margin-left:83.333%}.g-b--push--t1of8{margin-left:12.5%}.g-b--push--t3of8{margin-left:37.5%}.g-b--push--t5of8{margin-left:62.5%}.g-b--push--t7of8{margin-left:87.5%}.g-b--push--t1of10{margin-left:10%}.g-b--push--t3of10{margin-left:30%}.g-b--push--t7of10{margin-left:70%}.g-b--push--t9of10{margin-left:90%}.g-b--push--t1of12{margin-left:8.333%}.g-b--push--t5of12{margin-left:41.666%}.g-b--push--t7of12{margin-left:58.333%}.g-b--push--t11of12{margin-left:91.666%}.g-b--pull--t1of1{margin-right:100%}.g-b--pull--t1of2,.g-b--pull--t2of4,.g-b--pull--t3of6,.g-b--pull--t4of8,.g-b--pull--t5of10,.g-b--pull--t6of12{margin-right:50%}.g-b--pull--t1of3,.g-b--pull--t2of6,.g-b--pull--t4of12{margin-right:33.333%}.g-b--pull--t2of3,.g-b--pull--t4of6,.g-b--pull--t8of12{margin-right:66.666%}.g-b--pull--t1of4,.g-b--pull--t2of8,.g-b--pull--t3of12{margin-right:25%}.g-b--pull--t3of4,.g-b--pull--t6of8,.g-b--pull--t9of12{margin-right:75%}.g-b--pull--t1of5,.g-b--pull--t2of10{margin-right:20%}.g-b--pull--t2of5,.g-b--pull--t4of10{margin-right:40%}.g-b--pull--t3of5,.g-b--pull--t6of10{margin-right:60%}.g-b--pull--t4of5,.g-b--pull--t8of10{margin-right:80%}.g-b--pull--t1of6,.g-b--pull--t2of12{margin-right:16.666%}.g-b--pull--t5of6,.g-b--pull--t10of12{margin-right:83.333%}.g-b--pull--t1of8{margin-right:12.5%}.g-b--pull--t3of8{margin-right:37.5%}.g-b--pull--t5of8{margin-right:62.5%}.g-b--pull--t7of8{margin-right:87.5%}.g-b--pull--t1of10{margin-right:10%}.g-b--pull--t3of10{margin-right:30%}.g-b--pull--t7of10{margin-right:70%}.g-b--pull--t9of10{margin-right:90%}.g-b--pull--t1of12{margin-right:8.333%}.g-b--pull--t5of12{margin-right:41.666%}.g-b--pull--t7of12{margin-right:58.333%}.g-b--pull--t11of12{margin-right:91.666%}.splashscreen-dillinger{width:500px}.splashscreen p{font-size:1.25rem;margin-bottom:1.43749rem;padding-top:.56251rem}.title{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.title-document{font-size:1.25rem;margin-bottom:.89999rem;padding-top:.10001rem}.menu .menu-item--save-to,.menu .menu-item--import-from{display:block}.menu .menu-item--preview,.menu .menu-item--save-to.in-sidebar,.menu .menu-item--import-from.in-sidebar{display:none}.settings a{font-size:1.25rem}.words,.characters{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.modal--dillinger.about .modal-dialog{font-size:1.25rem}.enter-zen-mode{display:block}.close-zen-mode{right:3rem;top:3rem}#zen{font-size:1.25rem;width:500px}.split-editor{border-right:1px solid #E8E8E8;float:left;padding-right:16px;width:50%}.show-preview .split-editor{display:block}.split-preview{display:block;float:right;position:relative;top:0;width:50%}#editor{font-size:1rem}.preview-mode-toggle-src,.preview-mode-toggle-html{display:block}}@media screen and (min-width:62.5em){html{font-size:.875em}body{font-size:1rem}ul,ol{margin-bottom:.83999rem;padding-top:.16001rem}p{padding-top:.66001rem}p,pre{margin-bottom:1.33999rem}pre,blockquote p{font-size:1rem;padding-top:.66001rem}blockquote p{margin-bottom:.33999rem}h1{font-size:2.0571429rem;margin-bottom:.21999rem;padding-top:.78001rem}h2{font-size:1.953125rem;margin-bottom:.1835837rem;padding-top:.8164163rem}h3{font-size:1.6457143rem;margin-bottom:.07599rem;padding-top:.92401rem}h4{font-size:1.5625rem;margin-bottom:.546865rem;padding-top:.453135rem}h5{font-size:1.25rem;margin-bottom:-.56251rem;padding-top:.56251rem}h6{font-size:1rem;margin-bottom:-.65001rem;padding-top:.65001rem}.g{margin-left:-16px;margin-right:-16px}.g-b{padding-left:16px;padding-right:16px}.g-b--d1of1{width:100%}.g-b--d1of2,.g-b--d2of4,.g-b--d3of6,.g-b--d4of8,.g-b--d5of10,.g-b--d6of12{width:50%}.g-b--d1of3,.g-b--d2of6,.g-b--d4of12{width:33.333%}.g-b--d2of3,.g-b--d4of6,.g-b--d8of12{width:66.666%}.g-b--d1of4,.g-b--d2of8,.g-b--d3of12{width:25%}.g-b--d3of4,.g-b--d6of8,.g-b--d9of12{width:75%}.g-b--d1of5,.g-b--d2of10{width:20%}.g-b--d2of5,.g-b--d4of10{width:40%}.g-b--d3of5,.g-b--d6of10{width:60%}.g-b--d4of5,.g-b--d8of10{width:80%}.g-b--d1of6,.g-b--d2of12{width:16.666%}.g-b--d5of6,.g-b--d10of12{width:83.333%}.g-b--d1of8{width:12.5%}.g-b--d3of8{width:37.5%}.g-b--d5of8{width:62.5%}.g-b--d7of8{width:87.5%}.g-b--d1of10{width:10%}.g-b--d3of10{width:30%}.g-b--d7of10{width:70%}.g-b--d9of10{width:90%}.g-b--d1of12{width:8.333%}.g-b--d5of12{width:41.666%}.g-b--d7of12{width:58.333%}.g-b--d11of12{width:91.666%}.g-b--push--d1of1{margin-left:100%}.g-b--push--d1of2,.g-b--push--d2of4,.g-b--push--d3of6,.g-b--push--d4of8,.g-b--push--d5of10,.g-b--push--d6of12{margin-left:50%}.g-b--push--d1of3,.g-b--push--d2of6,.g-b--push--d4of12{margin-left:33.333%}.g-b--push--d2of3,.g-b--push--d4of6,.g-b--push--d8of12{margin-left:66.666%}.g-b--push--d1of4,.g-b--push--d2of8,.g-b--push--d3of12{margin-left:25%}.g-b--push--d3of4,.g-b--push--d6of8,.g-b--push--d9of12{margin-left:75%}.g-b--push--d1of5,.g-b--push--d2of10{margin-left:20%}.g-b--push--d2of5,.g-b--push--d4of10{margin-left:40%}.g-b--push--d3of5,.g-b--push--d6of10{margin-left:60%}.g-b--push--d4of5,.g-b--push--d8of10{margin-left:80%}.g-b--push--d1of6,.g-b--push--d2of12{margin-left:16.666%}.g-b--push--d5of6,.g-b--push--d10of12{margin-left:83.333%}.g-b--push--d1of8{margin-left:12.5%}.g-b--push--d3of8{margin-left:37.5%}.g-b--push--d5of8{margin-left:62.5%}.g-b--push--d7of8{margin-left:87.5%}.g-b--push--d1of10{margin-left:10%}.g-b--push--d3of10{margin-left:30%}.g-b--push--d7of10{margin-left:70%}.g-b--push--d9of10{margin-left:90%}.g-b--push--d1of12{margin-left:8.333%}.g-b--push--d5of12{margin-left:41.666%}.g-b--push--d7of12{margin-left:58.333%}.g-b--push--d11of12{margin-left:91.666%}.g-b--pull--d1of1{margin-right:100%}.g-b--pull--d1of2,.g-b--pull--d2of4,.g-b--pull--d3of6,.g-b--pull--d4of8,.g-b--pull--d5of10,.g-b--pull--d6of12{margin-right:50%}.g-b--pull--d1of3,.g-b--pull--d2of6,.g-b--pull--d4of12{margin-right:33.333%}.g-b--pull--d2of3,.g-b--pull--d4of6,.g-b--pull--d8of12{margin-right:66.666%}.g-b--pull--d1of4,.g-b--pull--d2of8,.g-b--pull--d3of12{margin-right:25%}.g-b--pull--d3of4,.g-b--pull--d6of8,.g-b--pull--d9of12{margin-right:75%}.g-b--pull--d1of5,.g-b--pull--d2of10{margin-right:20%}.g-b--pull--d2of5,.g-b--pull--d4of10{margin-right:40%}.g-b--pull--d3of5,.g-b--pull--d6of10{margin-right:60%}.g-b--pull--d4of5,.g-b--pull--d8of10{margin-right:80%}.g-b--pull--d1of6,.g-b--pull--d2of12{margin-right:16.666%}.g-b--pull--d5of6,.g-b--pull--d10of12{margin-right:83.333%}.g-b--pull--d1of8{margin-right:12.5%}.g-b--pull--d3of8{margin-right:37.5%}.g-b--pull--d5of8{margin-right:62.5%}.g-b--pull--d7of8{margin-right:87.5%}.g-b--pull--d1of10{margin-right:10%}.g-b--pull--d3of10{margin-right:30%}.g-b--pull--d7of10{margin-right:70%}.g-b--pull--d9of10{margin-right:90%}.g-b--pull--d1of12{margin-right:8.333%}.g-b--pull--d5of12{margin-right:41.666%}.g-b--pull--d7of12{margin-right:58.333%}.g-b--pull--d11of12{margin-right:91.666%}.splashscreen-dillinger{width:700px}.splashscreen p{font-size:1.25rem;margin-bottom:1.43749rem;padding-top:.56251rem}.title{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.title-document{font-size:1.25rem;margin-bottom:.89999rem;padding-top:.10001rem}.menu .menu-item--export-as{display:block}.menu .menu-item--preview{display:none}.settings a{font-size:1.25rem}.words,.characters{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.modal--dillinger.about .modal-dialog,#zen{font-size:1.25rem}#zen{width:700px}#editor{font-size:1rem}}@media screen and (min-width:87.5em){html{font-size:.875em}body{font-size:1rem}ul,ol{margin-bottom:.83999rem;padding-top:.16001rem}p{padding-top:.66001rem}p,pre{margin-bottom:1.33999rem}pre,blockquote p{font-size:1rem;padding-top:.66001rem}blockquote p{margin-bottom:.33999rem}h1{font-size:2.0571429rem;margin-bottom:.21999rem;padding-top:.78001rem}h2{font-size:1.953125rem;margin-bottom:.1835837rem;padding-top:.8164163rem}h3{font-size:1.6457143rem;margin-bottom:.07599rem;padding-top:.92401rem}h4{font-size:1.5625rem;margin-bottom:.546865rem;padding-top:.453135rem}h5{font-size:1.25rem;margin-bottom:-.56251rem;padding-top:.56251rem}h6{font-size:1rem;margin-bottom:-.65001rem;padding-top:.65001rem}.splashscreen-dillinger{width:800px}.splashscreen p{font-size:1.25rem;margin-bottom:1.43749rem;padding-top:.56251rem}.title{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.title-document{margin-bottom:.89999rem;padding-top:.10001rem}.title-document,.settings a{font-size:1.25rem}.words,.characters{font-size:.8rem;margin-bottom:.77999rem;padding-top:.22001rem}.modal--dillinger.about .modal-dialog,#zen{font-size:1.25rem}#editor{font-size:1rem}}@media (min-width:768px){.form-inline .form-group{display:inline-block;margin-bottom:0;vertical-align:middle}.form-inline .form-control{display:inline-block;width:auto;vertical-align:middle}.form-inline .input-group{display:inline-table;vertical-align:middle}.form-inline .input-group .input-group-addon,.form-inline .input-group .input-group-btn,.form-inline .input-group .form-control{width:auto}.form-inline .input-group>.form-control{width:100%}.form-inline .control-label{margin-bottom:0;vertical-align:middle}.form-inline .radio,.form-inline .checkbox{display:inline-block;margin-top:0;margin-bottom:0;vertical-align:middle}.form-inline .radio label,.form-inline .checkbox label{padding-left:0}.form-inline .radio input[type="radio"],.form-inline .checkbox input[type="checkbox"]{position:relative;margin-left:0}.form-inline .has-feedback .form-control-feedback{top:0}.form-horizontal .control-label{text-align:right;margin-bottom:0;padding-top:7px}.form-horizontal .form-group-lg .control-label{padding-top:14.3px}.form-horizontal .form-group-sm .control-label{padding-top:6px}.modal-dialog{width:600px;margin:30px auto}.modal-content{box-shadow:0 5px 15px rgba(0,0,0,.5)}.modal-sm{width:300px}}@media (min-width:992px){.modal-lg{width:900px}}@media screen and (max-width:1200px){#_default_{max-width:30%}#_default_ ._default_{font-size:.825rem;line-height:.875rem;padding:12px 12px 6px 24px;text-align:justify}}@media screen and (max-width:1100px){#_default_{max-width:27%}#_default_ ._default_{font-size:.8rem;line-height:.85rem;padding:12px 6px 6px 24px;text-align:justify}}@media screen and (max-width:1000px){#_default_{max-width:24%}#_default_ ._default_{font-size:.775rem;line-height:.8rem;padding:12px 6px 6px 24px;text-align:justify}}@media screen and (max-width:900px){#_default_{max-width:30%}}@media screen and (max-width:767px){.table-responsive{width:100%;margin-bottom:15px;overflow-y:hidden;overflow-x:auto;-ms-overflow-style:-ms-autohiding-scrollbar;border:1px solid #ddd;-webkit-overflow-scrolling:touch}.table-responsive>.table{margin-bottom:0}.table-responsive>.table>thead>tr>th,.table-responsive>.table>thead>tr>td,.table-responsive>.table>tbody>tr>th,.table-responsive>.table>tbody>tr>td,.table-responsive>.table>tfoot>tr>th,.table-responsive>.table>tfoot>tr>td{white-space:nowrap}.table-responsive>.table-bordered{border:0}.table-responsive>.table-bordered>thead>tr>th:first-child,.table-responsive>.table-bordered>thead>tr>td:first-child,.table-responsive>.table-bordered>tbody>tr>th:first-child,.table-responsive>.table-bordered>tbody>tr>td:first-child,.table-responsive>.table-bordered>tfoot>tr>th:first-child,.table-responsive>.table-bordered>tfoot>tr>td:first-child{border-left:0}.table-responsive>.table-bordered>thead>tr>th:last-child,.table-responsive>.table-bordered>thead>tr>td:last-child,.table-responsive>.table-bordered>tbody>tr>th:last-child,.table-responsive>.table-bordered>tbody>tr>td:last-child,.table-responsive>.table-bordered>tfoot>tr>th:last-child,.table-responsive>.table-bordered>tfoot>tr>td:last-child{border-right:0}.table-responsive>.table-bordered>tbody>tr:last-child>th,.table-responsive>.table-bordered>tbody>tr:last-child>td,.table-responsive>.table-bordered>tfoot>tr:last-child>th,.table-responsive>.table-bordered>tfoot>tr:last-child>td{border-bottom:0}}@media screen and (max-width:720px){#_default_{max-width:60%}#_default_ ._default_{font-size:.75rem;line-height:1rem;padding:12px 24px}}@media screen and (max-width:620px){#_default_{max-width:50%}#_default_ ._default_{font-size:.66rem;letter-spacing:1px;line-height:1rem;padding:10px 24px}}@media screen and (max-width:520px){#_default_ ._default_{font-size:.4rem;line-height:.875rem;padding:6px 12px 6px 24px;text-align:justify}}@media screen and (max-width:460px){#_default_{display:none}}@media screen and (max-width:46.1875em){.editor-header{display:none}.editor-header--first{display:block;width:100%}}</style></head><body id="preview">
+<h1 class="code-line" data-line-start=0 data-line-end=1 ><a id="ScholarAI__Business_Plan__Investment_Overview_0"></a>ScholarAI - Business Plan &amp; Investment Overview</h1>
+<h2 class="code-line" data-line-start=2 data-line-end=3 ><a id="Table_of_Contents_2"></a>Table of Contents</h2>
+<ol>
+<li class="has-line-data" data-line-start="4" data-line-end="8">
+<p class="has-line-data" data-line-start="4" data-line-end="5"><a href="#problem-statement">Problem Statement</a></p>
+<ul>
+<li class="has-line-data" data-line-start="5" data-line-end="6"><a href="#the-educational-crisis-were-solving">The Educational Crisis We’re Solving</a></li>
+<li class="has-line-data" data-line-start="6" data-line-end="8"><a href="#the-indian-education-context">The Indian Education Context</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="8" data-line-end="13">
+<p class="has-line-data" data-line-start="8" data-line-end="9"><a href="#executive-summary">Executive Summary</a></p>
+<ul>
+<li class="has-line-data" data-line-start="9" data-line-end="10"><a href="#our-solution-comprehensive-educational-intelligence-platform">Our Solution: Comprehensive Educational Intelligence Platform</a></li>
+<li class="has-line-data" data-line-start="10" data-line-end="11"><a href="#unique-features--innovations">Unique Features &amp; Innovations</a></li>
+<li class="has-line-data" data-line-start="11" data-line-end="13"><a href="#key-value-propositions">Key Value Propositions</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="13" data-line-end="17">
+<p class="has-line-data" data-line-start="13" data-line-end="14"><a href="#market-analysis">Market Analysis</a></p>
+<ul>
+<li class="has-line-data" data-line-start="14" data-line-end="15"><a href="#market-size--opportunity">Market Size &amp; Opportunity</a></li>
+<li class="has-line-data" data-line-start="15" data-line-end="17"><a href="#market-trends--drivers">Market Trends &amp; Drivers</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="17" data-line-end="22">
+<p class="has-line-data" data-line-start="17" data-line-end="18"><a href="#market-feasibility--competitive-analysis">Market Feasibility &amp; Competitive Analysis</a></p>
+<ul>
+<li class="has-line-data" data-line-start="18" data-line-end="19"><a href="#india-market-feasibility">India Market Feasibility</a></li>
+<li class="has-line-data" data-line-start="19" data-line-end="20"><a href="#competitive-landscape">Competitive Landscape</a></li>
+<li class="has-line-data" data-line-start="20" data-line-end="22"><a href="#direct-competitors">Direct Competitors</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="22" data-line-end="27">
+<p class="has-line-data" data-line-start="22" data-line-end="23"><a href="#competitive-advantages">Competitive Advantages</a></p>
+<ul>
+<li class="has-line-data" data-line-start="23" data-line-end="24"><a href="#technology-differentiation">Technology Differentiation</a></li>
+<li class="has-line-data" data-line-start="24" data-line-end="25"><a href="#business-model-innovation">Business Model Innovation</a></li>
+<li class="has-line-data" data-line-start="25" data-line-end="27"><a href="#market-positioning">Market Positioning</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="27" data-line-end="34">
+<p class="has-line-data" data-line-start="27" data-line-end="28"><a href="#revenue-model">Revenue Model</a></p>
+<ul>
+<li class="has-line-data" data-line-start="28" data-line-end="29"><a href="#revenue-streams">Revenue Streams</a></li>
+<li class="has-line-data" data-line-start="29" data-line-end="30"><a href="#1-subscription-revenue-saas">Subscription Revenue (SaaS)</a></li>
+<li class="has-line-data" data-line-start="30" data-line-end="31"><a href="#2-usage-based-revenue">Usage-Based Revenue</a></li>
+<li class="has-line-data" data-line-start="31" data-line-end="32"><a href="#3-professional-services">Professional Services</a></li>
+<li class="has-line-data" data-line-start="32" data-line-end="34"><a href="#4-licensing--partnerships">Licensing &amp; Partnerships</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="34" data-line-end="40">
+<p class="has-line-data" data-line-start="34" data-line-end="35"><a href="#business-model-canvas">Business Model Canvas</a></p>
+<ul>
+<li class="has-line-data" data-line-start="35" data-line-end="36"><a href="#key-partners">Key Partners</a></li>
+<li class="has-line-data" data-line-start="36" data-line-end="37"><a href="#value-propositions">Value Propositions</a></li>
+<li class="has-line-data" data-line-start="37" data-line-end="38"><a href="#customer-segments">Customer Segments</a></li>
+<li class="has-line-data" data-line-start="38" data-line-end="40"><a href="#cost-structure">Cost Structure</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="40" data-line-end="45">
+<p class="has-line-data" data-line-start="40" data-line-end="41"><a href="#go-to-market-strategy">Go-to-Market Strategy</a></p>
+<ul>
+<li class="has-line-data" data-line-start="41" data-line-end="42"><a href="#phase-1-market-entry-months-1-12">Phase 1: Market Entry</a></li>
+<li class="has-line-data" data-line-start="42" data-line-end="43"><a href="#phase-2-market-expansion-months-13-24">Phase 2: Market Expansion</a></li>
+<li class="has-line-data" data-line-start="43" data-line-end="45"><a href="#phase-3-market-leadership-months-25-36">Phase 3: Market Leadership</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="45" data-line-end="50">
+<p class="has-line-data" data-line-start="45" data-line-end="46"><a href="#financial-projections">Financial Projections</a></p>
+<ul>
+<li class="has-line-data" data-line-start="46" data-line-end="47"><a href="#revenue-growth">Revenue Growth</a></li>
+<li class="has-line-data" data-line-start="47" data-line-end="48"><a href="#key-metrics">Key Metrics</a></li>
+<li class="has-line-data" data-line-start="48" data-line-end="50"><a href="#profitability-timeline">Profitability Timeline</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="50" data-line-end="54">
+<p class="has-line-data" data-line-start="50" data-line-end="51"><a href="#investment-requirements">Investment Requirements</a></p>
+<ul>
+<li class="has-line-data" data-line-start="51" data-line-end="52"><a href="#funding-rounds">Funding Rounds</a></li>
+<li class="has-line-data" data-line-start="52" data-line-end="54"><a href="#use-of-current-funding-12m-series-a">Use of Current Funding</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="54" data-line-end="59">
+<p class="has-line-data" data-line-start="54" data-line-end="55"><a href="#risk-analysis">Risk Analysis</a></p>
+<ul>
+<li class="has-line-data" data-line-start="55" data-line-end="56"><a href="#market-risks">Market Risks</a></li>
+<li class="has-line-data" data-line-start="56" data-line-end="57"><a href="#technology-risks">Technology Risks</a></li>
+<li class="has-line-data" data-line-start="57" data-line-end="59"><a href="#business-risks">Business Risks</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="59" data-line-end="64">
+<p class="has-line-data" data-line-start="59" data-line-end="60"><a href="#exit-strategy">Exit Strategy</a></p>
+<ul>
+<li class="has-line-data" data-line-start="60" data-line-end="61"><a href="#strategic-acquisition-targets">Strategic Acquisition Targets</a></li>
+<li class="has-line-data" data-line-start="61" data-line-end="62"><a href="#ipo-potential">IPO Potential</a></li>
+<li class="has-line-data" data-line-start="62" data-line-end="64"><a href="#valuation-multiples">Valuation Multiples</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="64" data-line-end="68">
+<p class="has-line-data" data-line-start="64" data-line-end="65"><a href="#investment-highlights">Investment Highlights</a></p>
+<ul>
+<li class="has-line-data" data-line-start="65" data-line-end="66"><a href="#why-invest-in-scholarai">Why Invest in ScholarAI</a></li>
+<li class="has-line-data" data-line-start="66" data-line-end="68"><a href="#investment-returns-projection">Investment Returns Projection</a></li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="68" data-line-end="70">
+<p class="has-line-data" data-line-start="68" data-line-end="69"><a href="#conclusion">Conclusion</a></p>
+</li>
+</ol>
+<hr>
+<h2 class="code-line" data-line-start=72 data-line-end=73 ><a id="Problem_Statement_72"></a>Problem Statement</h2>
+<h3 class="code-line" data-line-start=74 data-line-end=75 ><a id="The_Educational_Crisis_Were_Solving_74"></a>The Educational Crisis We’re Solving</h3>
+<p class="has-line-data" data-line-start="76" data-line-end="77">The global education system faces unprecedented challenges that traditional solutions cannot address:</p>
+<h4 class="code-line" data-line-start=78 data-line-end=79 ><a id="1_Academic_Integrity_Crisis_78"></a>1. Academic Integrity Crisis</h4>
+<ul>
+<li class="has-line-data" data-line-start="79" data-line-end="80"><strong>Cheating Epidemic</strong>: 68% of students admit to cheating in online exams</li>
+<li class="has-line-data" data-line-start="80" data-line-end="81"><strong>AI-Generated Plagiarism</strong>: 300% increase in AI-assisted academic dishonesty since 2022</li>
+<li class="has-line-data" data-line-start="81" data-line-end="82"><strong>Detection Gap</strong>: Current tools miss 45% of sophisticated cheating attempts</li>
+<li class="has-line-data" data-line-start="82" data-line-end="84"><strong>Trust Erosion</strong>: Educational institutions losing credibility and accreditation</li>
+</ul>
+<h4 class="code-line" data-line-start=84 data-line-end=85 ><a id="2_Attendance_and_Engagement_Issues_84"></a>2. Attendance and Engagement Issues</h4>
+<ul>
+<li class="has-line-data" data-line-start="85" data-line-end="86"><strong>Bunking Crisis</strong>: 35% average absenteeism in Indian educational institutions</li>
+<li class="has-line-data" data-line-start="86" data-line-end="87"><strong>Proxy Attendance</strong>: Manual systems vulnerable to fraud and manipulation</li>
+<li class="has-line-data" data-line-start="87" data-line-end="88"><strong>Engagement Tracking</strong>: No reliable way to monitor actual student participation</li>
+<li class="has-line-data" data-line-start="88" data-line-end="90"><strong>Resource Wastage</strong>: Institutions paying for ghost students and unused resources</li>
+</ul>
+<h4 class="code-line" data-line-start=90 data-line-end=91 ><a id="3_Assessment_and_Grading_Inefficiencies_90"></a>3. Assessment and Grading Inefficiencies</h4>
+<ul>
+<li class="has-line-data" data-line-start="91" data-line-end="92"><strong>Manual Grading Burden</strong>: Teachers spend 40% of time on repetitive evaluation tasks</li>
+<li class="has-line-data" data-line-start="92" data-line-end="93"><strong>Inconsistent Standards</strong>: Human bias leading to unfair assessment outcomes</li>
+<li class="has-line-data" data-line-start="93" data-line-end="94"><strong>Delayed Feedback</strong>: Students receive results weeks after submission</li>
+<li class="has-line-data" data-line-start="94" data-line-end="96"><strong>Scalability Issues</strong>: Unable to handle large-scale assessments effectively</li>
+</ul>
+<h4 class="code-line" data-line-start=96 data-line-end=97 ><a id="4_Personalized_Learning_Gap_96"></a>4. Personalized Learning Gap</h4>
+<ul>
+<li class="has-line-data" data-line-start="97" data-line-end="98"><strong>One-Size-Fits-All</strong>: Traditional education ignores individual learning patterns</li>
+<li class="has-line-data" data-line-start="98" data-line-end="99"><strong>Struggling Students</strong>: 30% of students fall behind without personalized intervention</li>
+<li class="has-line-data" data-line-start="99" data-line-end="100"><strong>Resource Allocation</strong>: Inability to identify and support at-risk students early</li>
+<li class="has-line-data" data-line-start="100" data-line-end="102"><strong>Learning Analytics</strong>: Lack of data-driven insights for educational improvement</li>
+</ul>
+<h4 class="code-line" data-line-start=102 data-line-end=103 ><a id="5_Technology_Integration_Challenges_102"></a>5. Technology Integration Challenges</h4>
+<ul>
+<li class="has-line-data" data-line-start="103" data-line-end="104"><strong>Digital Divide</strong>: Inconsistent access to quality educational technology</li>
+<li class="has-line-data" data-line-start="104" data-line-end="105"><strong>Platform Fragmentation</strong>: Multiple disconnected systems creating inefficiencies</li>
+<li class="has-line-data" data-line-start="105" data-line-end="106"><strong>Mobile Accessibility</strong>: Limited mobile-first solutions for emerging markets</li>
+<li class="has-line-data" data-line-start="106" data-line-end="108"><strong>Cost Barriers</strong>: Expensive solutions preventing widespread adoption</li>
+</ul>
+<h3 class="code-line" data-line-start=108 data-line-end=109 ><a id="The_Indian_Education_Context_108"></a>The Indian Education Context</h3>
+<p class="has-line-data" data-line-start="110" data-line-end="111">India’s education sector presents unique challenges that amplify these global issues:</p>
+<ul>
+<li class="has-line-data" data-line-start="112" data-line-end="113"><strong>Scale</strong>: 250+ million students across 1.5 million schools and 40,000+ colleges</li>
+<li class="has-line-data" data-line-start="113" data-line-end="114"><strong>Diversity</strong>: Multiple languages, economic backgrounds, and technological capabilities</li>
+<li class="has-line-data" data-line-start="114" data-line-end="115"><strong>Infrastructure</strong>: Varying levels of internet connectivity and device availability</li>
+<li class="has-line-data" data-line-start="115" data-line-end="116"><strong>Cost Sensitivity</strong>: Price-conscious market requiring affordable solutions</li>
+<li class="has-line-data" data-line-start="116" data-line-end="118"><strong>Regulatory Compliance</strong>: Complex educational policies and accreditation requirements</li>
+</ul>
+<h2 class="code-line" data-line-start=118 data-line-end=119 ><a id="Executive_Summary_118"></a>Executive Summary</h2>
+<p class="has-line-data" data-line-start="120" data-line-end="121">ScholarAI is an AI-powered educational platform that revolutionizes online learning through advanced proctoring technology, comprehensive classroom management, and interactive learning tools. Our platform addresses the critical need for secure, scalable, and intelligent educational solutions in the rapidly growing EdTech market.</p>
+<h3 class="code-line" data-line-start=122 data-line-end=123 ><a id="Our_Solution_Comprehensive_Educational_Intelligence_Platform_122"></a>Our Solution: Comprehensive Educational Intelligence Platform</h3>
+<h4 class="code-line" data-line-start=124 data-line-end=125 ><a id="Unique_Features__Innovations_124"></a>Unique Features &amp; Innovations</h4>
+<h5 class="code-line" data-line-start=126 data-line-end=127 ><a id="1_Bunk_Detection_System_Patent_Pending_126"></a>1. Bunk Detection System (Patent Pending)</h5>
+<p class="has-line-data" data-line-start="127" data-line-end="128"><strong>Revolutionary Dual-Camera Attendance Tracking</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="128" data-line-end="129"><strong>Entry/Exit Monitoring</strong>: Dual-camera system at classroom entrances with timestamp logging</li>
+<li class="has-line-data" data-line-start="129" data-line-end="130"><strong>Facial Recognition</strong>: AI-powered student identification with 99.7% accuracy</li>
+<li class="has-line-data" data-line-start="130" data-line-end="131"><strong>Real-Time Alerts</strong>: Instant notifications to administrators for unauthorized exits</li>
+<li class="has-line-data" data-line-start="131" data-line-end="132"><strong>Attendance Analytics</strong>: Comprehensive reports on attendance patterns and trends</li>
+<li class="has-line-data" data-line-start="132" data-line-end="133"><strong>Anti-Spoofing</strong>: Advanced liveness detection preventing photo/video fraud</li>
+<li class="has-line-data" data-line-start="133" data-line-end="135"><strong>Integration</strong>: Seamless connection with existing campus management systems</li>
+</ul>
+<p class="has-line-data" data-line-start="135" data-line-end="136"><strong>Technical Specifications:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="136" data-line-end="137">Computer vision algorithms trained on 2M+ Indian student faces</li>
+<li class="has-line-data" data-line-start="137" data-line-end="138">Edge computing for real-time processing without internet dependency</li>
+<li class="has-line-data" data-line-start="138" data-line-end="139">Blockchain-based attendance records for tamper-proof verification</li>
+<li class="has-line-data" data-line-start="139" data-line-end="141">Mobile app integration for student self-check-in verification</li>
+</ul>
+<h5 class="code-line" data-line-start=141 data-line-end=142 ><a id="2_Advanced_Student_Proctoring_System_141"></a>2. Advanced Student Proctoring System</h5>
+<p class="has-line-data" data-line-start="142" data-line-end="143"><strong>AI-Powered Online Exam Monitoring</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="143" data-line-end="144"><strong>Gaze Tracking</strong>: Eye movement analysis to ensure screen focus during tests</li>
+<li class="has-line-data" data-line-start="144" data-line-end="145"><strong>Facial Expression Analysis</strong>: Detection of suspicious behavior patterns</li>
+<li class="has-line-data" data-line-start="145" data-line-end="146"><strong>Audio Monitoring</strong>: Background noise analysis for unauthorized assistance</li>
+<li class="has-line-data" data-line-start="146" data-line-end="147"><strong>Screen Recording</strong>: Complete session capture with AI-powered anomaly detection</li>
+<li class="has-line-data" data-line-start="147" data-line-end="149"><strong>Multiple Device Detection</strong>: Identification of secondary devices or screens</li>
+</ul>
+<p class="has-line-data" data-line-start="149" data-line-end="150"><strong>Proctoring Features:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="150" data-line-end="151">Real-time violation flagging with confidence scores</li>
+<li class="has-line-data" data-line-start="151" data-line-end="152">Post-exam AI analysis with detailed suspicious activity reports</li>
+<li class="has-line-data" data-line-start="152" data-line-end="153">Customizable violation thresholds for different exam types</li>
+<li class="has-line-data" data-line-start="153" data-line-end="155">Integration with popular LMS platforms (Moodle, Canvas, Blackboard)</li>
+</ul>
+<h5 class="code-line" data-line-start=155 data-line-end=156 ><a id="3_MobileFirst_Accessibility_Platform_155"></a>3. Mobile-First Accessibility Platform</h5>
+<p class="has-line-data" data-line-start="156" data-line-end="157"><strong>ScholarAI Mobile App - Education in Your Pocket</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="157" data-line-end="158"><strong>Cross-Platform</strong>: Native iOS and Android applications</li>
+<li class="has-line-data" data-line-start="158" data-line-end="159"><strong>Offline Capability</strong>: Download content for areas with poor connectivity</li>
+<li class="has-line-data" data-line-start="159" data-line-end="160"><strong>Regional Language Support</strong>: 12+ Indian languages with voice commands</li>
+<li class="has-line-data" data-line-start="160" data-line-end="161"><strong>Low-Bandwidth Mode</strong>: Optimized for 2G/3G networks</li>
+<li class="has-line-data" data-line-start="161" data-line-end="163"><strong>Progressive Web App</strong>: Browser-based access for any device</li>
+</ul>
+<p class="has-line-data" data-line-start="163" data-line-end="164"><strong>Mobile App Features:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="164" data-line-end="165">Student dashboard with attendance, grades, and assignments</li>
+<li class="has-line-data" data-line-start="165" data-line-end="166">Push notifications for important updates and deadlines</li>
+<li class="has-line-data" data-line-start="166" data-line-end="167">Offline exam capability with sync when connected</li>
+<li class="has-line-data" data-line-start="167" data-line-end="168">Parent portal for K-12 student monitoring</li>
+<li class="has-line-data" data-line-start="168" data-line-end="170">Faculty tools for mobile grading and student interaction</li>
+</ul>
+<h3 class="code-line" data-line-start=170 data-line-end=171 ><a id="Key_Value_Propositions_170"></a>Key Value Propositions</h3>
+<ul>
+<li class="has-line-data" data-line-start="171" data-line-end="172"><strong>AI-Powered Proctoring</strong>: Advanced computer vision and ML algorithms ensure exam integrity</li>
+<li class="has-line-data" data-line-start="172" data-line-end="173"><strong>Intelligent Plagiarism Detection</strong>: AI-powered detection of both traditional and AI-generated content plagiarism</li>
+<li class="has-line-data" data-line-start="173" data-line-end="174"><strong>AI-Assisted Grading</strong>: Automated assignment evaluation and feedback generation for faculty</li>
+<li class="has-line-data" data-line-start="174" data-line-end="175"><strong>Personalized Learning Paths</strong>: AI-generated roadmaps and recommendations for struggling students</li>
+<li class="has-line-data" data-line-start="175" data-line-end="176"><strong>Bunk Detection Innovation</strong>: Revolutionary dual-camera attendance system</li>
+<li class="has-line-data" data-line-start="176" data-line-end="177"><strong>Mobile-First Design</strong>: Comprehensive mobile app for universal accessibility</li>
+<li class="has-line-data" data-line-start="177" data-line-end="178"><strong>Comprehensive Platform</strong>: End-to-end solution for educators and students</li>
+<li class="has-line-data" data-line-start="178" data-line-end="179"><strong>Scalable Architecture</strong>: Cloud-native design supporting millions of concurrent users</li>
+<li class="has-line-data" data-line-start="179" data-line-end="181"><strong>Data-Driven Insights</strong>: Advanced analytics for educational outcomes optimization</li>
+</ul>
+<h2 class="code-line" data-line-start=181 data-line-end=182 ><a id="Market_Analysis_181"></a>Market Analysis</h2>
+<h3 class="code-line" data-line-start=183 data-line-end=184 ><a id="Market_Size__Opportunity_183"></a>Market Size &amp; Opportunity</h3>
+<h4 class="code-line" data-line-start=185 data-line-end=186 ><a id="Global_EdTech_Market_185"></a>Global EdTech Market</h4>
+<ul>
+<li class="has-line-data" data-line-start="186" data-line-end="187"><strong>Current Market Size</strong>: $254.80 billion (2023)</li>
+<li class="has-line-data" data-line-start="187" data-line-end="188"><strong>Projected Market Size</strong>: $605.40 billion by 2030</li>
+<li class="has-line-data" data-line-start="188" data-line-end="189"><strong>CAGR</strong>: 13.4% (2023-2030)</li>
+<li class="has-line-data" data-line-start="189" data-line-end="195"><strong>Key Growth Drivers</strong>:
+<ul>
+<li class="has-line-data" data-line-start="190" data-line-end="191">Digital transformation in education</li>
+<li class="has-line-data" data-line-start="191" data-line-end="192">Remote learning adoption</li>
+<li class="has-line-data" data-line-start="192" data-line-end="193">AI/ML integration demand</li>
+<li class="has-line-data" data-line-start="193" data-line-end="195">Personalized learning requirements</li>
+</ul>
+</li>
+</ul>
+<h4 class="code-line" data-line-start=195 data-line-end=196 ><a id="Indian_EdTech_Market__Our_Primary_Focus_195"></a>Indian EdTech Market - Our Primary Focus</h4>
+<ul>
+<li class="has-line-data" data-line-start="196" data-line-end="197"><strong>Current Market Size</strong>: $4.7 billion (2023)</li>
+<li class="has-line-data" data-line-start="197" data-line-end="198"><strong>Projected Market Size</strong>: $13.5 billion by 2030</li>
+<li class="has-line-data" data-line-start="198" data-line-end="199"><strong>CAGR</strong>: 16.2% (2023-2030) - Higher than global average</li>
+<li class="has-line-data" data-line-start="199" data-line-end="200"><strong>Market Penetration</strong>: Only 8% of educational institutions digitized</li>
+<li class="has-line-data" data-line-start="200" data-line-end="201"><strong>Student Population</strong>: 250+ million students (world’s largest)</li>
+<li class="has-line-data" data-line-start="201" data-line-end="203"><strong>Internet Users</strong>: 750+ million with 45% in rural areas</li>
+</ul>
+<p class="has-line-data" data-line-start="203" data-line-end="204"><strong>Indian Market Drivers:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="204" data-line-end="205">Government’s Digital India initiative with ₹60,000 crore education budget</li>
+<li class="has-line-data" data-line-start="205" data-line-end="206">National Education Policy 2020 emphasizing technology integration</li>
+<li class="has-line-data" data-line-start="206" data-line-end="207">Post-COVID acceleration of online learning adoption</li>
+<li class="has-line-data" data-line-start="207" data-line-end="208">Rising smartphone penetration (85% by 2025)</li>
+<li class="has-line-data" data-line-start="208" data-line-end="209">Increasing internet affordability (₹10/GB average cost)</li>
+<li class="has-line-data" data-line-start="209" data-line-end="211">Growing acceptance of online certifications by employers</li>
+</ul>
+<p class="has-line-data" data-line-start="211" data-line-end="212"><strong>Market Segments in India:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="212" data-line-end="213"><strong>Higher Education</strong>: ₹1,890 billion market (40,000+ colleges)</li>
+<li class="has-line-data" data-line-start="213" data-line-end="214"><strong>K-12 Education</strong>: ₹1,420 billion market (1.5 million schools)</li>
+<li class="has-line-data" data-line-start="214" data-line-end="215"><strong>Test Preparation</strong>: ₹340 billion market (competitive exams)</li>
+<li class="has-line-data" data-line-start="215" data-line-end="216"><strong>Professional Certification</strong>: ₹280 billion market (skill development)</li>
+<li class="has-line-data" data-line-start="216" data-line-end="218"><strong>Corporate Training</strong>: ₹180 billion market (upskilling)</li>
+</ul>
+<p class="has-line-data" data-line-start="218" data-line-end="219"><strong>Regional Distribution:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="219" data-line-end="220"><strong>Tier 1 Cities</strong>: 35% market share, high willingness to pay</li>
+<li class="has-line-data" data-line-start="220" data-line-end="221"><strong>Tier 2 Cities</strong>: 40% market share, growing rapidly</li>
+<li class="has-line-data" data-line-start="221" data-line-end="223"><strong>Tier 3+ Cities</strong>: 25% market share, price-sensitive but large volume</li>
+</ul>
+<h4 class="code-line" data-line-start=223 data-line-end=224 ><a id="Online_Proctoring_Market_223"></a>Online Proctoring Market</h4>
+<ul>
+<li class="has-line-data" data-line-start="224" data-line-end="225"><strong>Current Market Size</strong>: $1.2 billion (2023)</li>
+<li class="has-line-data" data-line-start="225" data-line-end="226"><strong>Projected Market Size</strong>: $4.8 billion by 2030</li>
+<li class="has-line-data" data-line-start="226" data-line-end="227"><strong>CAGR</strong>: 22.1% (2023-2030)</li>
+<li class="has-line-data" data-line-start="227" data-line-end="229"><strong>Market Penetration</strong>: Currently &lt;15% of educational institutions</li>
+</ul>
+<h4 class="code-line" data-line-start=229 data-line-end=230 ><a id="AIPowered_Academic_Integrity_Market_229"></a>AI-Powered Academic Integrity Market</h4>
+<ul>
+<li class="has-line-data" data-line-start="230" data-line-end="231"><strong>Current Market Size</strong>: $3.2 billion (2023)</li>
+<li class="has-line-data" data-line-start="231" data-line-end="232"><strong>Projected Market Size</strong>: $8.9 billion by 2030</li>
+<li class="has-line-data" data-line-start="232" data-line-end="233"><strong>CAGR</strong>: 15.7% (2023-2030)</li>
+<li class="has-line-data" data-line-start="233" data-line-end="238"><strong>Key Segments</strong>:
+<ul>
+<li class="has-line-data" data-line-start="234" data-line-end="235">Plagiarism Detection: $1.8 billion</li>
+<li class="has-line-data" data-line-start="235" data-line-end="236">AI Content Detection: $0.9 billion</li>
+<li class="has-line-data" data-line-start="236" data-line-end="238">Automated Grading: $0.5 billion</li>
+</ul>
+</li>
+</ul>
+<h4 class="code-line" data-line-start=238 data-line-end=239 ><a id="Target_Addressable_Market_TAM_238"></a>Target Addressable Market (TAM)</h4>
+<ul>
+<li class="has-line-data" data-line-start="239" data-line-end="245"><strong>Total Addressable Market</strong>: $52 billion
+<ul>
+<li class="has-line-data" data-line-start="240" data-line-end="241">Higher Education: $28 billion</li>
+<li class="has-line-data" data-line-start="241" data-line-end="242">K-12 Education: $17 billion</li>
+<li class="has-line-data" data-line-start="242" data-line-end="243">Corporate Training: $5 billion</li>
+<li class="has-line-data" data-line-start="243" data-line-end="245">Academic Integrity Solutions: $2 billion</li>
+</ul>
+</li>
+</ul>
+<h4 class="code-line" data-line-start=245 data-line-end=246 ><a id="Serviceable_Addressable_Market_SAM_245"></a>Serviceable Addressable Market (SAM)</h4>
+<ul>
+<li class="has-line-data" data-line-start="246" data-line-end="247"><strong>AI-Powered EdTech Solutions</strong>: $12 billion</li>
+<li class="has-line-data" data-line-start="247" data-line-end="248"><strong>Geographic Focus</strong>: North America, Europe, Asia-Pacific</li>
+<li class="has-line-data" data-line-start="248" data-line-end="250"><strong>Segment Focus</strong>: Higher education and professional certification</li>
+</ul>
+<h4 class="code-line" data-line-start=250 data-line-end=251 ><a id="Serviceable_Obtainable_Market_SOM_250"></a>Serviceable Obtainable Market (SOM)</h4>
+<ul>
+<li class="has-line-data" data-line-start="251" data-line-end="252"><strong>5-Year Target</strong>: $150 million (1.25% of SAM)</li>
+<li class="has-line-data" data-line-start="252" data-line-end="254"><strong>10-Year Target</strong>: $600 million (5% of SAM)</li>
+</ul>
+<h3 class="code-line" data-line-start=254 data-line-end=255 ><a id="Market_Trends__Drivers_254"></a>Market Trends &amp; Drivers</h3>
+<h4 class="code-line" data-line-start=256 data-line-end=257 ><a id="Technology_Trends_256"></a>Technology Trends</h4>
+<ol>
+<li class="has-line-data" data-line-start="257" data-line-end="258"><strong>AI/ML Integration</strong>: 47% of educational institutions planning AI adoption</li>
+<li class="has-line-data" data-line-start="258" data-line-end="259"><strong>Academic Integrity Crisis</strong>: 68% increase in AI-generated content submissions</li>
+<li class="has-line-data" data-line-start="259" data-line-end="260"><strong>Automated Assessment</strong>: 73% of educators seeking AI-assisted grading solutions</li>
+<li class="has-line-data" data-line-start="260" data-line-end="261"><strong>Personalized Learning</strong>: 85% demand for adaptive learning pathways</li>
+<li class="has-line-data" data-line-start="261" data-line-end="262"><strong>Cloud Migration</strong>: 78% of schools moving to cloud-based solutions</li>
+<li class="has-line-data" data-line-start="262" data-line-end="263"><strong>Mobile Learning</strong>: 67% increase in mobile education app usage</li>
+<li class="has-line-data" data-line-start="263" data-line-end="264"><strong>Attendance Automation</strong>: 82% of institutions seeking digital attendance solutions</li>
+<li class="has-line-data" data-line-start="264" data-line-end="266"><strong>Biometric Integration</strong>: 54% growth in facial recognition adoption in education</li>
+</ol>
+<h4 class="code-line" data-line-start=266 data-line-end=267 ><a id="IndiaSpecific_Market_Drivers_266"></a>India-Specific Market Drivers</h4>
+<ol>
+<li class="has-line-data" data-line-start="267" data-line-end="273">
+<p class="has-line-data" data-line-start="267" data-line-end="268"><strong>Government Initiatives</strong>:</p>
+<ul>
+<li class="has-line-data" data-line-start="268" data-line-end="269">Digital India Mission: ₹4.1 lakh crore investment in digital infrastructure</li>
+<li class="has-line-data" data-line-start="269" data-line-end="270">PM eVIDYA: National digital education platform</li>
+<li class="has-line-data" data-line-start="270" data-line-end="271">SWAYAM: Government’s online course platform with 2,000+ courses</li>
+<li class="has-line-data" data-line-start="271" data-line-end="273">National Education Policy 2020: Mandates technology integration</li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="273" data-line-end="279">
+<p class="has-line-data" data-line-start="273" data-line-end="274"><strong>Economic Factors</strong>:</p>
+<ul>
+<li class="has-line-data" data-line-start="274" data-line-end="275">Rising middle class: 300 million people with disposable income</li>
+<li class="has-line-data" data-line-start="275" data-line-end="276">Smartphone adoption: 750 million users, growing at 15% annually</li>
+<li class="has-line-data" data-line-start="276" data-line-end="277">Internet penetration: 45% rural, 97% urban, rapidly expanding</li>
+<li class="has-line-data" data-line-start="277" data-line-end="279">Data cost reduction: 95% decrease in data prices since 2016</li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="279" data-line-end="285">
+<p class="has-line-data" data-line-start="279" data-line-end="280"><strong>Educational Challenges</strong>:</p>
+<ul>
+<li class="has-line-data" data-line-start="280" data-line-end="281">Teacher shortage: 1.2 million vacant positions in schools</li>
+<li class="has-line-data" data-line-start="281" data-line-end="282">Quality gap: 50% students lack basic literacy and numeracy skills</li>
+<li class="has-line-data" data-line-start="282" data-line-end="283">Infrastructure deficit: 40% schools lack basic facilities</li>
+<li class="has-line-data" data-line-start="283" data-line-end="285">Assessment burden: Teachers spend 60% time on administrative tasks</li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="285" data-line-end="291">
+<p class="has-line-data" data-line-start="285" data-line-end="286"><strong>Cultural Shifts</strong>:</p>
+<ul>
+<li class="has-line-data" data-line-start="286" data-line-end="287">Parental acceptance of online learning: 78% post-COVID</li>
+<li class="has-line-data" data-line-start="287" data-line-end="288">Employer recognition of online certifications: 65% increase</li>
+<li class="has-line-data" data-line-start="288" data-line-end="289">Student preference for mobile learning: 84% of Gen Z students</li>
+<li class="has-line-data" data-line-start="289" data-line-end="291">Growing trust in AI-powered solutions: 71% acceptance rate</li>
+</ul>
+</li>
+</ol>
+<h4 class="code-line" data-line-start=291 data-line-end=292 ><a id="Regulatory_Drivers_291"></a>Regulatory Drivers</h4>
+<ol>
+<li class="has-line-data" data-line-start="292" data-line-end="293"><strong>Academic Integrity</strong>: Increased focus on preventing cheating</li>
+<li class="has-line-data" data-line-start="293" data-line-end="294"><strong>Data Privacy</strong>: GDPR, FERPA compliance requirements</li>
+<li class="has-line-data" data-line-start="294" data-line-end="295"><strong>Accessibility</strong>: ADA compliance mandates</li>
+<li class="has-line-data" data-line-start="295" data-line-end="297"><strong>Quality Assurance</strong>: Accreditation body requirements</li>
+</ol>
+<h4 class="code-line" data-line-start=297 data-line-end=298 ><a id="PostCOVID_Impact_297"></a>Post-COVID Impact</h4>
+<ul>
+<li class="has-line-data" data-line-start="298" data-line-end="299"><strong>Permanent Shift</strong>: 40% of learning will remain online post-pandemic</li>
+<li class="has-line-data" data-line-start="299" data-line-end="300"><strong>Hybrid Models</strong>: 73% of institutions adopting blended learning</li>
+<li class="has-line-data" data-line-start="300" data-line-end="302"><strong>Investment Increase</strong>: 300% increase in EdTech funding (2020-2023)</li>
+</ul>
+<h2 class="code-line" data-line-start=302 data-line-end=303 ><a id="Market_Feasibility__Competitive_Analysis_302"></a>Market Feasibility &amp; Competitive Analysis</h2>
+<h3 class="code-line" data-line-start=304 data-line-end=305 ><a id="India_Market_Feasibility_304"></a>India Market Feasibility</h3>
+<h4 class="code-line" data-line-start=306 data-line-end=307 ><a id="Market_Readiness_Indicators_306"></a>Market Readiness Indicators</h4>
+<p class="has-line-data" data-line-start="308" data-line-end="309"><strong>Technology Infrastructure:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="309" data-line-end="310"><strong>Internet Penetration</strong>: 750M+ users with 45% rural coverage</li>
+<li class="has-line-data" data-line-start="310" data-line-end="311"><strong>Smartphone Adoption</strong>: 600M+ smartphones, 15% annual growth</li>
+<li class="has-line-data" data-line-start="311" data-line-end="312"><strong>Digital Payment</strong>: UPI transactions at 8.5B monthly, indicating digital readiness</li>
+<li class="has-line-data" data-line-start="312" data-line-end="314"><strong>Cloud Adoption</strong>: 73% of Indian enterprises using cloud services</li>
+</ul>
+<p class="has-line-data" data-line-start="314" data-line-end="315"><strong>Educational Digitization Status:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="315" data-line-end="316"><strong>Current Penetration</strong>: Only 8% of institutions fully digitized</li>
+<li class="has-line-data" data-line-start="316" data-line-end="317"><strong>Government Push</strong>: ₹60,000 crore Digital India education budget</li>
+<li class="has-line-data" data-line-start="317" data-line-end="318"><strong>Policy Support</strong>: NEP 2020 mandates 50% online learning by 2030</li>
+<li class="has-line-data" data-line-start="318" data-line-end="320"><strong>COVID Acceleration</strong>: 400% increase in EdTech adoption (2020-2023)</li>
+</ul>
+<p class="has-line-data" data-line-start="320" data-line-end="321"><strong>Economic Viability:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="321" data-line-end="322"><strong>Market Size</strong>: $4.7B current, $13.5B by 2030</li>
+<li class="has-line-data" data-line-start="322" data-line-end="323"><strong>Price Sensitivity</strong>: 70% cost reduction makes solutions accessible</li>
+<li class="has-line-data" data-line-start="323" data-line-end="324"><strong>ROI for Institutions</strong>: 60% reduction in administrative costs</li>
+<li class="has-line-data" data-line-start="324" data-line-end="326"><strong>Student Affordability</strong>: ₹200-800/month fits middle-class budgets</li>
+</ul>
+<h4 class="code-line" data-line-start=326 data-line-end=327 ><a id="Competitive_Advantages_in_India_326"></a>Competitive Advantages in India</h4>
+<p class="has-line-data" data-line-start="328" data-line-end="329"><strong>Local Market Understanding:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="329" data-line-end="330"><strong>Language Support</strong>: 12+ Indian languages vs competitors’ English-only</li>
+<li class="has-line-data" data-line-start="330" data-line-end="331"><strong>Cultural Adaptation</strong>: Understanding of Indian educational hierarchy</li>
+<li class="has-line-data" data-line-start="331" data-line-end="332"><strong>Pricing Strategy</strong>: 70% lower than international competitors</li>
+<li class="has-line-data" data-line-start="332" data-line-end="334"><strong>Payment Flexibility</strong>: EMI, government tender, rural discounts</li>
+</ul>
+<p class="has-line-data" data-line-start="334" data-line-end="335"><strong>Technical Advantages:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="335" data-line-end="336"><strong>Low Bandwidth Optimization</strong>: Works on 2G/3G networks</li>
+<li class="has-line-data" data-line-start="336" data-line-end="337"><strong>Offline Capability</strong>: Essential for rural areas with poor connectivity</li>
+<li class="has-line-data" data-line-start="337" data-line-end="338"><strong>Edge Computing</strong>: Reduces dependency on internet for core functions</li>
+<li class="has-line-data" data-line-start="338" data-line-end="340"><strong>Mobile-First Design</strong>: Addresses smartphone-dominant market</li>
+</ul>
+<p class="has-line-data" data-line-start="340" data-line-end="341"><strong>Regulatory Compliance:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="341" data-line-end="342"><strong>Data Localization</strong>: Servers in India meeting government requirements</li>
+<li class="has-line-data" data-line-start="342" data-line-end="343"><strong>Privacy Laws</strong>: Compliance with proposed Personal Data Protection Bill</li>
+<li class="has-line-data" data-line-start="343" data-line-end="344"><strong>Educational Standards</strong>: Alignment with CBSE, ICSE, state board requirements</li>
+<li class="has-line-data" data-line-start="344" data-line-end="346"><strong>Government Partnerships</strong>: Ready for tender processes and approvals</li>
+</ul>
+<h4 class="code-line" data-line-start=346 data-line-end=347 ><a id="Market_Entry_Strategy_for_India_346"></a>Market Entry Strategy for India</h4>
+<p class="has-line-data" data-line-start="348" data-line-end="349"><strong>Phase 1: Pilot Programs (Months 1-6)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="349" data-line-end="350">Target 50 institutions across Tier 1 and Tier 2 cities</li>
+<li class="has-line-data" data-line-start="350" data-line-end="351">Focus on engineering colleges and competitive exam centers</li>
+<li class="has-line-data" data-line-start="351" data-line-end="352">Offer 3-month free trials with implementation support</li>
+<li class="has-line-data" data-line-start="352" data-line-end="354">Establish local partnerships with educational consultants</li>
+</ul>
+<p class="has-line-data" data-line-start="354" data-line-end="355"><strong>Phase 2: Regional Expansion (Months 7-18)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="355" data-line-end="356">Scale to 500 institutions across 15 states</li>
+<li class="has-line-data" data-line-start="356" data-line-end="357">Launch Hindi and 5 regional language versions</li>
+<li class="has-line-data" data-line-start="357" data-line-end="358">Establish customer success centers in Delhi, Mumbai, Bangalore</li>
+<li class="has-line-data" data-line-start="358" data-line-end="360">Partner with state education departments</li>
+</ul>
+<p class="has-line-data" data-line-start="360" data-line-end="361"><strong>Phase 3: National Rollout (Months 19-36)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="361" data-line-end="362">Target 2,000+ institutions nationwide</li>
+<li class="has-line-data" data-line-start="362" data-line-end="363">Complete language localization for all major Indian languages</li>
+<li class="has-line-data" data-line-start="363" data-line-end="364">Launch government sector sales division</li>
+<li class="has-line-data" data-line-start="364" data-line-end="366">Establish rural education program with special pricing</li>
+</ul>
+<h3 class="code-line" data-line-start=366 data-line-end=367 ><a id="Competitive_Landscape_366"></a>Competitive Landscape</h3>
+<h4 class="code-line" data-line-start=368 data-line-end=369 ><a id="Indian_EdTech_Competitors_368"></a>Indian EdTech Competitors</h4>
+<p class="has-line-data" data-line-start="370" data-line-end="371"><strong>1. BYJU’S (Content Focus)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="371" data-line-end="372"><strong>Market Share</strong>: 25% of Indian EdTech market</li>
+<li class="has-line-data" data-line-start="372" data-line-end="373"><strong>Strengths</strong>: Brand recognition, content quality, marketing reach</li>
+<li class="has-line-data" data-line-start="373" data-line-end="374"><strong>Weaknesses</strong>: No proctoring/assessment focus, high pricing</li>
+<li class="has-line-data" data-line-start="374" data-line-end="375"><strong>Revenue</strong>: $1.5 billion (2023)</li>
+<li class="has-line-data" data-line-start="375" data-line-end="377"><strong>Gap</strong>: No attendance tracking or institutional solutions</li>
+</ul>
+<p class="has-line-data" data-line-start="377" data-line-end="378"><strong>2. Unacademy (Test Prep Focus)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="378" data-line-end="379"><strong>Market Share</strong>: 15% of test preparation market</li>
+<li class="has-line-data" data-line-start="379" data-line-end="380"><strong>Strengths</strong>: Live classes, educator network</li>
+<li class="has-line-data" data-line-start="380" data-line-end="381"><strong>Weaknesses</strong>: Limited institutional tools, no proctoring</li>
+<li class="has-line-data" data-line-start="381" data-line-end="382"><strong>Revenue</strong>: $150 million (2023)</li>
+<li class="has-line-data" data-line-start="382" data-line-end="384"><strong>Gap</strong>: No comprehensive assessment or attendance solutions</li>
+</ul>
+<p class="has-line-data" data-line-start="384" data-line-end="385"><strong>3. Vedantu (Live Learning)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="385" data-line-end="386"><strong>Market Share</strong>: 8% of live learning market</li>
+<li class="has-line-data" data-line-start="386" data-line-end="387"><strong>Strengths</strong>: Interactive platform, personalized learning</li>
+<li class="has-line-data" data-line-start="387" data-line-end="388"><strong>Weaknesses</strong>: No institutional focus, limited assessment tools</li>
+<li class="has-line-data" data-line-start="388" data-line-end="389"><strong>Revenue</strong>: $50 million (2023)</li>
+<li class="has-line-data" data-line-start="389" data-line-end="391"><strong>Gap</strong>: No proctoring or attendance management</li>
+</ul>
+<p class="has-line-data" data-line-start="391" data-line-end="392"><strong>4. Testbook (Assessment Focus)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="392" data-line-end="393"><strong>Market Share</strong>: 12% of online testing market</li>
+<li class="has-line-data" data-line-start="393" data-line-end="394"><strong>Strengths</strong>: Test platform, question banks</li>
+<li class="has-line-data" data-line-start="394" data-line-end="395"><strong>Weaknesses</strong>: Limited AI capabilities, no attendance tracking</li>
+<li class="has-line-data" data-line-start="395" data-line-end="396"><strong>Revenue</strong>: $25 million (2023)</li>
+<li class="has-line-data" data-line-start="396" data-line-end="398"><strong>Gap</strong>: Basic proctoring, no bunk detection system</li>
+</ul>
+<h4 class="code-line" data-line-start=398 data-line-end=399 ><a id="International_Competitors_in_India_398"></a>International Competitors in India</h4>
+<p class="has-line-data" data-line-start="400" data-line-end="401"><strong>1. Proctorio (Limited Presence)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="401" data-line-end="402"><strong>Market Share</strong>: &lt;2% in India</li>
+<li class="has-line-data" data-line-start="402" data-line-end="403"><strong>Strengths</strong>: Established technology, global presence</li>
+<li class="has-line-data" data-line-start="403" data-line-end="404"><strong>Weaknesses</strong>: High pricing ($25/test), English-only, no local support</li>
+<li class="has-line-data" data-line-start="404" data-line-end="406"><strong>India Strategy</strong>: Minimal, focusing on premium institutions only</li>
+</ul>
+<p class="has-line-data" data-line-start="406" data-line-end="407"><strong>2. ExamSoft (Enterprise Only)</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="407" data-line-end="408"><strong>Market Share</strong>: &lt;1% in India</li>
+<li class="has-line-data" data-line-start="408" data-line-end="409"><strong>Strengths</strong>: Comprehensive assessment tools</li>
+<li class="has-line-data" data-line-start="409" data-line-end="410"><strong>Weaknesses</strong>: Extremely expensive ($50+/student), complex setup</li>
+<li class="has-line-data" data-line-start="410" data-line-end="412"><strong>India Strategy</strong>: Limited to top-tier institutions and corporates</li>
+</ul>
+<h3 class="code-line" data-line-start=412 data-line-end=413 ><a id="Direct_Competitors_412"></a>Direct Competitors</h3>
+<h4 class="code-line" data-line-start=414 data-line-end=415 ><a id="1_Proctorio_414"></a>1. Proctorio</h4>
+<ul>
+<li class="has-line-data" data-line-start="415" data-line-end="416"><strong>Market Share</strong>: 25% of online proctoring market</li>
+<li class="has-line-data" data-line-start="416" data-line-end="417"><strong>Strengths</strong>: Established brand, browser-based solution</li>
+<li class="has-line-data" data-line-start="417" data-line-end="418"><strong>Weaknesses</strong>: Limited AI capabilities, privacy concerns</li>
+<li class="has-line-data" data-line-start="418" data-line-end="420"><strong>Revenue</strong>: ~$50 million (estimated)</li>
+</ul>
+<h4 class="code-line" data-line-start=420 data-line-end=421 ><a id="2_ExamSoft_420"></a>2. ExamSoft</h4>
+<ul>
+<li class="has-line-data" data-line-start="421" data-line-end="422"><strong>Market Share</strong>: 20% of assessment market</li>
+<li class="has-line-data" data-line-start="422" data-line-end="423"><strong>Strengths</strong>: Comprehensive assessment tools</li>
+<li class="has-line-data" data-line-start="423" data-line-end="424"><strong>Weaknesses</strong>: Expensive, complex implementation</li>
+<li class="has-line-data" data-line-start="424" data-line-end="426"><strong>Revenue</strong>: ~$100 million</li>
+</ul>
+<h4 class="code-line" data-line-start=426 data-line-end=427 ><a id="3_Respondus_426"></a>3. Respondus</h4>
+<ul>
+<li class="has-line-data" data-line-start="427" data-line-end="428"><strong>Market Share</strong>: 15% of LMS integration market</li>
+<li class="has-line-data" data-line-start="428" data-line-end="429"><strong>Strengths</strong>: Strong LMS partnerships</li>
+<li class="has-line-data" data-line-start="429" data-line-end="430"><strong>Weaknesses</strong>: Outdated technology, limited innovation</li>
+<li class="has-line-data" data-line-start="430" data-line-end="432"><strong>Revenue</strong>: ~$30 million</li>
+</ul>
+<h4 class="code-line" data-line-start=432 data-line-end=433 ><a id="4_ProctorU_432"></a>4. ProctorU</h4>
+<ul>
+<li class="has-line-data" data-line-start="433" data-line-end="434"><strong>Market Share</strong>: 18% of live proctoring market</li>
+<li class="has-line-data" data-line-start="434" data-line-end="435"><strong>Strengths</strong>: Human proctors, real-time monitoring</li>
+<li class="has-line-data" data-line-start="435" data-line-end="436"><strong>Weaknesses</strong>: High cost, scalability issues</li>
+<li class="has-line-data" data-line-start="436" data-line-end="438"><strong>Revenue</strong>: ~$75 million</li>
+</ul>
+<h3 class="code-line" data-line-start=438 data-line-end=439 ><a id="Competitive_Advantages_438"></a>Competitive Advantages</h3>
+<h4 class="code-line" data-line-start=440 data-line-end=441 ><a id="Technology_Differentiation_440"></a>Technology Differentiation</h4>
+<ol>
+<li class="has-line-data" data-line-start="441" data-line-end="442"><strong>Advanced AI Models</strong>: Proprietary computer vision algorithms</li>
+<li class="has-line-data" data-line-start="442" data-line-end="443"><strong>Multi-Modal Plagiarism Detection</strong>: Detects traditional plagiarism + AI-generated content (GPT, Claude, etc.)</li>
+<li class="has-line-data" data-line-start="443" data-line-end="444"><strong>Intelligent Grading Engine</strong>: Natural language processing for automated assignment evaluation</li>
+<li class="has-line-data" data-line-start="444" data-line-end="445"><strong>Adaptive Learning AI</strong>: Personalized learning path generation based on performance analytics</li>
+<li class="has-line-data" data-line-start="445" data-line-end="446"><strong>Real-time Processing</strong>: Sub-second violation detection</li>
+<li class="has-line-data" data-line-start="446" data-line-end="447"><strong>Privacy-First Design</strong>: On-device processing, minimal data collection</li>
+<li class="has-line-data" data-line-start="447" data-line-end="449"><strong>Comprehensive Platform</strong>: Integrated classroom management</li>
+</ol>
+<h4 class="code-line" data-line-start=449 data-line-end=450 ><a id="Business_Model_Innovation_449"></a>Business Model Innovation</h4>
+<ol>
+<li class="has-line-data" data-line-start="450" data-line-end="451"><strong>Freemium Approach</strong>: Free tier for small institutions</li>
+<li class="has-line-data" data-line-start="451" data-line-end="452"><strong>Usage-Based Pricing</strong>: Pay-per-test model</li>
+<li class="has-line-data" data-line-start="452" data-line-end="453"><strong>White-Label Solutions</strong>: Customizable for enterprise clients</li>
+<li class="has-line-data" data-line-start="453" data-line-end="455"><strong>API-First Architecture</strong>: Easy integration with existing systems</li>
+</ol>
+<h4 class="code-line" data-line-start=455 data-line-end=456 ><a id="Market_Positioning_455"></a>Market Positioning</h4>
+<ul>
+<li class="has-line-data" data-line-start="456" data-line-end="457"><strong>Premium Quality</strong>: Higher accuracy than competitors (95% vs 85%)</li>
+<li class="has-line-data" data-line-start="457" data-line-end="458"><strong>AI Content Detection</strong>: 98% accuracy in detecting AI-generated submissions</li>
+<li class="has-line-data" data-line-start="458" data-line-end="459"><strong>Comprehensive Assessment</strong>: End-to-end solution from proctoring to grading</li>
+<li class="has-line-data" data-line-start="459" data-line-end="460"><strong>Personalized Learning</strong>: AI-driven student success optimization</li>
+<li class="has-line-data" data-line-start="460" data-line-end="461"><strong>Better Privacy</strong>: GDPR-compliant, minimal data retention</li>
+<li class="has-line-data" data-line-start="461" data-line-end="462"><strong>Lower Cost</strong>: 40% less expensive than traditional solutions</li>
+<li class="has-line-data" data-line-start="462" data-line-end="464"><strong>Faster Implementation</strong>: 2-week setup vs 3-month industry average</li>
+</ul>
+<h2 class="code-line" data-line-start=464 data-line-end=465 ><a id="Revenue_Model_464"></a>Revenue Model</h2>
+<h3 class="code-line" data-line-start=466 data-line-end=467 ><a id="Revenue_Streams_466"></a>Revenue Streams</h3>
+<h4 class="code-line" data-line-start=468 data-line-end=469 ><a id="1_Subscription_Revenue_SaaS_468"></a>1. Subscription Revenue (SaaS)</h4>
+<p class="has-line-data" data-line-start="469" data-line-end="470"><strong>Target</strong>: 70% of total revenue</p>
+<h5 class="code-line" data-line-start=471 data-line-end=472 ><a id="IndiaOptimized_Pricing_Tiers_471"></a>India-Optimized Pricing Tiers</h5>
+<p class="has-line-data" data-line-start="473" data-line-end="474"><strong>Global Pricing (USD)</strong></p>
+<pre><code class="has-line-data" data-line-start="475" data-line-end="508">Basic Plan - $8/student/month
+- Up to 100 students
+- Basic proctoring features
+- Plagiarism detection (traditional)
+- Standard support
+- 1GB storage
+
+Professional Plan - $18/student/month
+- Up to 1,000 students
+- Advanced AI proctoring
+- Bunk detection system
+- AI plagiarism detection (GPT/Claude detection)
+- AI-assisted grading (basic)
+- Learning path recommendations
+- Mobile app access
+- Analytics dashboard
+- Priority support
+- 10GB storage
+- API access
+
+Enterprise Plan - $35/student/month
+- Unlimited students
+- Custom AI models
+- Advanced bunk detection with analytics
+- Advanced AI-assisted grading
+- Personalized learning roadmaps
+- Advanced analytics &amp; insights
+- Dedicated support
+- Unlimited storage
+- White-label options
+- SLA guarantees
+- Custom integrations
+</code></pre>
+<p class="has-line-data" data-line-start="509" data-line-end="510"><strong>India-Specific Pricing (INR) - 70% Cost Reduction</strong></p>
+<pre><code class="has-line-data" data-line-start="511" data-line-end="550">Shiksha Basic - ₹200/student/month ($2.40)
+- Up to 100 students
+- Basic proctoring features
+- Attendance tracking
+- Plagiarism detection (traditional)
+- Hindi/English support
+- Mobile app (basic)
+- 1GB storage
+- Email support
+
+Shiksha Pro - ₹450/student/month ($5.40)
+- Up to 1,000 students
+- Advanced AI proctoring
+- Bunk detection system with alerts
+- AI plagiarism detection
+- AI-assisted grading (basic)
+- 12 Indian language support
+- Full mobile app access
+- Learning path recommendations
+- Analytics dashboard
+- Phone support
+- 5GB storage
+- Basic API access
+
+Shiksha Enterprise - ₹800/student/month ($9.60)
+- Unlimited students
+- Complete bunk detection suite
+- Advanced AI proctoring with gaze tracking
+- Custom AI models
+- Advanced AI-assisted grading
+- Personalized learning roadmaps
+- Advanced analytics &amp; insights
+- Dedicated account manager
+- Unlimited storage
+- White-label options
+- 99.9% SLA guarantees
+- Custom integrations
+- On-premise deployment option
+</code></pre>
+<p class="has-line-data" data-line-start="551" data-line-end="552"><strong>Volume Discounts for Indian Market:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="552" data-line-end="553">1,000-5,000 students: 15% discount</li>
+<li class="has-line-data" data-line-start="553" data-line-end="554">5,000-10,000 students: 25% discount</li>
+<li class="has-line-data" data-line-start="554" data-line-end="555">10,000+ students: 35% discount</li>
+<li class="has-line-data" data-line-start="555" data-line-end="556">Government institutions: Additional 20% discount</li>
+<li class="has-line-data" data-line-start="556" data-line-end="558">Rural institutions: Additional 30% discount</li>
+</ul>
+<p class="has-line-data" data-line-start="558" data-line-end="559"><strong>Flexible Payment Options:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="559" data-line-end="560">Monthly, quarterly, and annual billing</li>
+<li class="has-line-data" data-line-start="560" data-line-end="561">Government tender-friendly pricing</li>
+<li class="has-line-data" data-line-start="561" data-line-end="562">EMI options for large institutions</li>
+<li class="has-line-data" data-line-start="562" data-line-end="563">Pay-per-use model for seasonal institutions</li>
+<li class="has-line-data" data-line-start="563" data-line-end="565">Freemium tier for small rural schools (up to 50 students)</li>
+</ul>
+<h5 class="code-line" data-line-start=565 data-line-end=566 ><a id="Revenue_Projections_IndiaFocused_Model_565"></a>Revenue Projections (India-Focused Model)</h5>
+<pre><code class="has-line-data" data-line-start="567" data-line-end="573">Year 1: $2.8M (25,000 students avg - India pricing with volume)
+Year 2: $8.5M (75,000 students avg - rapid adoption)
+Year 3: $24.2M (200,000 students avg - market penetration)
+Year 4: $52.8M (400,000 students avg - scale economics)
+Year 5: $98.5M (650,000 students avg - market leadership)
+</code></pre>
+<p class="has-line-data" data-line-start="574" data-line-end="575"><strong>India Market Assumptions:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="575" data-line-end="576">Average revenue per student: $4.30/month (₹360)</li>
+<li class="has-line-data" data-line-start="576" data-line-end="577">Student growth rate: 180% annually (Years 1-3), 100% (Years 4-5)</li>
+<li class="has-line-data" data-line-start="577" data-line-end="578">Market penetration: 0.1% (Year 1) to 2.6% (Year 5) of total students</li>
+<li class="has-line-data" data-line-start="578" data-line-end="579">Churn rate: 8% (Year 1) improving to 3% (Year 5)</li>
+<li class="has-line-data" data-line-start="579" data-line-end="581">Upselling rate: 25% annual upgrade to higher tiers</li>
+</ul>
+<h4 class="code-line" data-line-start=581 data-line-end=582 ><a id="2_UsageBased_Revenue_581"></a>2. Usage-Based Revenue</h4>
+<p class="has-line-data" data-line-start="582" data-line-end="583"><strong>Target</strong>: 20% of total revenue</p>
+<h5 class="code-line" data-line-start=584 data-line-end=585 ><a id="PayPerService_Model_584"></a>Pay-Per-Service Model</h5>
+<ul>
+<li class="has-line-data" data-line-start="585" data-line-end="586"><strong>Basic Proctoring</strong>: $3 per test</li>
+<li class="has-line-data" data-line-start="586" data-line-end="587"><strong>Advanced Proctoring + AI Plagiarism</strong>: $8 per test</li>
+<li class="has-line-data" data-line-start="587" data-line-end="588"><strong>AI-Assisted Grading</strong>: $5 per assignment</li>
+<li class="has-line-data" data-line-start="588" data-line-end="589"><strong>Comprehensive Assessment</strong> (Proctoring + Plagiarism + Grading): $12 per test</li>
+<li class="has-line-data" data-line-start="589" data-line-end="590"><strong>Live Proctoring</strong>: $18 per test</li>
+<li class="has-line-data" data-line-start="590" data-line-end="591"><strong>Learning Path Generation</strong>: $2 per student assessment</li>
+<li class="has-line-data" data-line-start="591" data-line-end="593"><strong>Bulk Discounts</strong>: 20-40% for volume customers</li>
+</ul>
+<h5 class="code-line" data-line-start=593 data-line-end=594 ><a id="Revenue_Projections_India_PayPerUse_593"></a>Revenue Projections (India Pay-Per-Use)</h5>
+<pre><code class="has-line-data" data-line-start="595" data-line-end="601">Year 1: $0.8M (200,000 services - India pricing)
+Year 2: $2.4M (500,000 services)
+Year 3: $6.2M (1,200,000 services)
+Year 4: $12.8M (2,500,000 services)
+Year 5: $24.5M (4,500,000 services)
+</code></pre>
+<p class="has-line-data" data-line-start="602" data-line-end="603"><strong>India Pay-Per-Use Pricing:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="603" data-line-end="604">Basic Proctoring: ₹125 per test ($1.50)</li>
+<li class="has-line-data" data-line-start="604" data-line-end="605">Advanced Proctoring + Bunk Detection: ₹250 per test ($3.00)</li>
+<li class="has-line-data" data-line-start="605" data-line-end="606">Comprehensive Assessment: ₹375 per test ($4.50)</li>
+<li class="has-line-data" data-line-start="606" data-line-end="608">Volume discounts: 20-40% for bulk usage</li>
+</ul>
+<h4 class="code-line" data-line-start=608 data-line-end=609 ><a id="3_Professional_Services_608"></a>3. Professional Services</h4>
+<p class="has-line-data" data-line-start="609" data-line-end="610"><strong>Target</strong>: 7% of total revenue</p>
+<h5 class="code-line" data-line-start=611 data-line-end=612 ><a id="Service_Offerings_611"></a>Service Offerings</h5>
+<ul>
+<li class="has-line-data" data-line-start="612" data-line-end="613"><strong>Implementation Services</strong>: $10,000-$50,000 per project</li>
+<li class="has-line-data" data-line-start="613" data-line-end="614"><strong>Custom AI Model Training</strong>: $25,000-$100,000 per project</li>
+<li class="has-line-data" data-line-start="614" data-line-end="615"><strong>Custom Development</strong>: $150-$200 per hour</li>
+<li class="has-line-data" data-line-start="615" data-line-end="616"><strong>AI Integration Consulting</strong>: $3,000-$7,000 per day</li>
+<li class="has-line-data" data-line-start="616" data-line-end="617"><strong>Training &amp; Consulting</strong>: $2,000-$5,000 per day</li>
+<li class="has-line-data" data-line-start="617" data-line-end="619"><strong>Data Migration</strong>: $5,000-$25,000 per project</li>
+</ul>
+<h5 class="code-line" data-line-start=619 data-line-end=620 ><a id="Revenue_Projections_619"></a>Revenue Projections</h5>
+<pre><code class="has-line-data" data-line-start="621" data-line-end="627">Year 1: $0.2M
+Year 2: $0.8M
+Year 3: $2.0M
+Year 4: $4.1M
+Year 5: $7.7M
+</code></pre>
+<h4 class="code-line" data-line-start=628 data-line-end=629 ><a id="4_Licensing__Partnerships_628"></a>4. Licensing &amp; Partnerships</h4>
+<p class="has-line-data" data-line-start="629" data-line-end="630"><strong>Target</strong>: 3% of total revenue</p>
+<h5 class="code-line" data-line-start=631 data-line-end=632 ><a id="Partnership_Models_631"></a>Partnership Models</h5>
+<ul>
+<li class="has-line-data" data-line-start="632" data-line-end="633"><strong>Technology Licensing</strong>: $500K-$2M per partner</li>
+<li class="has-line-data" data-line-start="633" data-line-end="634"><strong>White-Label Solutions</strong>: 15-25% revenue share</li>
+<li class="has-line-data" data-line-start="634" data-line-end="635"><strong>Integration Partnerships</strong>: $50K-$200K setup fees</li>
+<li class="has-line-data" data-line-start="635" data-line-end="637"><strong>Reseller Programs</strong>: 20-30% commission</li>
+</ul>
+<h5 class="code-line" data-line-start=637 data-line-end=638 ><a id="Revenue_Projections_637"></a>Revenue Projections</h5>
+<pre><code class="has-line-data" data-line-start="639" data-line-end="645">Year 1: $0.1M
+Year 2: $0.3M
+Year 3: $0.7M
+Year 4: $1.0M
+Year 5: $1.5M
+</code></pre>
+<h3 class="code-line" data-line-start=646 data-line-end=647 ><a id="Total_Revenue_Projections_IndiaFocused_646"></a>Total Revenue Projections (India-Focused)</h3>
+<pre><code class="has-line-data" data-line-start="649" data-line-end="655">Year 1: $4.2M (India market entry with competitive pricing)
+Year 2: $12.1M (rapid adoption and market penetration)
+Year 3: $32.4M (scale and feature expansion)
+Year 4: $68.2M (market leadership in India)
+Year 5: $126.8M (regional expansion and premium features)
+</code></pre>
+<p class="has-line-data" data-line-start="656" data-line-end="657"><strong>Revenue Mix by Year 5:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="657" data-line-end="658">India Market: 75% ($95.1M)</li>
+<li class="has-line-data" data-line-start="658" data-line-end="659">International Expansion: 20% ($25.4M)</li>
+<li class="has-line-data" data-line-start="659" data-line-end="661">Enterprise/Government: 5% ($6.3M)</li>
+</ul>
+<p class="has-line-data" data-line-start="661" data-line-end="662"><strong>Key Success Metrics:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="662" data-line-end="663">Customer Acquisition Cost (India): ₹15,000 ($180)</li>
+<li class="has-line-data" data-line-start="663" data-line-end="664">Customer Lifetime Value (India): ₹1,25,000 ($1,500)</li>
+<li class="has-line-data" data-line-start="664" data-line-end="665">LTV/CAC Ratio: 8.3:1</li>
+<li class="has-line-data" data-line-start="665" data-line-end="667">Market Share Target: 15% of digitized institutions by Year 5</li>
+</ul>
+<h2 class="code-line" data-line-start=667 data-line-end=668 ><a id="Business_Model_Canvas_667"></a>Business Model Canvas</h2>
+<h3 class="code-line" data-line-start=669 data-line-end=670 ><a id="Key_Partners_669"></a>Key Partners</h3>
+<ul>
+<li class="has-line-data" data-line-start="670" data-line-end="671"><strong>Educational Institutions</strong>: Universities, colleges, schools</li>
+<li class="has-line-data" data-line-start="671" data-line-end="672"><strong>LMS Providers</strong>: Canvas, Blackboard, Moodle</li>
+<li class="has-line-data" data-line-start="672" data-line-end="673"><strong>Technology Partners</strong>: AWS, Google Cloud, Microsoft</li>
+<li class="has-line-data" data-line-start="673" data-line-end="674"><strong>Integration Partners</strong>: Zoom, Microsoft Teams</li>
+<li class="has-line-data" data-line-start="674" data-line-end="676"><strong>Reseller Network</strong>: Educational consultants, system integrators</li>
+</ul>
+<h3 class="code-line" data-line-start=676 data-line-end=677 ><a id="Key_Activities_676"></a>Key Activities</h3>
+<ul>
+<li class="has-line-data" data-line-start="677" data-line-end="678"><strong>Product Development</strong>: AI/ML model improvement</li>
+<li class="has-line-data" data-line-start="678" data-line-end="679"><strong>Sales &amp; Marketing</strong>: Customer acquisition and retention</li>
+<li class="has-line-data" data-line-start="679" data-line-end="680"><strong>Customer Success</strong>: Implementation and support</li>
+<li class="has-line-data" data-line-start="680" data-line-end="682"><strong>Research &amp; Development</strong>: Innovation and competitive advantage</li>
+</ul>
+<h3 class="code-line" data-line-start=682 data-line-end=683 ><a id="Key_Resources_682"></a>Key Resources</h3>
+<ul>
+<li class="has-line-data" data-line-start="683" data-line-end="684"><strong>Proprietary Technology</strong>: AI algorithms, computer vision models</li>
+<li class="has-line-data" data-line-start="684" data-line-end="685"><strong>Technical Team</strong>: Engineers, data scientists, AI researchers</li>
+<li class="has-line-data" data-line-start="685" data-line-end="686"><strong>Customer Base</strong>: Educational institutions and students</li>
+<li class="has-line-data" data-line-start="686" data-line-end="688"><strong>Intellectual Property</strong>: Patents, trademarks, trade secrets</li>
+</ul>
+<h3 class="code-line" data-line-start=688 data-line-end=689 ><a id="Value_Propositions_688"></a>Value Propositions</h3>
+<h4 class="code-line" data-line-start=690 data-line-end=691 ><a id="For_Educational_Institutions_690"></a>For Educational Institutions</h4>
+<ul>
+<li class="has-line-data" data-line-start="691" data-line-end="692"><strong>Cost Reduction</strong>: 60% lower than traditional proctoring</li>
+<li class="has-line-data" data-line-start="692" data-line-end="693"><strong>Scalability</strong>: Handle unlimited concurrent exams</li>
+<li class="has-line-data" data-line-start="693" data-line-end="694"><strong>Compliance</strong>: Meet accreditation requirements</li>
+<li class="has-line-data" data-line-start="694" data-line-end="696"><strong>Analytics</strong>: Detailed insights on student performance</li>
+</ul>
+<h4 class="code-line" data-line-start=696 data-line-end=697 ><a id="For_Students_696"></a>For Students</h4>
+<ul>
+<li class="has-line-data" data-line-start="697" data-line-end="698"><strong>Convenience</strong>: Take exams from anywhere</li>
+<li class="has-line-data" data-line-start="698" data-line-end="699"><strong>Privacy</strong>: Minimal data collection</li>
+<li class="has-line-data" data-line-start="699" data-line-end="700"><strong>Fairness</strong>: Consistent evaluation standards</li>
+<li class="has-line-data" data-line-start="700" data-line-end="702"><strong>Accessibility</strong>: Support for disabilities</li>
+</ul>
+<h4 class="code-line" data-line-start=702 data-line-end=703 ><a id="For_Administrators_702"></a>For Administrators</h4>
+<ul>
+<li class="has-line-data" data-line-start="703" data-line-end="704"><strong>Efficiency</strong>: Automated processes</li>
+<li class="has-line-data" data-line-start="704" data-line-end="705"><strong>Security</strong>: Advanced fraud detection</li>
+<li class="has-line-data" data-line-start="705" data-line-end="706"><strong>Integration</strong>: Seamless LMS connectivity</li>
+<li class="has-line-data" data-line-start="706" data-line-end="708"><strong>Reporting</strong>: Comprehensive analytics</li>
+</ul>
+<h3 class="code-line" data-line-start=708 data-line-end=709 ><a id="Customer_Relationships_708"></a>Customer Relationships</h3>
+<ul>
+<li class="has-line-data" data-line-start="709" data-line-end="710"><strong>Self-Service</strong>: Online platform and documentation</li>
+<li class="has-line-data" data-line-start="710" data-line-end="711"><strong>Dedicated Support</strong>: Account managers for enterprise</li>
+<li class="has-line-data" data-line-start="711" data-line-end="712"><strong>Community</strong>: User forums and knowledge base</li>
+<li class="has-line-data" data-line-start="712" data-line-end="714"><strong>Training</strong>: Webinars and certification programs</li>
+</ul>
+<h3 class="code-line" data-line-start=714 data-line-end=715 ><a id="Channels_714"></a>Channels</h3>
+<ul>
+<li class="has-line-data" data-line-start="715" data-line-end="716"><strong>Direct Sales</strong>: Enterprise sales team</li>
+<li class="has-line-data" data-line-start="716" data-line-end="717"><strong>Online Marketing</strong>: Content marketing, SEO, SEM</li>
+<li class="has-line-data" data-line-start="717" data-line-end="718"><strong>Partner Channel</strong>: Reseller and integration partners</li>
+<li class="has-line-data" data-line-start="718" data-line-end="720"><strong>Events</strong>: Education conferences and trade shows</li>
+</ul>
+<h3 class="code-line" data-line-start=720 data-line-end=721 ><a id="Customer_Segments_720"></a>Customer Segments</h3>
+<h4 class="code-line" data-line-start=722 data-line-end=723 ><a id="Primary_Segments_722"></a>Primary Segments</h4>
+<ol>
+<li class="has-line-data" data-line-start="723" data-line-end="728">
+<p class="has-line-data" data-line-start="723" data-line-end="724"><strong>Higher Education</strong> (60% of revenue)</p>
+<ul>
+<li class="has-line-data" data-line-start="724" data-line-end="725">Universities and colleges</li>
+<li class="has-line-data" data-line-start="725" data-line-end="726">Online degree programs</li>
+<li class="has-line-data" data-line-start="726" data-line-end="728">Professional certification bodies</li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="728" data-line-end="733">
+<p class="has-line-data" data-line-start="728" data-line-end="729"><strong>K-12 Education</strong> (25% of revenue)</p>
+<ul>
+<li class="has-line-data" data-line-start="729" data-line-end="730">Public and private schools</li>
+<li class="has-line-data" data-line-start="730" data-line-end="731">Homeschool networks</li>
+<li class="has-line-data" data-line-start="731" data-line-end="733">Educational districts</li>
+</ul>
+</li>
+<li class="has-line-data" data-line-start="733" data-line-end="738">
+<p class="has-line-data" data-line-start="733" data-line-end="734"><strong>Corporate Training</strong> (15% of revenue)</p>
+<ul>
+<li class="has-line-data" data-line-start="734" data-line-end="735">Enterprise training programs</li>
+<li class="has-line-data" data-line-start="735" data-line-end="736">Professional development</li>
+<li class="has-line-data" data-line-start="736" data-line-end="738">Compliance training</li>
+</ul>
+</li>
+</ol>
+<h3 class="code-line" data-line-start=738 data-line-end=739 ><a id="Cost_Structure_738"></a>Cost Structure</h3>
+<h4 class="code-line" data-line-start=740 data-line-end=741 ><a id="Technology_Costs_35_740"></a>Technology Costs (35%)</h4>
+<ul>
+<li class="has-line-data" data-line-start="741" data-line-end="742"><strong>Cloud Infrastructure</strong>: AWS/Azure hosting</li>
+<li class="has-line-data" data-line-start="742" data-line-end="743"><strong>AI/ML Processing</strong>: GPU compute costs</li>
+<li class="has-line-data" data-line-start="743" data-line-end="744"><strong>Third-party APIs</strong>: Integration services</li>
+<li class="has-line-data" data-line-start="744" data-line-end="746"><strong>Security &amp; Compliance</strong>: SOC2, GDPR compliance</li>
+</ul>
+<h4 class="code-line" data-line-start=746 data-line-end=747 ><a id="Personnel_Costs_45_746"></a>Personnel Costs (45%)</h4>
+<ul>
+<li class="has-line-data" data-line-start="747" data-line-end="748"><strong>Engineering</strong>: Development and maintenance</li>
+<li class="has-line-data" data-line-start="748" data-line-end="749"><strong>Sales &amp; Marketing</strong>: Customer acquisition</li>
+<li class="has-line-data" data-line-start="749" data-line-end="750"><strong>Customer Success</strong>: Support and implementation</li>
+<li class="has-line-data" data-line-start="750" data-line-end="752"><strong>Administration</strong>: Operations and management</li>
+</ul>
+<h4 class="code-line" data-line-start=752 data-line-end=753 ><a id="Operational_Costs_20_752"></a>Operational Costs (20%)</h4>
+<ul>
+<li class="has-line-data" data-line-start="753" data-line-end="754"><strong>Marketing &amp; Sales</strong>: Lead generation, events</li>
+<li class="has-line-data" data-line-start="754" data-line-end="755"><strong>Legal &amp; Professional</strong>: Patents, compliance</li>
+<li class="has-line-data" data-line-start="755" data-line-end="756"><strong>Facilities &amp; Equipment</strong>: Office space, hardware</li>
+<li class="has-line-data" data-line-start="756" data-line-end="758"><strong>Other</strong>: Insurance, utilities, miscellaneous</li>
+</ul>
+<h2 class="code-line" data-line-start=758 data-line-end=759 ><a id="GotoMarket_Strategy_758"></a>Go-to-Market Strategy</h2>
+<h3 class="code-line" data-line-start=760 data-line-end=761 ><a id="Phase_1_Market_Entry_Months_112_760"></a>Phase 1: Market Entry (Months 1-12)</h3>
+<p class="has-line-data" data-line-start="761" data-line-end="762"><strong>Target</strong>: $3.5M revenue, 50 institutional customers</p>
+<h4 class="code-line" data-line-start=763 data-line-end=764 ><a id="Strategy_763"></a>Strategy</h4>
+<ul>
+<li class="has-line-data" data-line-start="764" data-line-end="765"><strong>Product-Market Fit</strong>: Focus on core proctoring features</li>
+<li class="has-line-data" data-line-start="765" data-line-end="766"><strong>Early Adopters</strong>: Target progressive institutions</li>
+<li class="has-line-data" data-line-start="766" data-line-end="767"><strong>Pricing</strong>: Competitive pricing to gain market share</li>
+<li class="has-line-data" data-line-start="767" data-line-end="769"><strong>Partnerships</strong>: Establish key LMS integrations</li>
+</ul>
+<h4 class="code-line" data-line-start=769 data-line-end=770 ><a id="Tactics_769"></a>Tactics</h4>
+<ul>
+<li class="has-line-data" data-line-start="770" data-line-end="771"><strong>Content Marketing</strong>: Educational webinars, whitepapers</li>
+<li class="has-line-data" data-line-start="771" data-line-end="772"><strong>Direct Sales</strong>: Dedicated education sales team</li>
+<li class="has-line-data" data-line-start="772" data-line-end="773"><strong>Pilot Programs</strong>: Free trials for key prospects</li>
+<li class="has-line-data" data-line-start="773" data-line-end="775"><strong>Industry Events</strong>: Presence at major education conferences</li>
+</ul>
+<h3 class="code-line" data-line-start=775 data-line-end=776 ><a id="Phase_2_Market_Expansion_Months_1324_775"></a>Phase 2: Market Expansion (Months 13-24)</h3>
+<p class="has-line-data" data-line-start="776" data-line-end="777"><strong>Target</strong>: $12M revenue, 150 institutional customers</p>
+<h4 class="code-line" data-line-start=778 data-line-end=779 ><a id="Strategy_778"></a>Strategy</h4>
+<ul>
+<li class="has-line-data" data-line-start="779" data-line-end="780"><strong>Feature Enhancement</strong>: Advanced AI capabilities</li>
+<li class="has-line-data" data-line-start="780" data-line-end="781"><strong>Geographic Expansion</strong>: International markets</li>
+<li class="has-line-data" data-line-start="781" data-line-end="782"><strong>Vertical Expansion</strong>: Corporate training segment</li>
+<li class="has-line-data" data-line-start="782" data-line-end="784"><strong>Channel Development</strong>: Reseller partnerships</li>
+</ul>
+<h4 class="code-line" data-line-start=784 data-line-end=785 ><a id="Tactics_784"></a>Tactics</h4>
+<ul>
+<li class="has-line-data" data-line-start="785" data-line-end="786"><strong>Account-Based Marketing</strong>: Target top 500 institutions</li>
+<li class="has-line-data" data-line-start="786" data-line-end="787"><strong>Partner Enablement</strong>: Train and support resellers</li>
+<li class="has-line-data" data-line-start="787" data-line-end="788"><strong>Customer Success</strong>: Ensure high retention rates</li>
+<li class="has-line-data" data-line-start="788" data-line-end="790"><strong>Product Innovation</strong>: Continuous feature development</li>
+</ul>
+<h3 class="code-line" data-line-start=790 data-line-end=791 ><a id="Phase_3_Market_Leadership_Months_2536_790"></a>Phase 3: Market Leadership (Months 25-36)</h3>
+<p class="has-line-data" data-line-start="791" data-line-end="792"><strong>Target</strong>: $31M revenue, 350 institutional customers</p>
+<h4 class="code-line" data-line-start=793 data-line-end=794 ><a id="Strategy_793"></a>Strategy</h4>
+<ul>
+<li class="has-line-data" data-line-start="794" data-line-end="795"><strong>Market Leadership</strong>: Establish dominant position</li>
+<li class="has-line-data" data-line-start="795" data-line-end="796"><strong>Platform Expansion</strong>: Comprehensive education suite</li>
+<li class="has-line-data" data-line-start="796" data-line-end="797"><strong>International Growth</strong>: Global market presence</li>
+<li class="has-line-data" data-line-start="797" data-line-end="799"><strong>Strategic Acquisitions</strong>: Complementary technologies</li>
+</ul>
+<h4 class="code-line" data-line-start=799 data-line-end=800 ><a id="Tactics_799"></a>Tactics</h4>
+<ul>
+<li class="has-line-data" data-line-start="800" data-line-end="801"><strong>Thought Leadership</strong>: Industry speaking, research</li>
+<li class="has-line-data" data-line-start="801" data-line-end="802"><strong>Enterprise Focus</strong>: Large institutional deals</li>
+<li class="has-line-data" data-line-start="802" data-line-end="803"><strong>Technology Partnerships</strong>: Deep integrations</li>
+<li class="has-line-data" data-line-start="803" data-line-end="805"><strong>Innovation Labs</strong>: Cutting-edge research</li>
+</ul>
+<h2 class="code-line" data-line-start=805 data-line-end=806 ><a id="Financial_Projections_805"></a>Financial Projections</h2>
+<h3 class="code-line" data-line-start=807 data-line-end=808 ><a id="Revenue_Growth_807"></a>Revenue Growth</h3>
+<pre><code class="has-line-data" data-line-start="809" data-line-end="815">Year 1: $3.5M
+Year 2: $12.0M (243% growth)
+Year 3: $31.0M (158% growth)
+Year 4: $62.9M (103% growth)
+Year 5: $118.5M (88% growth)
+</code></pre>
+<h3 class="code-line" data-line-start=816 data-line-end=817 ><a id="Key_Metrics_816"></a>Key Metrics</h3>
+<pre><code class="has-line-data" data-line-start="818" data-line-end="838">Customer Acquisition Cost (CAC):
+Year 1: $2,500
+Year 5: $1,800 (improved efficiency)
+
+Customer Lifetime Value (LTV):
+Year 1: $15,000
+Year 5: $35,000 (expansion and retention)
+
+LTV/CAC Ratio:
+Year 1: 6:1
+Year 5: 19:1
+
+Monthly Churn Rate:
+Year 1: 5%
+Year 5: 2% (improved product-market fit)
+
+Gross Margin:
+Year 1: 75%
+Year 5: 85% (economies of scale)
+</code></pre>
+<h3 class="code-line" data-line-start=839 data-line-end=840 ><a id="Profitability_Timeline_839"></a>Profitability Timeline</h3>
+<pre><code class="has-line-data" data-line-start="841" data-line-end="847">Year 1: -$2.1M (60% gross margin, high growth investment)
+Year 2: $1.2M (70% gross margin, scaling efficiency)
+Year 3: $8.7M (78% gross margin, operational leverage)
+Year 4: $22.4M (82% gross margin, market leadership)
+Year 5: $47.4M (85% gross margin, mature operations)
+</code></pre>
+<h3 class="code-line" data-line-start=848 data-line-end=849 ><a id="Cash_Flow_Projections_848"></a>Cash Flow Projections</h3>
+<pre><code class="has-line-data" data-line-start="850" data-line-end="856">Year 1: -$1.8M (investment phase)
+Year 2: $2.1M (break-even achieved)
+Year 3: $12.3M (strong positive cash flow)
+Year 4: $28.7M (significant cash generation)
+Year 5: $56.2M (market leader profitability)
+</code></pre>
+<h2 class="code-line" data-line-start=857 data-line-end=858 ><a id="Investment_Requirements_857"></a>Investment Requirements</h2>
+<h3 class="code-line" data-line-start=859 data-line-end=860 ><a id="Funding_Rounds_859"></a>Funding Rounds</h3>
+<h4 class="code-line" data-line-start=861 data-line-end=862 ><a id="Seed_Round_Completed_861"></a>Seed Round (Completed)</h4>
+<ul>
+<li class="has-line-data" data-line-start="862" data-line-end="863"><strong>Amount</strong>: $2M</li>
+<li class="has-line-data" data-line-start="863" data-line-end="864"><strong>Use of Funds</strong>: MVP development, initial team</li>
+<li class="has-line-data" data-line-start="864" data-line-end="865"><strong>Investors</strong>: Angel investors, education-focused VCs</li>
+<li class="has-line-data" data-line-start="865" data-line-end="867"><strong>Valuation</strong>: $8M pre-money</li>
+</ul>
+<h4 class="code-line" data-line-start=867 data-line-end=868 ><a id="Series_A_Current_867"></a>Series A (Current)</h4>
+<ul>
+<li class="has-line-data" data-line-start="868" data-line-end="869"><strong>Amount</strong>: $12M</li>
+<li class="has-line-data" data-line-start="869" data-line-end="870"><strong>Use of Funds</strong>: Product development, market expansion</li>
+<li class="has-line-data" data-line-start="870" data-line-end="871"><strong>Target Investors</strong>: Tier 1 VCs with EdTech focus</li>
+<li class="has-line-data" data-line-start="871" data-line-end="873"><strong>Projected Valuation</strong>: $35M pre-money</li>
+</ul>
+<h4 class="code-line" data-line-start=873 data-line-end=874 ><a id="Series_B_Planned__Year_2_873"></a>Series B (Planned - Year 2)</h4>
+<ul>
+<li class="has-line-data" data-line-start="874" data-line-end="875"><strong>Amount</strong>: $25M</li>
+<li class="has-line-data" data-line-start="875" data-line-end="876"><strong>Use of Funds</strong>: International expansion, enterprise sales</li>
+<li class="has-line-data" data-line-start="876" data-line-end="877"><strong>Target Investors</strong>: Growth equity firms</li>
+<li class="has-line-data" data-line-start="877" data-line-end="879"><strong>Projected Valuation</strong>: $100M pre-money</li>
+</ul>
+<h4 class="code-line" data-line-start=879 data-line-end=880 ><a id="Series_C_Planned__Year_4_879"></a>Series C (Planned - Year 4)</h4>
+<ul>
+<li class="has-line-data" data-line-start="880" data-line-end="881"><strong>Amount</strong>: $50M</li>
+<li class="has-line-data" data-line-start="881" data-line-end="882"><strong>Use of Funds</strong>: Market leadership, acquisitions</li>
+<li class="has-line-data" data-line-start="882" data-line-end="883"><strong>Target Investors</strong>: Late-stage growth funds</li>
+<li class="has-line-data" data-line-start="883" data-line-end="885"><strong>Projected Valuation</strong>: $300M pre-money</li>
+</ul>
+<h3 class="code-line" data-line-start=885 data-line-end=886 ><a id="Use_of_Current_Funding_12M_Series_A_885"></a>Use of Current Funding ($12M Series A)</h3>
+<h4 class="code-line" data-line-start=887 data-line-end=888 ><a id="Product_Development_40__48M_887"></a>Product Development (40% - $4.8M)</h4>
+<ul>
+<li class="has-line-data" data-line-start="888" data-line-end="889"><strong>AI/ML Enhancement</strong>: $2.0M</li>
+<li class="has-line-data" data-line-start="889" data-line-end="890"><strong>Platform Features</strong>: $1.5M</li>
+<li class="has-line-data" data-line-start="890" data-line-end="891"><strong>Security &amp; Compliance</strong>: $0.8M</li>
+<li class="has-line-data" data-line-start="891" data-line-end="893"><strong>Mobile Applications</strong>: $0.5M</li>
+</ul>
+<h4 class="code-line" data-line-start=893 data-line-end=894 ><a id="Sales__Marketing_35__42M_893"></a>Sales &amp; Marketing (35% - $4.2M)</h4>
+<ul>
+<li class="has-line-data" data-line-start="894" data-line-end="895"><strong>Sales Team Expansion</strong>: $2.0M</li>
+<li class="has-line-data" data-line-start="895" data-line-end="896"><strong>Marketing Programs</strong>: $1.2M</li>
+<li class="has-line-data" data-line-start="896" data-line-end="897"><strong>Customer Success</strong>: $0.7M</li>
+<li class="has-line-data" data-line-start="897" data-line-end="899"><strong>Partnership Development</strong>: $0.3M</li>
+</ul>
+<h4 class="code-line" data-line-start=899 data-line-end=900 ><a id="Operations__Infrastructure_15__18M_899"></a>Operations &amp; Infrastructure (15% - $1.8M)</h4>
+<ul>
+<li class="has-line-data" data-line-start="900" data-line-end="901"><strong>Cloud Infrastructure</strong>: $0.8M</li>
+<li class="has-line-data" data-line-start="901" data-line-end="902"><strong>Security &amp; Compliance</strong>: $0.4M</li>
+<li class="has-line-data" data-line-start="902" data-line-end="903"><strong>Legal &amp; Professional</strong>: $0.3M</li>
+<li class="has-line-data" data-line-start="903" data-line-end="905"><strong>Facilities &amp; Equipment</strong>: $0.3M</li>
+</ul>
+<h4 class="code-line" data-line-start=905 data-line-end=906 ><a id="Working_Capital__Contingency_10__12M_905"></a>Working Capital &amp; Contingency (10% - $1.2M)</h4>
+<ul>
+<li class="has-line-data" data-line-start="906" data-line-end="907"><strong>Operating Expenses</strong>: $0.8M</li>
+<li class="has-line-data" data-line-start="907" data-line-end="909"><strong>Contingency Fund</strong>: $0.4M</li>
+</ul>
+<h2 class="code-line" data-line-start=909 data-line-end=910 ><a id="Risk_Analysis_909"></a>Risk Analysis</h2>
+<h3 class="code-line" data-line-start=911 data-line-end=912 ><a id="Market_Risks_911"></a>Market Risks</h3>
+<h4 class="code-line" data-line-start=913 data-line-end=914 ><a id="Competition_913"></a>Competition</h4>
+<ul>
+<li class="has-line-data" data-line-start="914" data-line-end="915"><strong>Risk</strong>: Large tech companies entering market</li>
+<li class="has-line-data" data-line-start="915" data-line-end="916"><strong>Mitigation</strong>: Strong IP portfolio, first-mover advantage</li>
+<li class="has-line-data" data-line-start="916" data-line-end="917"><strong>Impact</strong>: Medium</li>
+<li class="has-line-data" data-line-start="917" data-line-end="919"><strong>Probability</strong>: High</li>
+</ul>
+<h4 class="code-line" data-line-start=919 data-line-end=920 ><a id="Regulatory_Changes_919"></a>Regulatory Changes</h4>
+<ul>
+<li class="has-line-data" data-line-start="920" data-line-end="921"><strong>Risk</strong>: Privacy regulations affecting AI proctoring</li>
+<li class="has-line-data" data-line-start="921" data-line-end="922"><strong>Mitigation</strong>: Privacy-first design, compliance expertise</li>
+<li class="has-line-data" data-line-start="922" data-line-end="923"><strong>Impact</strong>: High</li>
+<li class="has-line-data" data-line-start="923" data-line-end="925"><strong>Probability</strong>: Medium</li>
+</ul>
+<h4 class="code-line" data-line-start=925 data-line-end=926 ><a id="Economic_Downturn_925"></a>Economic Downturn</h4>
+<ul>
+<li class="has-line-data" data-line-start="926" data-line-end="927"><strong>Risk</strong>: Reduced education spending</li>
+<li class="has-line-data" data-line-start="927" data-line-end="928"><strong>Mitigation</strong>: Cost-effective solutions, flexible pricing</li>
+<li class="has-line-data" data-line-start="928" data-line-end="929"><strong>Impact</strong>: Medium</li>
+<li class="has-line-data" data-line-start="929" data-line-end="931"><strong>Probability</strong>: Medium</li>
+</ul>
+<h3 class="code-line" data-line-start=931 data-line-end=932 ><a id="Technology_Risks_931"></a>Technology Risks</h3>
+<h4 class="code-line" data-line-start=933 data-line-end=934 ><a id="AI_Model_Performance_933"></a>AI Model Performance</h4>
+<ul>
+<li class="has-line-data" data-line-start="934" data-line-end="935"><strong>Risk</strong>: Accuracy issues, bias in algorithms</li>
+<li class="has-line-data" data-line-start="935" data-line-end="936"><strong>Mitigation</strong>: Continuous training, diverse datasets</li>
+<li class="has-line-data" data-line-start="936" data-line-end="937"><strong>Impact</strong>: High</li>
+<li class="has-line-data" data-line-start="937" data-line-end="939"><strong>Probability</strong>: Low</li>
+</ul>
+<h4 class="code-line" data-line-start=939 data-line-end=940 ><a id="Scalability_Challenges_939"></a>Scalability Challenges</h4>
+<ul>
+<li class="has-line-data" data-line-start="940" data-line-end="941"><strong>Risk</strong>: Infrastructure limitations</li>
+<li class="has-line-data" data-line-start="941" data-line-end="942"><strong>Mitigation</strong>: Cloud-native architecture, auto-scaling</li>
+<li class="has-line-data" data-line-start="942" data-line-end="943"><strong>Impact</strong>: Medium</li>
+<li class="has-line-data" data-line-start="943" data-line-end="945"><strong>Probability</strong>: Low</li>
+</ul>
+<h4 class="code-line" data-line-start=945 data-line-end=946 ><a id="Security_Breaches_945"></a>Security Breaches</h4>
+<ul>
+<li class="has-line-data" data-line-start="946" data-line-end="947"><strong>Risk</strong>: Data breaches, system compromises</li>
+<li class="has-line-data" data-line-start="947" data-line-end="948"><strong>Mitigation</strong>: Security-first design, regular audits</li>
+<li class="has-line-data" data-line-start="948" data-line-end="949"><strong>Impact</strong>: High</li>
+<li class="has-line-data" data-line-start="949" data-line-end="951"><strong>Probability</strong>: Low</li>
+</ul>
+<h3 class="code-line" data-line-start=951 data-line-end=952 ><a id="Business_Risks_951"></a>Business Risks</h3>
+<h4 class="code-line" data-line-start=953 data-line-end=954 ><a id="Customer_Concentration_953"></a>Customer Concentration</h4>
+<ul>
+<li class="has-line-data" data-line-start="954" data-line-end="955"><strong>Risk</strong>: Over-dependence on large customers</li>
+<li class="has-line-data" data-line-start="955" data-line-end="956"><strong>Mitigation</strong>: Diversified customer base</li>
+<li class="has-line-data" data-line-start="956" data-line-end="957"><strong>Impact</strong>: Medium</li>
+<li class="has-line-data" data-line-start="957" data-line-end="959"><strong>Probability</strong>: Medium</li>
+</ul>
+<h4 class="code-line" data-line-start=959 data-line-end=960 ><a id="Key_Personnel_959"></a>Key Personnel</h4>
+<ul>
+<li class="has-line-data" data-line-start="960" data-line-end="961"><strong>Risk</strong>: Loss of critical team members</li>
+<li class="has-line-data" data-line-start="961" data-line-end="962"><strong>Mitigation</strong>: Competitive compensation, equity plans</li>
+<li class="has-line-data" data-line-start="962" data-line-end="963"><strong>Impact</strong>: Medium</li>
+<li class="has-line-data" data-line-start="963" data-line-end="965"><strong>Probability</strong>: Medium</li>
+</ul>
+<h4 class="code-line" data-line-start=965 data-line-end=966 ><a id="Funding_Availability_965"></a>Funding Availability</h4>
+<ul>
+<li class="has-line-data" data-line-start="966" data-line-end="967"><strong>Risk</strong>: Difficulty raising future rounds</li>
+<li class="has-line-data" data-line-start="967" data-line-end="968"><strong>Mitigation</strong>: Strong metrics, diverse investor base</li>
+<li class="has-line-data" data-line-start="968" data-line-end="969"><strong>Impact</strong>: High</li>
+<li class="has-line-data" data-line-start="969" data-line-end="971"><strong>Probability</strong>: Low</li>
+</ul>
+<h2 class="code-line" data-line-start=971 data-line-end=972 ><a id="Exit_Strategy_971"></a>Exit Strategy</h2>
+<h3 class="code-line" data-line-start=973 data-line-end=974 ><a id="Strategic_Acquisition_Targets_973"></a>Strategic Acquisition Targets</h3>
+<h4 class="code-line" data-line-start=975 data-line-end=976 ><a id="Education_Technology_Companies_975"></a>Education Technology Companies</h4>
+<ul>
+<li class="has-line-data" data-line-start="976" data-line-end="977"><strong>Pearson</strong>: $5.2B market cap, digital transformation focus</li>
+<li class="has-line-data" data-line-start="977" data-line-end="978"><strong>McGraw Hill</strong>: Private, $3B+ valuation, assessment focus</li>
+<li class="has-line-data" data-line-start="978" data-line-end="979"><strong>Blackboard</strong>: Private, LMS market leader</li>
+<li class="has-line-data" data-line-start="979" data-line-end="981"><strong>Canvas (Instructure)</strong>: $2.8B market cap, growing platform</li>
+</ul>
+<h4 class="code-line" data-line-start=981 data-line-end=982 ><a id="Technology_Giants_981"></a>Technology Giants</h4>
+<ul>
+<li class="has-line-data" data-line-start="982" data-line-end="983"><strong>Microsoft</strong>: Education cloud strategy, Teams integration</li>
+<li class="has-line-data" data-line-start="983" data-line-end="984"><strong>Google</strong>: Classroom ecosystem, AI capabilities</li>
+<li class="has-line-data" data-line-start="984" data-line-end="985"><strong>Amazon</strong>: AWS education services, AI/ML platform</li>
+<li class="has-line-data" data-line-start="985" data-line-end="987"><strong>Salesforce</strong>: Education cloud, CRM integration</li>
+</ul>
+<h4 class="code-line" data-line-start=987 data-line-end=988 ><a id="Assessment_Companies_987"></a>Assessment Companies</h4>
+<ul>
+<li class="has-line-data" data-line-start="988" data-line-end="989"><strong>ETS</strong>: Non-profit, $1B+ revenue, testing expertise</li>
+<li class="has-line-data" data-line-start="989" data-line-end="990"><strong>ACT</strong>: Non-profit, standardized testing leader</li>
+<li class="has-line-data" data-line-start="990" data-line-end="991"><strong>Prometric</strong>: Private, testing infrastructure</li>
+<li class="has-line-data" data-line-start="991" data-line-end="993"><strong>PSI Services</strong>: Private, assessment technology</li>
+</ul>
+<h3 class="code-line" data-line-start=993 data-line-end=994 ><a id="IPO_Potential_993"></a>IPO Potential</h3>
+<ul>
+<li class="has-line-data" data-line-start="994" data-line-end="995"><strong>Timeline</strong>: 5-7 years</li>
+<li class="has-line-data" data-line-start="995" data-line-end="996"><strong>Revenue Target</strong>: $200M+ ARR</li>
+<li class="has-line-data" data-line-start="996" data-line-end="997"><strong>Market Conditions</strong>: Strong EdTech public market</li>
+<li class="has-line-data" data-line-start="997" data-line-end="999"><strong>Comparable Companies</strong>: Coursera ($2.8B), 2U ($1.2B)</li>
+</ul>
+<h3 class="code-line" data-line-start=999 data-line-end=1000 ><a id="Valuation_Multiples_999"></a>Valuation Multiples</h3>
+<pre><code class="has-line-data" data-line-start="1001" data-line-end="1010">Current Market Multiples (EdTech SaaS):
+- Revenue Multiple: 8-15x
+- Growth-Adjusted: 0.8-1.5x PEG ratio
+
+Projected Exit Valuation (Year 5):
+- Revenue: $118.5M
+- Multiple: 12x (premium for AI/growth)
+- Valuation: $1.4B+
+</code></pre>
+<h2 class="code-line" data-line-start=1011 data-line-end=1012 ><a id="Investment_Highlights_1011"></a>Investment Highlights</h2>
+<h3 class="code-line" data-line-start=1013 data-line-end=1014 ><a id="Why_Invest_in_ScholarAI_1013"></a>Why Invest in ScholarAI</h3>
+<h4 class="code-line" data-line-start=1015 data-line-end=1016 ><a id="1_Large_Growing_Market_1015"></a>1. Large, Growing Market</h4>
+<ul>
+<li class="has-line-data" data-line-start="1016" data-line-end="1017">$45B TAM with 13.4% CAGR</li>
+<li class="has-line-data" data-line-start="1017" data-line-end="1018">Accelerated by digital transformation</li>
+<li class="has-line-data" data-line-start="1018" data-line-end="1020">Regulatory tailwinds supporting adoption</li>
+</ul>
+<h4 class="code-line" data-line-start=1020 data-line-end=1021 ><a id="2_Differentiated_Technology_1020"></a>2. Differentiated Technology</h4>
+<ul>
+<li class="has-line-data" data-line-start="1021" data-line-end="1022">Proprietary AI algorithms</li>
+<li class="has-line-data" data-line-start="1022" data-line-end="1023">Privacy-first architecture</li>
+<li class="has-line-data" data-line-start="1023" data-line-end="1025">Comprehensive platform approach</li>
+</ul>
+<h4 class="code-line" data-line-start=1025 data-line-end=1026 ><a id="3_Strong_Unit_Economics_1025"></a>3. Strong Unit Economics</h4>
+<ul>
+<li class="has-line-data" data-line-start="1026" data-line-end="1027">High gross margins (75-85%)</li>
+<li class="has-line-data" data-line-start="1027" data-line-end="1028">Improving LTV/CAC ratios</li>
+<li class="has-line-data" data-line-start="1028" data-line-end="1030">Predictable subscription revenue</li>
+</ul>
+<h4 class="code-line" data-line-start=1030 data-line-end=1031 ><a id="4_Experienced_Team_1030"></a>4. Experienced Team</h4>
+<ul>
+<li class="has-line-data" data-line-start="1031" data-line-end="1032">Deep domain expertise</li>
+<li class="has-line-data" data-line-start="1032" data-line-end="1033">Proven track record</li>
+<li class="has-line-data" data-line-start="1033" data-line-end="1035">Strong technical capabilities</li>
+</ul>
+<h4 class="code-line" data-line-start=1035 data-line-end=1036 ><a id="5_Clear_Path_to_Scale_1035"></a>5. Clear Path to Scale</h4>
+<ul>
+<li class="has-line-data" data-line-start="1036" data-line-end="1037">Proven product-market fit</li>
+<li class="has-line-data" data-line-start="1037" data-line-end="1038">Scalable business model</li>
+<li class="has-line-data" data-line-start="1038" data-line-end="1040">Multiple expansion opportunities</li>
+</ul>
+<h4 class="code-line" data-line-start=1040 data-line-end=1041 ><a id="6_Attractive_Exit_Potential_1040"></a>6. Attractive Exit Potential</h4>
+<ul>
+<li class="has-line-data" data-line-start="1041" data-line-end="1042">Strategic acquisition targets</li>
+<li class="has-line-data" data-line-start="1042" data-line-end="1043">IPO potential at scale</li>
+<li class="has-line-data" data-line-start="1043" data-line-end="1045">Strong comparable valuations</li>
+</ul>
+<h3 class="code-line" data-line-start=1045 data-line-end=1046 ><a id="Investment_Returns_Projection_1045"></a>Investment Returns Projection</h3>
+<pre><code class="has-line-data" data-line-start="1047" data-line-end="1060">Series A Investment: $12M at $35M pre-money
+Ownership: 25.5%
+
+Exit Scenarios (Year 5):
+Conservative ($800M exit): 5.8x return
+Base Case ($1.4B exit): 10.2x return
+Optimistic ($2.0B exit): 14.6x return
+
+IRR Projections:
+Conservative: 42%
+Base Case: 58%
+Optimistic: 71%
+</code></pre>
+<h2 class="code-line" data-line-start=1061 data-line-end=1062 ><a id="Conclusion_1061"></a>Conclusion</h2>
+<p class="has-line-data" data-line-start="1063" data-line-end="1064">ScholarAI represents a compelling investment opportunity in the rapidly growing EdTech market. With our differentiated AI-powered platform, strong unit economics, and clear path to market leadership, we are well-positioned to capture significant market share and deliver exceptional returns to investors.</p>
+<p class="has-line-data" data-line-start="1065" data-line-end="1066">Our experienced team, proven technology, and comprehensive go-to-market strategy provide confidence in our ability to execute on this vision and build a category-defining company in the education technology space.</p>
+
+</body></html>

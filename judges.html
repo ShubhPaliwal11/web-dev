@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judges & Mentors | TechOtsav 2025</title>
+    <meta name="description" content="Meet our expert judges and mentors for TechOtsav 2025 - industry leaders who will guide and evaluate your innovations.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .judges-hero {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+        
+        .judges-hero h1 {
+            font-size: 3rem;
+            color: #fff;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+        
+        .judges-hero p {
+            font-size: 1.2rem;
+            color: #b0b0b0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .judges-section, .mentors-section {
+            padding: 5rem 0;
+        }
+        
+        .judges-section {
+            background: #111;
+        }
+        
+        .mentors-section {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+        }
+        
+        .judges-grid, .mentors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .judge-card, .mentor-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        
+        .judge-card:hover, .mentor-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .judge-avatar, .mentor-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .judge-name, .mentor-name {
+            color: #fff;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        .judge-title, .mentor-title {
+            color: #667eea;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+        
+        .judge-company, .mentor-company {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .judge-bio, .mentor-bio {
+            color: #b0b0b0;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .judge-expertise, .mentor-expertise {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .expertise-tag {
+            background: rgba(102, 126, 234, 0.2);
+            color: #667eea;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            border: 1px solid rgba(102, 126, 234, 0.3);
+        }
+        
+        .judge-social, .mentor-social {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .social-link {
+            color: #888;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .social-link:hover {
+            color: #667eea;
+        }
+        
+        .judging-criteria {
+            background: #111;
+            padding: 5rem 0;
+        }
+        
+        .criteria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .criteria-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .criteria-icon {
+            font-size: 3rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .criteria-title {
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .criteria-description {
+            color: #b0b0b0;
+            line-height: 1.6;
+        }
+        
+        .criteria-weight {
+            color: #667eea;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .judges-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .judges-grid, .mentors-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .criteria-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html" style="color: inherit; text-decoration: none;">TechOtsav</a></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#timeline">Timeline</a></li>
+                <li><a href="judges.html">Judges & Mentors</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="index.html#register" class="register-btn">Register Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="judges-hero">
+        <div class="container">
+            <h1>Meet Our <span class="gradient-text">Expert Panel</span></h1>
+            <p>Industry leaders, innovators, and mentors who will guide your journey and evaluate your breakthrough solutions at TechOtsav 2025.</p>
+        </div>
+    </section>
+
+    <!-- Judges Section -->
+    <section class="judges-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Judges</h2>
+                <p>Renowned experts who will evaluate your innovations</p>
+            </div>
+            
+            <div class="judges-grid">
+                <div class="judge-card">
+                    <div class="judge-avatar">AR</div>
+                    <h3 class="judge-name">Dr. Anita Raj</h3>
+                    <p class="judge-title">Chief Technology Officer</p>
+                    <p class="judge-company">TechCorp Industries</p>
+                    <p class="judge-bio">With over 15 years in AI and machine learning, Dr. Raj has led breakthrough innovations in autonomous systems and has published 50+ research papers.</p>
+                    <div class="judge-expertise">
+                        <span class="expertise-tag">AI/ML</span>
+                        <span class="expertise-tag">Robotics</span>
+                        <span class="expertise-tag">IoT</span>
+                    </div>
+                    <div class="judge-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+                
+                <div class="judge-card">
+                    <div class="judge-avatar">RK</div>
+                    <h3 class="judge-name">Rajesh Kumar</h3>
+                    <p class="judge-title">Senior Vice President</p>
+                    <p class="judge-company">Innovation Hub</p>
+                    <p class="judge-bio">A serial entrepreneur and investor, Rajesh has founded 3 successful startups and mentored over 100 tech companies in their growth journey.</p>
+                    <div class="judge-expertise">
+                        <span class="expertise-tag">Startups</span>
+                        <span class="expertise-tag">FinTech</span>
+                        <span class="expertise-tag">Blockchain</span>
+                    </div>
+                    <div class="judge-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="judge-card">
+                    <div class="judge-avatar">PS</div>
+                    <h3 class="judge-name">Priya Sharma</h3>
+                    <p class="judge-title">Head of Engineering</p>
+                    <p class="judge-company">CloudTech Solutions</p>
+                    <p class="judge-bio">Leading cloud architecture and DevOps expert with experience scaling systems for millions of users. Passionate about sustainable technology solutions.</p>
+                    <div class="judge-expertise">
+                        <span class="expertise-tag">Cloud Computing</span>
+                        <span class="expertise-tag">DevOps</span>
+                        <span class="expertise-tag">Sustainability</span>
+                    </div>
+                    <div class="judge-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="judge-card">
+                    <div class="judge-avatar">AM</div>
+                    <h3 class="judge-name">Arjun Mehta</h3>
+                    <p class="judge-title">Product Director</p>
+                    <p class="judge-company">UX Innovations</p>
+                    <p class="judge-bio">Award-winning product designer and UX strategist who has shaped user experiences for top global brands and emerging startups.</p>
+                    <div class="judge-expertise">
+                        <span class="expertise-tag">UX/UI Design</span>
+                        <span class="expertise-tag">Product Strategy</span>
+                        <span class="expertise-tag">Mobile Apps</span>
+                    </div>
+                    <div class="judge-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="mentors-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Mentors</h2>
+                <p>Experienced professionals ready to guide your team</p>
+            </div>
+            
+            <div class="mentors-grid">
+                <div class="mentor-card">
+                    <div class="mentor-avatar">SK</div>
+                    <h3 class="mentor-name">Sanjay Kapoor</h3>
+                    <p class="mentor-title">Senior Software Engineer</p>
+                    <p class="mentor-company">Google</p>
+                    <p class="mentor-bio">Full-stack developer with expertise in modern web technologies and scalable system design.</p>
+                    <div class="mentor-expertise">
+                        <span class="expertise-tag">React</span>
+                        <span class="expertise-tag">Node.js</span>
+                        <span class="expertise-tag">System Design</span>
+                    </div>
+                    <div class="mentor-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-avatar">NP</div>
+                    <h3 class="mentor-name">Neha Patel</h3>
+                    <p class="mentor-title">Data Scientist</p>
+                    <p class="mentor-company">Microsoft</p>
+                    <p class="mentor-bio">AI/ML specialist with focus on computer vision and natural language processing applications.</p>
+                    <div class="mentor-expertise">
+                        <span class="expertise-tag">Python</span>
+                        <span class="expertise-tag">TensorFlow</span>
+                        <span class="expertise-tag">Computer Vision</span>
+                    </div>
+                    <div class="mentor-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-kaggle"></i></a>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-avatar">VG</div>
+                    <h3 class="mentor-name">Vikram Gupta</h3>
+                    <p class="mentor-title">Mobile App Developer</p>
+                    <p class="mentor-company">Uber</p>
+                    <p class="mentor-bio">Cross-platform mobile development expert with experience in building apps used by millions.</p>
+                    <div class="mentor-expertise">
+                        <span class="expertise-tag">Flutter</span>
+                        <span class="expertise-tag">React Native</span>
+                        <span class="expertise-tag">iOS/Android</span>
+                    </div>
+                    <div class="mentor-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-avatar">RM</div>
+                    <h3 class="mentor-name">Ravi Malhotra</h3>
+                    <p class="mentor-title">Blockchain Developer</p>
+                    <p class="mentor-company">Coinbase</p>
+                    <p class="mentor-bio">Cryptocurrency and DeFi expert with deep knowledge of smart contracts and Web3 technologies.</p>
+                    <div class="mentor-expertise">
+                        <span class="expertise-tag">Solidity</span>
+                        <span class="expertise-tag">Web3</span>
+                        <span class="expertise-tag">DeFi</span>
+                    </div>
+                    <div class="mentor-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-avatar">AS</div>
+                    <h3 class="mentor-name">Aditi Singh</h3>
+                    <p class="mentor-title">DevOps Engineer</p>
+                    <p class="mentor-company">Amazon</p>
+                    <p class="mentor-bio">Cloud infrastructure and automation specialist with expertise in AWS and containerization.</p>
+                    <div class="mentor-expertise">
+                        <span class="expertise-tag">AWS</span>
+                        <span class="expertise-tag">Docker</span>
+                        <span class="expertise-tag">Kubernetes</span>
+                    </div>
+                    <div class="mentor-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-aws"></i></a>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-avatar">KJ</div>
+                    <h3 class="mentor-name">Karan Joshi</h3>
+                    <p class="mentor-title">Cybersecurity Expert</p>
+                    <p class="mentor-company">Palo Alto Networks</p>
+                    <p class="mentor-bio">Information security professional specializing in ethical hacking and security architecture.</p>
+                    <div class="mentor-expertise">
+                        <span class="expertise-tag">Cybersecurity</span>
+                        <span class="expertise-tag">Ethical Hacking</span>
+                        <span class="expertise-tag">Network Security</span>
+                    </div>
+                    <div class="mentor-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Judging Criteria -->
+    <section class="judging-criteria">
+        <div class="container">
+            <div class="section-header">
+                <h2>Judging Criteria</h2>
+                <p>How your projects will be evaluated</p>
+            </div>
+            
+            <div class="criteria-grid">
+                <div class="criteria-card">
+                    <div class="criteria-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="criteria-title">Innovation & Creativity</h3>
+                    <p class="criteria-description">Originality of the idea, creative problem-solving approach, and uniqueness of the solution.</p>
+                    <p class="criteria-weight">Weight: 25%</p>
+                </div>
+                
+                <div class="criteria-card">
+                    <div class="criteria-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="criteria-title">Technical Implementation</h3>
+                    <p class="criteria-description">Code quality, architecture design, use of technologies, and technical complexity.</p>
+                    <p class="criteria-weight">Weight: 25%</p>
+                </div>
+                
+                <div class="criteria-card">
+                    <div class="criteria-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="criteria-title">Impact & Usefulness</h3>
+                    <p class="criteria-description">Real-world applicability, potential user base, and social or business impact.</p>
+                    <p class="criteria-weight">Weight: 20%</p>
+                </div>
+                
+                <div class="criteria-card">
+                    <div class="criteria-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="criteria-title">User Experience</h3>
+                    <p class="criteria-description">Interface design, usability, accessibility, and overall user experience.</p>
+                    <p class="criteria-weight">Weight: 15%</p>
+                </div>
+                
+                <div class="criteria-card">
+                    <div class="criteria-icon">
+                        <i class="fas fa-presentation"></i>
+                    </div>
+                    <h3 class="criteria-title">Presentation</h3>
+                    <p class="criteria-description">Clarity of explanation, demo quality, and ability to communicate the solution effectively.</p>
+                    <p class="criteria-weight">Weight: 10%</p>
+                </div>
+                
+                <div class="criteria-card">
+                    <div class="criteria-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="criteria-title">Execution & Completeness</h3>
+                    <p class="criteria-description">How well the project is executed within the time constraints and completeness of features.</p>
+                    <p class="criteria-weight">Weight: 5%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechOtsav 2025</h3>
+                    <p>India's premier national hackathon where innovation meets opportunity.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="judges.html">Judges & Mentors</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@techotsav.com</li>
+                        <li><i class="fas fa-phone"></i> +91 12345 67890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> New Delhi, India</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Event Date</h4>
+                    <p><strong>April 1-3, 2025</strong></p>
+                    <p>48 hours of innovation</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechOtsav. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
